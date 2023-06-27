@@ -69,3 +69,59 @@ skillImplementations = [
     {skill = WalkToPoint; implementation = WalkToPointImpl;},
 ];
 ```
+
+### 6.1.2 Cards
+
+A _card_ is a behavior component that associates actions with the conditions under which they should be executed. While skills execute requests, cards can decide for themselves whether they should be run. The following example illustrates this: The `GoToBallAndKick` skill takes a kick pose and a kick type as parameters. It does not decide whether and where to kick. In contrast, the `KickAtGoalCard` evaluates whether it is possible to do so and then calls the `GoToBallAndKick` skill with the appropriate parameters. Of course, the `GoToBallAndKick` skill is also called from other cards, such as passing to a teammate.
+
+Technically, this conceptual difference to skills manifests in the following ways:
+- Cards cannot take parameters and do not need separate interface declarations. Since a card contains only one behavior, its methods do not take a parameter as no overloading is necessary.
+- Cards cannot modify output representations (they should call skills for that).
+- Cards are invoked in a different way than skills (not via the `CALLS` macro).
+- Cards do not have the `isDone` and `isAborted` methods.
+- Cards have the `preconditions` and `postconditions` methods to influence when they are run. The preconditions specify the conditions under which the card can be entered, i.e. whether it should be run when it was not active in the previous frame. The postconditions specify the conditions under which the card should be left, i. e. whether it should not be run when it was active in the previous frame. By default, the postconditions are the negation of the preconditions.
+
+Otherwise, the definition of a card is very similar to that of a skill:
+
+``` c++
+CARD(KickAtGoalCard,
+{,
+    CALLS(GoToBallAndKick),
+    REQUIRES(BallModel),
+    REQUIRES(RobotPose),
+    DEFINES_PARAMETERS(
+    {,
+        /** Distance of the ball to the goal to enable kicking . */
+        (float)(3000.f) maxGoalDistance,
+    }),
+});
+
+class KickAtGoalCard : public KickAtGoalCardBase
+{
+    bool preconditions() const override
+    {
+        return (theRobotPose * ballPosition
+                - Vector2f(4500.f, 0.f)).norm() < maxGoalDistance;
+    }
+
+    bool postconditions() const override
+    {
+        return (theRobotPose * ballPosition
+                - Vector2f(4500.f, 0.f)).norm() > maxGoalDistance + 1000.f;
+    }
+
+    void execute() override
+    {
+        const Pose2f kickPose = getKickPoseFromBallAndDirection(ballPosition,
+                                (theRobotPose.inversePose * Vector2f(4500.f, 0.f)
+                                - ballPosition).angle(), KickType::walkForwards);
+        theGoToBallAndKickSkill(kickPose, KickType::walkForwards);
+    }
+
+    const Vector2f& ballPosition = theBallModel.estimate.position;
+};
+
+MAKE_CARD(KickAtGoalCard);
+
+To build hierarchies of cards the system uses so-called _decks_ and _dealers_. Decks are collections of cards that a dealer can choose from. The only dealer that is currently implemented is the `PriorityListDealer`. It simply takes the deck as a list sorted from highest to lowest priority and selects the highest priority runnable card, where _runnability_ is determined based on the preconditions and postconditions. A deck can have the _sticky_ property which leads to slightly different behavior in the dealer: Before going through the deck, it checks whether the postconditions of the card from the previous frame are still not fulfilled, and if so, it is dealt again. This means that the previously selected card can continue to run even if there are higher priority cards that can also run.
+```
