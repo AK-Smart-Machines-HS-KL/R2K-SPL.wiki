@@ -122,6 +122,6 @@ class KickAtGoalCard : public KickAtGoalCardBase
 };
 
 MAKE_CARD(KickAtGoalCard);
+```
 
 To build hierarchies of cards the system uses so-called _decks_ and _dealers_. Decks are collections of cards that a dealer can choose from. The only dealer that is currently implemented is the `PriorityListDealer`. It simply takes the deck as a list sorted from highest to lowest priority and selects the highest priority runnable card, where _runnability_ is determined based on the preconditions and postconditions. A deck can have the _sticky_ property which leads to slightly different behavior in the dealer: Before going through the deck, it checks whether the postconditions of the card from the previous frame are still not fulfilled, and if so, it is dealt again. This means that the previously selected card can continue to run even if there are higher priority cards that can also run.
-```
