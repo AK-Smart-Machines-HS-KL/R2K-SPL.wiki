@@ -1,5 +1,3 @@
-# Willkommen auf dem Wiki der RZWEI-KICKERS!
-
 Wir sind ein Team der Hochschule Kaiserslautern und nehmen regelmäßig an RoboCup SPL Events teil. 
 
 > Unser Ziel ist es, mit humanoiden Robotern Fußball zu spielen.
