@@ -22,6 +22,18 @@ Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der 
 
 # Unser Team
 
+**Team Leader**
+Wilhelm Sinus
+
+**Scientific Lead**
+Prof. Adrian Müller
+
+**Entwickler/Organisation**
+Thomas Jäger
+David Kostka
+Andy Hobelsberger
+
+??Ehemalige Mitglieder (Nisha, etc)??
 
 # Wie ihr mitmachen könnt
 
