@@ -23,7 +23,7 @@ Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der 
 # Unser Team
 
 **Team Leader**
-Wilhelm Sinus
+Wilhelm Simus
 
 **Scientific Lead**
 Prof. Adrian Müller
@@ -35,13 +35,33 @@ Andy Hobelsberger
 
 ??Ehemalige Mitglieder (Nisha, etc)??
 
-# Wie ihr mitmachen könnt
+# Wie ihr mitmachen könnt - Unser Discord Server
+
+Den Discord Server joinen und am besten Wilhelm oder Thomas anschreiben.
+[Unser Discord Server](https://discord.gg/DTHqaq2t)
+
+Wir suchen immer Studierende für Entwicklung, Social Media oder Organisation.
+Es wird keinerlei Erfahrung vorausgesetzt. Bei uns gilt das Motto "Learning by Doing".
 
 
 # Social Media und Kontakt
 
+Youtube Kanal: [Youtube Kanal](https://youtube.com/@r-zweikickers9124)
+
+Instagram: [Youtube Kanal](https://youtube.com/@r-zweikickers9124)
+
+TikTok: [Youtube Kanal](https://youtube.com/@r-zweikickers9124)
+
+Email: 
 
 # Aktuelle Nachrichten und Events
+
+**Nächstes Event:**
+RowHow Workshop Dezember 2023, Hamburg 
+
+**Letzte Events:**
+RoboCup Juli 2023, Bordeaux
+GORE April 2023, Hamburg
 
 
 # Ressourcen
