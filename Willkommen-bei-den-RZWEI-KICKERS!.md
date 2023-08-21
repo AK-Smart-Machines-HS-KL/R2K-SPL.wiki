@@ -18,7 +18,7 @@ Die RZWEI KICKERS wurden in den Covid-Zeiten im Jahr 2020 gegründet und beganne
 
 ![NAOSchwankhalle](https://github.com/Petrify/r2k-spl/assets/25354977/ef6b51ce-c123-434e-8d6b-ee2ff24e3b23)
 
-Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der SPL teilgenommen und kontinuierlich unsere Fähigkeiten und Technologien verbessert
+Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der SPL teilgenommen und kontinuierlich unsere Fähigkeiten und Technologien verbessert.
 
 # Unser Team
 
@@ -52,7 +52,7 @@ Instagram: [Youtube Kanal](https://youtube.com/@r-zweikickers9124)
 
 TikTok: [Youtube Kanal](https://youtube.com/@r-zweikickers9124)
 
-Email: 
+Email: rzwei.kickers@hs-kl.de
 
 # Aktuelle Nachrichten und Events
 
