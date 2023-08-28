@@ -12,7 +12,6 @@
   - [Console commands im Simulator](Simulator-and-Playing Games#Console-commands-im-Simulator)
   - [Der Scene Graph](Simulator-and-Playing Games#Using-the-scene-graph)
 
-
 - [Skills and Cards](Skills-and-Cards)
   - [Skills](Skills-and-Cards#611-skills)
   - [Cards](Skills-and-Cards#612-cards)
