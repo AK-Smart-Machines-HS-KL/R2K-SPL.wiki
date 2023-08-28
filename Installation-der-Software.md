@@ -14,22 +14,21 @@ making
 differences and how-to debug, develop, optimize  
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+text   
+text   
+text   
+text   
+text   
+text   
+text   
+text   
+text   
+text   
+text   
+text   
+text   
+text   
+text   
 
 ## Installing on Ubuntu
 ### Setting Up
