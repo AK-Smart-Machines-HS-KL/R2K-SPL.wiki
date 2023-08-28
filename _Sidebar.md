@@ -1,8 +1,8 @@
 # R2K SPL Wiki
 
 - [Home](Home)
- - [Über den RoboCup SPL](Home#Über-den-RoboCup-SPL)
- - [Über die RZWEI-KICKERS](Home#Über-die-RZWEI-KICKERS)
+  - [Über den RoboCup SPL](Home#Über-den-RoboCup-SPL)
+  - [Über die RZWEI-KICKERS](Home#Über-die-RZWEI-KICKERS)
 
 - [Installation der Software](Installation-der-Software)
   - [git](Installation-der-Software#git)
