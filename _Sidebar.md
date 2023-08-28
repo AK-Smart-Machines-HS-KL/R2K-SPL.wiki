@@ -16,7 +16,7 @@
    - [Advanced tips](Simulator-and-Playing-Games#Advanced-tips)
 
 4. [Code Development: Behavior](Code-Development-Behavior)
-5. [Skills and Cards](Skills-and-Cards)
+5. [Code Development: Skills and Cards](Skills-and-Cards)
   - [Skills](Skills-and-Cards#611-skills)
   - [Cards](Skills-and-Cards#612-cards)
 6. [Code Development: Communication](Code-Development-Communication)
