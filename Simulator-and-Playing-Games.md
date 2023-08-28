@@ -1,4 +1,4 @@
-# A Simulator and Playing Games
+# Simulator and Playing Games
 ## Using the GUI
 selecting scenes  
 fast vs. normal game  
