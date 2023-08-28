@@ -1,4 +1,4 @@
-# 4 Code Development - Communication
+# 4 Code Development: Communication
 ## Compressed Team Communication
 SPLMessageHandler -> RobotMessage -> cognition.cpp (logging, modules, dann msg handler) 
 wir senden soviel components wie in das hard limit hineinpassen , prios werden bei msg. compile() beachtet, aktuell gibt es keine Prios (wir senden weniger als möglich, und das alle. Ausnahme zu Test-Zwecken: BNTP s.u.)   
@@ -61,3 +61,29 @@ communication
 - msg: EBC: disable switch removed,prios und ebc verbinden
 - msg: offen: UDP reconnect
 
+
+### class RobotMessage, RobotMessageHandler
+structure of a message (header, callback registry)  
+- getSize() ist compile time statisch pro componente  
+- variable size ist möglich, wird aber nur bei BNTP  
+- BNTP response hat bspw. size 0 -> am Ende 1 bit im bitfield   
+what are id's good for  player-number   
+- trailing bits sind random value   
+
+sample message (bit layout)  : see foto  
+sequence: RobotMessageHandler::start() -> connect() , local vs. net  
+sequence: RobotMessageHandler::send() -> compress(), when are the callbacks set?  
+sequence: RobotMessageHandler::receive() -> decompress() -> doCallbacks()
+
+## EventBasedCommunication
+Message budget in simulator vs. im game-controller  
+ebcMessageIntervalAdjust()  
+what gets monitored, urgent messages,   
+
+## Geometry, Pose
+changes and improvements here  
+fixed bug in RoboPose  
+
+## Experimental Features: Audio
+where to start?  
+tbw.
