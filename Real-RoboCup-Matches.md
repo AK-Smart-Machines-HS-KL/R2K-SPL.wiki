@@ -1,4 +1,4 @@
-# 5 Real RoboCup Matches
+# Real RoboCup Matches
 ## Tools
 bush, gamecontroller, ssh, logs directories  
 router (mit WPR). LAN zum PC, Zugriff auf Bots und GC möglich  
