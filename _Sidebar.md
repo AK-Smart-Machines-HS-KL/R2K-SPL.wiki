@@ -10,7 +10,7 @@
   - [Installation unter Ubuntu](Installation-der-Software#Installing-on-Ubuntu)
 
 - [Simulator, Playing Games](Simulator-and-Playing-Games)
-  - [GUI, Scenes](Simulator-and-Playing-Games#Using-the GUI)
+  - [GUI, Scenes](Simulator-and-Playing-Games#Using-the-GUI)
   - [Console commands im Simulator](Simulator-and-Playing-Games#Console-commands-im-Simulator)
   - [Der Scene Graph](Simulator-and-Playing-Games#Using-the-scene-graph)
 
