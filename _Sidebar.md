@@ -16,11 +16,12 @@
    - [Advanced tips](Simulator-and-Playing-Games#Advanced-tips)
 
 4. [Code Development: Behavior](Code-Development-Behavior)
-5. [Code Development: Communication](Code-Development-Communication)
-6. [Real RoboCup Matches](Real-RoboCup-Matches)
-
-[Skills and Cards](Skills-and-Cards)
+5. [Skills and Cards](Skills-and-Cards)
   - [Skills](Skills-and-Cards#611-skills)
   - [Cards](Skills-and-Cards#612-cards)
+
+6. [Code Development: Communication](Code-Development-Communication)
+7. [Real RoboCup Matches](Real-RoboCup-Matches)
+8. [Teach-In, hybrid AI](Teach-In-and-hybrid-AI)
 
 
