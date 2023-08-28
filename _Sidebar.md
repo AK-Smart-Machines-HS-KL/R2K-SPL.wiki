@@ -19,9 +19,7 @@
 5. [Skills and Cards](Skills-and-Cards)
   - [Skills](Skills-and-Cards#611-skills)
   - [Cards](Skills-and-Cards#612-cards)
-
 6. [Code Development: Communication](Code-Development-Communication)
-7. [Real RoboCup Matches](Real-RoboCup-Matches)
-8. [Teach-In, hybrid AI](Teach-In-and-hybrid-AI)
-
+7. [Teach-In, hybrid AI](Teach-In-and-hybrid-AI)
+8. [Real RoboCup Matches](Real-RoboCup-Matches)
 
