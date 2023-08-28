@@ -1,4 +1,4 @@
-# 4 Code Development: Communication
+# Code Development: Communication
 ## Compressed Team Communication
 SPLMessageHandler -> RobotMessage -> cognition.cpp (logging, modules, dann msg handler) 
 wir senden soviel components wie in das hard limit hineinpassen , prios werden bei msg. compile() beachtet, aktuell gibt es keine Prios (wir senden weniger als möglich, und das alle. Ausnahme zu Test-Zwecken: BNTP s.u.)   
