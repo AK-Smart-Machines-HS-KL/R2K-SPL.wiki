@@ -16,6 +16,22 @@ gamestates, #active bots, dynamic role assignment
 designed as module  
 wichtiges Konzept: cool down  
 
+## cards (updates during WM)
+- ReadyOppKickOff: driter Spieler ok
+- ReadyOwnKickOff: positionsänderung -> in config
+- ChaseBallCard -> split Offense/Defense, redundance vertrebar
+- ClearOwnHalfCard-> fast alle Tests auf anderes Behavior ist offf , inaktiv , durch ChaseBall ersetzt
+- DefaultCard: ok (Vekor -> Pose
+- DefenseCoverBack: needs improvemens ! ( 2 defender auf einer x Achse)
+- DefenseLongShot : trigger Punkte -> config
+- GoalShotCard: prob in precond kleiner als im Code , Feldtest
+- Passing: targetAbsolute wird berechnet, REVIEWS neended
+- R2K TeamCard: andere Aufsetellungen: aktiver (mind. 1 OFFENSE, trigger STRATEGIE
+- SearchForBall: parameters,  vor drehung last known, l. OK
+- SetCard: kopf bewegen erlaubt. OK
+- LED Handler: TeamMates im rechten Ohr OK
+
+
 ## Passing the ball
 wichtiges Konzept: how to sync the behavior of two or more robots?
 
