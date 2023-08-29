@@ -1,8 +1,9 @@
-# R2K SPL Wiki
+# R-ZWEI KICKERS -  unser Wiki 2023!
 
 1. [Home](Home)  
 [Über den RoboCup SPL](Home#Über-den-RoboCup-SPL)  
-[Über die RZWEI-KICKERS](Home#Über-die-RZWEI-KICKERS)
+[Über die RZWEI-KICKERS](Home#Über-die-RZWEI-KICKERS)  
+[Kontakt](Home#Where-you-can-find-us)  
 
 2. [Installation der Software](Installation-der-Software)  
 [git](Installation-der-Software#git)  
@@ -10,10 +11,10 @@
 [Installation unter Ubuntu](Installation-der-Software#Installing-on-Ubuntu)  
 
 3. [Simulator, Playing Games](Simulator-and-Playing-Games)  
-[GUI, Scenes](Simulator-and-Playing-Games#Using-the-GUI)  
-[Console commands im Simulator](Simulator-and-Playing-Games#Console-commands-im-Simulator)  
+[GUI, Verwendung von Scenes](Simulator-and-Playing-Games#Using-the-GUI)  
+[Console Kommandos im Simulator](Simulator-and-Playing-Games#Console-commands-im-Simulator)  
 [Der Scene Graph](Simulator-and-Playing-Games#Using-the-scene-graph)  
-[Advanced tips](Simulator-and-Playing-Games#Advanced-tips)  
+[Tipps und Tricks](Simulator-and-Playing-Games#Advanced-tips)  
 
 4. [Code Development: Behavior](Code-Development-Behavior)  
 [Einführung](Code-Development-Behavior#Overview)  
@@ -21,7 +22,7 @@
 [Strategiesteuerung in der R2KTeamCard ](Code-Development-Behavior#R2KTeamCard-and-friends)  
 [GoalShotCard](Code-Development-Behavior#GoalShotCard)  
 [Passpiel, Abstimmung zwischen zwei Robotern](Code-Development-Behavior#Passing-the-ball)  
-[Der Anstroß](Code-Development-Behavior#KickOff)  
+[Der Anstoß](Code-Development-Behavior#KickOff)  
 5. [Code Development: Skills and Cards](Skills-and-Cards)  
 [Skills](Skills-and-Cards#611-skills)  
 [Cards](Skills-and-Cards#612-cards)  
@@ -34,12 +35,12 @@
 
 7. [Teach-In, hybrid AI](Teach-In-and-hybrid-AI)
 
-8. [Real RoboCup Matches](Real-RoboCup-Matches)
-[Tools](Real-RoboCup-Matches#Tools)  
+8. [Real RoboCup Matches](Real-RoboCup-Matches)  
+[Tools und Utilities](Real-RoboCup-Matches#Tools)  
 [Deploying the code](Real-RoboCup-Matches#Deploying-the-code)  
 [Checklist 1: vor dem Match](Real-RoboCup-Matches#Checklist-before-the-match)  
 [Halbzeit Pause](Real-RoboCup-Matches#during-the-break)  
 [Checklist 2: nach dem Match](Real-RoboCup-Matches#after-the-match)  
 [Analyse der Log-Dateien](Real-RoboCup-Matches#Saving-and-analysing-the-logs)  
 
-9. [Frühere Projekte](Previous-Projects)
+9. [Frühere Projekte der R-ZWEI KICKERS](Previous-Projects)
