@@ -1,4 +1,4 @@
-# R-ZWEI KICKERS -  unser Wiki 2023!
+# R-ZWEI KICKERS - Wiki 2023!
 
 1. [Home](Home)  
 [Über den RoboCup SPL](Home#Über-den-RoboCup-SPL)  
