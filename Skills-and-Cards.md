@@ -1,12 +1,15 @@
-## Usefull functions, macros, and defines
-
-Was sind nützliche Macros bei B-Human?   
+## Usefull functions
+### functions
+tbw. 
+### Was sind nützliche Macros bei B-Human?   
 OUTPUT_TEXT()  
 PLOT()  
 ASSERT(), VERIFY()  
+debugging: DEBUG DRAW 
 
+### defines
 compiling: #ifdef TARGET_ROBOT  
-debugging: DEBUG DRAW  
+ 
 
 
 ## 6.1 Skills and Cards
