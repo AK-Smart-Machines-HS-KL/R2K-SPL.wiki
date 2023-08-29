@@ -1,4 +1,4 @@
-# Usefull macros functions and defines
+# Usefull macros, functions and defines
 ### functions
 tbw. 
 ### Was sind nützliche Macros bei B-Human?   
