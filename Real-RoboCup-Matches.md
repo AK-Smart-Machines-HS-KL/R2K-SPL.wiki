@@ -1,7 +1,19 @@
 # Real RoboCup Matches
 ## Tools
 bush, gamecontroller, ssh, logs directories  
-router (mit WPR). LAN zum PC, Zugriff auf Bots und GC möglich  
+
+
+
+# connecting the robots
+WLAN  
+- IP Adresse Roboter   
+- IP Adresse GameController
+
+
+LAN 
+- patch cable Robot - PC direkt, welche Adressen wo konfigurieren  
+    - Unterschiede Ubuntu vs. Windows  
+- LAN via Router router (mit WPR). LAN zum PC, Zugriff auf Bots und GC dabei auch per WLAN möglich 8-) 
 
 ## Deploying the code
 develop or optimize?  
