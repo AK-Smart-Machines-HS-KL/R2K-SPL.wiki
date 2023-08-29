@@ -3,7 +3,7 @@
 1. [Home](Home)  
 [Über den RoboCup SPL](Home#Über-den-RoboCup-SPL)  
 [Über die RZWEI-KICKERS](Home#Über-die-RZWEI-KICKERS)  
-[Kontakt](Home#Where-you-can-find-us)  
+[Wie ihr mitmachen könnt!](Home#Unser-Discord-Server)  
 
 2. [Installation der Software](Installation-der-Software)  
 [git](Installation-der-Software#git)  
