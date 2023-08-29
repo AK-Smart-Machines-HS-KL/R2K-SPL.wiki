@@ -7,7 +7,7 @@ Wir sind ein Team der Hochschule Kaiserslautern und nehmen regelmäßig an RoboC
 > Unser Ziel ist es, mit humanoiden Robotern Fußball zu spielen.
 
 
-## Über den RoboCup SPL
+# Über den RoboCup SPL
 
 Der RoboCup SPL (Standard Platform League) ist ein internationaler Roboterfußball-Wettbewerb, bei dem Teams aus der ganzen Welt gegeneinander antreten. Die Herausforderung liegt in der Entwicklung von Algorithmen und Strategien für autonome Roboter, die auf einem standardisierten Spielfeld Fußball spielen. Ziel des Wettbewerbs ist es, Forschung und Innovation im Bereich der künstlichen Intelligenz und Robotik voranzutreiben. Der RoboCup dient als Plattform für Wissenschaftler, Studenten und Technikbegeisterte, um ihre Fähigkeiten in einem kooperativen und wettbewerbsorientierten Umfeld unter Beweis zu stellen.
 
@@ -37,9 +37,8 @@ Andy Hobelsberger
 
 ??Ehemalige Mitglieder (Nisha, etc)??
 
-# Wie ihr mitmachen könnt - Unser Discord Server
-
-Den Discord Server joinen und am besten Wilhelm oder Thomas anschreiben.
+# Unser Discord Server
+Wie ihr mitmachen könnt:  Den Discord Server joinen und am besten Wilhelm oder Thomas anschreiben.
 [Unser Discord Server](https://discord.gg/DTHqaq2t)
 
 Wir suchen immer Studierende für Entwicklung, Social Media oder Organisation.
