@@ -1,6 +1,17 @@
-This is an excerpt of the Skills and Cards system introduced by B-Human for behavior control, as introduced in their 2019 code release, chapter 6.
+## Usefull functions, macros, and defines
+
+Was sind nützliche Macros bei B-Human?   
+OUTPUT_TEXT()  
+PLOT()  
+ASSERT(), VERIFY()  
+
+compiling: #ifdef TARGET_ROBOT  
+debugging: DEBUG DRAW  
+
 
 ## 6.1 Skills and Cards
+
+This is an excerpt of the Skills and Cards system introduced by B-Human for behavior control, as introduced in their 2019 code release, chapter 6.
 
 Decomposition and hierarchy are necessary to specify behaviors for complex tasks such as playing soccer. From 2013 to 2017, B-Human used a single hierarchy of CABSL [20] options to specify the behavior. This approach had some shortcomings: Adding or removing high level behaviors required modification of other options. This also meant that an option would often be in a different place than the conditions under which it would become active, which is not easy to maintain. Furthermore, some behaviors are simply not suitable to be modeled with finite state machines, need large calculations, or keep additional state. Some functionality was therefore outsourced to so-called _libraries_, which also spread closely related code across different places. Another minor point were static parameters that are normally defined explicitly in order to be able to load them from a configuration file or modify them from the simulator (cf. Section 3.3.5). Since the complete behavior was a single module, parameters for all options had to be defined in a single place (actually, a representation `BehaviorParameters` existed for that purpose). However, it was rather impractical to have all those parameters in one large file, and thus seldom used. In 2018, we already started to move away from a single hierarchy of CABSL options (cf. [24, p. 34]). The main problem with the _behavior options_ in 2018 was that they could not be passed any parameters, making them useless for behaviors such as walking to a point or doing a specific kick. On the other hand, this anonymity was a desired property to achieve exchangeability of behavior components. We realized that it might not be a good idea to try to fit all behavior levels in the same formalization, but instead split the behavior into two layers: one that would decide _what_ the robot should do, where options could easily be added or removed, and another one that would realize _how_ the robot fulfills this request. This insight has been the foundation of our new behavior framework which we call the _Skills and Cards_ system.
 
