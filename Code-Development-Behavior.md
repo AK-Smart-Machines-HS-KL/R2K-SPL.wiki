@@ -37,13 +37,3 @@ wichtiges Konzept: how to sync the behavior of two or more robots?
 
 ## KickOff
 wichtiges Konzept: timer, extended game info
-
-
-## Usefull functions, macros, and defines
-Was sind Macros bei B-Human? 
-OUTPUT_TEXT()  
-PLOT()  
-ASSERT(), VERIFY()  
-
-compiling: #ifdef TARGET_ROBOT  
-debugging: DEBUG DRAW  
