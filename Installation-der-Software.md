@@ -59,3 +59,18 @@ Folge diesen Anweisungen bis zum Abschnitt: 'Update and Upgrade Packages'. Dann 
 `sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd`
 
 Sobald alles fertig ist, gib `exit` in die Konsole ein, um WSL wieder zu verlassen.
+
+#### Git
+
+Zu guter letzt benötigen wir Git, um mit Versionskontrolle gemeinsam am Projekt arbeiten zu können. Downloade Git für dein Windows10-System und installiere es über folgenden Link:
+
+- https://git-scm.com/download/win
+
+Um Probleme mit der Zeichensetzung zu vermeiden und zu überprüfen, dass die Installation erfolgreich war, öffne erneut deine Powershell und gib folgende Befehle ein:
+
+`git config --global core.autocrlf input`
+`git config --global core.eol lf`
+
+### Die Codebase
+
+Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen.
