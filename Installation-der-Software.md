@@ -71,6 +71,17 @@ Um Probleme mit der Zeichensetzung zu vermeiden und zu überprüfen, dass die In
 `git config --global core.autocrlf input`
 `git config --global core.eol lf`
 
+Wenn diese Befehle ohne weiteren Kommentar durchlaufen, bedeutet dies, dass Git auf deinem System installiert ist und die Konfiguration der Zeichensetzung erfolgreich war.
+
 ### Die Codebase
 
-Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen.
+Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Hierzu öffnest du erneut die PowerShell und wechselst zunächst in das Verzeichnis `C:` mit Hilfe des Befehls
+
+`cd C:\` ❗ Wichtig! Vergiss nicht den Backslash, sonst wird das Verzeichnis gar nicht erst gewechselt. ❗ 
+
+Richte mit `mkdir R2K` einen Ordner für die Arbeit am Projekt ein, dieser darf wenn Du möchtest auch gerne anders als `R2K` heißen. Ich empfehle diesen Namen aber, weil dieses Setup auch in anderen Teilen dieses Wikis referenziert wird und Du damit im Zweifelsfall das gleiche Setup hast, wie im Wiki.
+
+Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier hinein klonen wir jetzt unser Repository. Führe dazu den folgenden Befehl aus:
+`git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git`
+
+❗ ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ ❗ 
