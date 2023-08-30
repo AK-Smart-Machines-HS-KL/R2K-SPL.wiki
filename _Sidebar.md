@@ -6,8 +6,8 @@
 [Wie ihr mitmachen könnt!](Home#Unser-Discord-Server)  
 
 2. [Installation der Software](Installation-der-Software)  
-[git](Installation-der-Software#git)  
-[Installation unter Windows](Installation-der-Software#Installing-on-Windows)  
+[Voraussetzungen](Installation-der-Software#Voraussetzungen)  
+[Installation unter Windows](Installation-der-Software#Installation-unter-Windows)  
 [Installation unter Ubuntu](Installation-der-Software#Installing-on-Ubuntu)  
 
 3. [Simulator, Playing Games](Simulator-and-Playing-Games)  
