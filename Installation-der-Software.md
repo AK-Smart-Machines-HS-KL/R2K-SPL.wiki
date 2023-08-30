@@ -90,10 +90,20 @@ Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier 
 
 #### Den Simulator bauen
 
-Nachdem du das Repository geklont hast, navigiere in der PowerShell zum Ordner `Make/2019`:
+Nachdem du das Repository geklont hast, navigiere in der PowerShell zum Ordner `Make/VS2019`:
 `cd R2K-SPL/Make/VS2019`
 Führe dort das folgende Kommando aus:
 `./generate`
 Dieses Kommando führt ein Skript aus, welches die notwendigen Konfigurationen vornimmt, damit das Projekt aus der IDE oder Konsole heraus gebaut werden kann. Wenn es erfolgreich durchgelaufen ist, sollte es in Deiner PowerShell wie im folgenden Bild aussehen.
 
 ![generateGood](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/2967dfab-e28e-4be8-8e97-83ec790970fd)
+
+Im nächsten Schritt möchten wir Visual Studio 2019 und darin die Datei `B-Human.sln` öffnen. Man findet diese Datei im Projektordner unter `R2K-SPL/Build/Windows/CMake`. Sobald Du die Datei geladen hast kannst du oben im Fenster in einem Dropdown-Menü die gewünschte Konfiguration (Debug, Develop, Release) laden. Nun hast du mehrere Optionen das Projekt zu bauen:
+
+- Rechtsklick im Solution-Explorer
+- mit dem Tastaturkürzel 'Strg + F5'
+- "Debug -> Start Without Debugging"
+
+Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
+
+![VisualStudioWhereButtons](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/92cdad5d-f28c-4651-8636-029549a8ddef)
