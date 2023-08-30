@@ -85,3 +85,15 @@ Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier 
 `git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git`
 
 ❗ ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ ❗ 
+
+📓 Ein gutes Indiz dafür, dass man es falsch gemacht hat ist, wenn das Repository quasi sofort geklont ist. Wegen der Rekursion sollte es eigentlich einen Moment dauern.
+
+#### Den Simulator bauen
+
+Nachdem du das Repository geklont hast, navigiere in der PowerShell zum Ordner `Make/2019`:
+`cd R2K-SPL/Make/VS2019`
+Führe dort das folgende Kommando aus:
+`./generate`
+Dieses Kommando führt ein Skript aus, welches die notwendigen Konfigurationen vornimmt, damit das Projekt aus der IDE oder Konsole heraus gebaut werden kann. Wenn es erfolgreich durchgelaufen ist, sollte es in Deiner PowerShell wie im folgenden Bild aussehen.
+
+![generateGood](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/2967dfab-e28e-4be8-8e97-83ec790970fd)
