@@ -13,6 +13,8 @@
 
 ## Installation unter Windows
 
+### Voraussetzungen / Ressourcen
+
 #### Visual Studio
 Zunächst installiere Visual Studio Community 2019 Version 16.11.2
 Der Code-Release von B-Human 2021 benötigt explizit Visual Studio Community 2019 Version 16.11.2. Neuere Versionen funktionieren nicht mit dem später in diesem Guide erwähnten Build-Prozess.
@@ -43,3 +45,17 @@ Der Simulator und alle dazugehörigen Dateien müssen mit CMake gebaut werden. B
 ❗ ❗  Bei der Installation möchtest du das Häkchen bei 'CMake zum System-PATH für alle Nutzer hinzufügen' setzen. ❗ ❗ 
 
 ![setPATH](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/0eda69c0-62b8-4f34-8be5-ecbf1b131e94)
+
+#### WSL
+WSL steht für 'Windows Subsystem for Linux' und befähigt Windows-Nutzer dazu eine Linux-Distribution unter Windows zu installieren. Wir brauchen WSL, um später an der CodeBase zu arbeiten, sowie für den Build-Prozess des Simulators.
+
+Zum Installieren von WSL findest Du hier eine Anleitung:
+- https://docs.microsoft.com/de-de/windows/wsl/setup/environment
+
+Folge diesen Anweisungen bis zum Abschnitt: 'Update and Upgrade Packages'. Dann starte WSL, indem Du `wsl` in der PowerShell oder im cmd-Terminal eingibst. Sobald WSL aktiv ist gib die folgenden Kommandos ein, um die notwendigen Packages und Module zu installieren:
+
+`sudo apt update && sudo apt upgrade`
+
+`sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd`
+
+Sobald alles fertig ist, gib `exit` in die Konsole ein, um WSL wieder zu verlassen.
