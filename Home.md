@@ -24,18 +24,59 @@ Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der 
 
 # Unser Team
 
-**Team Leader**
-Wilhelm Simus
+**Aktuelle Mitglieder des R2K-Kickers Teams**:
 
-**Scientific Lead**
-Prof. Adrian Müller
+Adrian Müller (Prof. Informatik): Scientific Lead, Hybride KI
+David Kostka (AI): Bilderkennung
+Philipp Stopp (abat+): Berater, Schiedsrichter - und Projektleiter für den Transfer der Inhalte auf Industrie 4.0 und KI Projekte
+Thomas Jäger (Master Informatik):  Kicks, Taktik, Bilderkennung, Audio 
+Wilhelm Simus (AI): Team Captain, Teach-In
 
-**Entwickler/Organisation**
-Thomas Jäger
-David Kostka
-Andy Hobelsberger
 
-??Ehemalige Mitglieder (Nisha, etc)??
+**2023**
+
+Andreas Hobelsberger (AI): Team Captain, Simulator, Communication, Card Development
+Connor Lismore (AI): Bilderkennung, Simulator, Learning
+
+**Gaststudenten 2023**
+Asfiya Aazim Shirsangi (CS), Bangalore: Deployment, Whistle Detection
+Mohammed Nooruddin Asrar (CS), Bangalore: Taktik, Log Analysis 
+Nischay Anand: Deployment
+
+**2022**
+Benjamin Veit (AI): Card Development
+Felix Mayer(AI): Teach-In, Q-Learning
+Jannis Schottler (AI): RobCup Junior League Weltmeister
+Markus Dauth (Master Informatik): Agiles Testen, Optimierung
+Niklas Thomas Ferdinand Schmidts (AI): Card Development
+
+
+**2021**
+Mike Hindi (AI): Bilderkennung
+
+**2020**
+Jonas Lambing(BBS KL): Cards, Deployment
+
+
+
+# Erfolgreich teilgenommene Events
+
+2023
+- Vize-Weltmeister RoboCup SPL - CHALLENGE SHIELD https://spl.robocup.org/results-2023/
+- GORE 4. Platz https://gore-event.github.io/
+
+
+2022
+- GORE 8. Platz https://www.robocup.de/en/gore-2022-en/
+
+2021
+- Workshop zu Anforderungen an die Bildannotation (http://smart-machines.hskl.de/event/workshop-image-annotation-requirements/)
+- GORE 2021 - German RoboCup Replacement Event – mehrere 5vs5 Remote Games.
+- RoboCup SPL 2021, in zwei lokalen Challenges 
+
+2020
+- the Open Robotic Workshop RoDEO 2021 , bei dem wir unsere Naos erfolgreich auf dem remote Spielfeld betrieben haben, Log-Daten gesammelt und zwei lokale Challenges in unserem eigenen Labor durchgeführt haben.
+
 
 # Unser Discord Server
 Wie ihr mitmachen könnt:  Den Discord Server joinen und am besten Wilhelm oder Thomas anschreiben.
@@ -55,7 +96,9 @@ TikTok: [Youtube Kanal](https://youtube.com/@r-zweikickers9124)
 
 Email: rzwei.kickers@hs-kl.de
 
-# Aktuelle Nachrichten und Events
+# Aktuelle Nachrichten und anstehende Events
+
+Pressebox HS KL [Hochschulteam holt Vizeweltmeisterschaft](https://www.pressebox.de/pressemitteilung/fachhochschule-kaiserslautern/Hochschulteam-holt-Vizeweltmeisterschaft/boxid/1165246)
 
 **Nächstes Event:**
 RowHow Workshop Dezember 2023, Hamburg 
