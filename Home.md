@@ -40,33 +40,45 @@ Wilhelm Simus (AI): Team Captain, Teach-In
 **2023**
 
 Andreas Hobelsberger (AI): Team Captain, Simulator, Communication, Card Development
+
 Connor Lismore (AI): Bilderkennung, Simulator, Learning
 
 **Gaststudenten 2023**
+
 Asfiya Aazim Shirsangi (CS), Bangalore: Deployment, Whistle Detection
+
 Mohammed Nooruddin Asrar (CS), Bangalore: Taktik, Log Analysis 
+
 Nischay Anand: Deployment
 
 **2022**
+
 Benjamin Veit (AI): Card Development
+
 Felix Mayer(AI): Teach-In, Q-Learning
+
 Jannis Schottler (AI): RobCup Junior League Weltmeister
+
 Markus Dauth (Master Informatik): Agiles Testen, Optimierung
+
 Niklas Thomas Ferdinand Schmidts (AI): Card Development
 
 
 **2021**
+
 Mike Hindi (AI): Bilderkennung
 
 **2020**
-Jonas Lambing(BBS KL): Cards, Deployment
 
+Jonas Lambing(BBS KL): Cards, Deployment
 
 
 # Erfolgreich teilgenommene Events
 
 2023
+
 - Vize-Weltmeister RoboCup SPL - CHALLENGE SHIELD https://spl.robocup.org/results-2023/
+
 - GORE 4. Platz https://gore-event.github.io/
 
 
@@ -75,14 +87,18 @@ Jonas Lambing(BBS KL): Cards, Deployment
 
 2021
 - Workshop zu Anforderungen an die Bildannotation (http://smart-machines.hskl.de/event/workshop-image-annotation-requirements/)
+
 - GORE 2021 - German RoboCup Replacement Event – mehrere 5vs5 Remote Games.
+
 - RoboCup SPL 2021, in zwei lokalen Challenges 
 
 2020
+
 - the Open Robotic Workshop RoDEO 2021 , bei dem wir unsere Naos erfolgreich auf dem remote Spielfeld betrieben haben, Log-Daten gesammelt und zwei lokale Challenges in unserem eigenen Labor durchgeführt haben.
 
 
 # Unser Discord Server
+
 Wie ihr mitmachen könnt:  Den Discord Server joinen und am besten Wilhelm oder Thomas anschreiben.
 [Unser Discord Server](https://discord.gg/DTHqaq2t)
 
