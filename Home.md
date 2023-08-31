@@ -27,9 +27,13 @@ Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der 
 **Aktuelle Mitglieder des R2K-Kickers Teams**:
 
 Adrian Müller (Prof. Informatik): Scientific Lead, Hybride KI
+
 David Kostka (AI): Bilderkennung
+
 Philipp Stopp (abat+): Berater, Schiedsrichter - und Projektleiter für den Transfer der Inhalte auf Industrie 4.0 und KI Projekte
+
 Thomas Jäger (Master Informatik):  Kicks, Taktik, Bilderkennung, Audio 
+
 Wilhelm Simus (AI): Team Captain, Teach-In
 
 
