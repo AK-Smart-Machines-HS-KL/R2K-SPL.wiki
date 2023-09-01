@@ -1,21 +1,21 @@
-## Voraussetzungen
+# Voraussetzungen
 
-### Unterstützte Betriebssysteme
+## Unterstützte Betriebssysteme
 - Ubuntu (ab 20.04)
 - Windows 10
 - MacOS
 
-### Unterstützte IDE:
+## Unterstützte IDE:
 - Visual Studio Community 2019 Version 16.11.2
 - Visual Studio Code
 - CodeLite
 - XCode
 
-## Installation unter Windows
+# Installation unter Windows
 
-### Voraussetzungen / Ressourcen
+## Voraussetzungen / Ressourcen
 
-#### Visual Studio
+### Visual Studio
 Zunächst installiere Visual Studio Community 2019 Version 16.11.2
 Der Code-Release von B-Human 2021 benötigt explizit Visual Studio Community 2019 Version 16.11.2. Neuere Versionen funktionieren nicht mit dem später in diesem Guide erwähnten Build-Prozess.
 
@@ -37,7 +37,7 @@ Führe die heruntergeladene Datei `vs_community.exe` aus, bis Du den 'Visual Stu
 
 Wähle abschließend 'Installieren' um die Installation von Visual Studio 2019 Community abzuschließen. Wir kommen später zu Visual Studio zurück, sobald alles installiert ist.
 
-#### CMake
+### CMake
 Der Simulator und alle dazugehörigen Dateien müssen mit CMake gebaut werden. Bevor wir das Repository aus dem Internet ziehen, müssen wir daher CMake installieren. Folge einfach dem unten stehenden Link, lade den Installer herunter und folge den Installationsanweisungen.
 
 ![CMakeInstaller](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/12cdc561-b814-4ae6-8d48-21e9a51cc0ff)
@@ -46,7 +46,7 @@ Der Simulator und alle dazugehörigen Dateien müssen mit CMake gebaut werden. B
 
 ![setPATH](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/0eda69c0-62b8-4f34-8be5-ecbf1b131e94)
 
-#### WSL
+### WSL
 WSL steht für 'Windows Subsystem for Linux' und befähigt Windows-Nutzer dazu eine Linux-Distribution unter Windows zu installieren. Wir brauchen WSL, um später an der CodeBase zu arbeiten, sowie für den Build-Prozess des Simulators.
 
 Zum Installieren von WSL findest Du hier eine Anleitung:
@@ -60,7 +60,7 @@ Folge diesen Anweisungen bis zum Abschnitt: 'Update and Upgrade Packages'. Dann 
 
 Sobald alles fertig ist, gib `exit` in die Konsole ein, um WSL wieder zu verlassen.
 
-#### Git
+### Git
 
 Zu guter letzt benötigen wir Git, um mit Versionskontrolle gemeinsam am Projekt arbeiten zu können. Downloade Git für dein Windows10-System und installiere es über folgenden Link:
 
@@ -73,7 +73,7 @@ Um Probleme mit der Zeichensetzung zu vermeiden und zu überprüfen, dass die In
 
 Wenn diese Befehle ohne weiteren Kommentar durchlaufen, bedeutet dies, dass Git auf deinem System installiert ist und die Konfiguration der Zeichensetzung erfolgreich war.
 
-### Die Codebase
+## Die Codebase
 
 Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Hierzu öffnest du erneut die PowerShell und wechselst zunächst in das Verzeichnis `C:` mit Hilfe des Befehls
 
@@ -88,7 +88,7 @@ Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier 
 
 📓 Ein gutes Indiz dafür, dass man es falsch gemacht hat ist, wenn das Repository quasi sofort geklont ist. Wegen der Rekursion sollte es eigentlich einen Moment dauern.
 
-#### Den Simulator bauen
+### Den Simulator bauen
 
 Nachdem du das Repository geklont hast, navigiere in der PowerShell zum Ordner `Make/VS2019`:
 `cd R2K-SPL/Make/VS2019`
@@ -108,20 +108,20 @@ Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
 
 ![VisualStudioWhereButtons](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/92cdad5d-f28c-4651-8636-029549a8ddef)
 
-## Installation unter Ubuntu (Linux)
+# Installation unter Ubuntu (Linux)
 
-### Voraussetzungen / Ressourcen
+## Voraussetzungen / Ressourcen
 
 ❗ Achtung: Der Simulator, sowie dazugehörige und dafür benötigte Komponenten und Software werden mit Ubuntu-Versionen neuer als 20.04 zwar funktionieren, es kann aber vereinzelt zu Problemen kommen, zu denen individuell nachgebessert werden muss. ❗ 
 
-#### Known Issues
+### Known Issues
 - VSCode: Installiert man VSCode über das Software-Center oder die Konsole, kann es sein, dass ein neueres Ubuntu Probleme damit hat und einige Funktionen der IDE nicht richtig funktionieren. Es wird empfohlen die `.deb`-Datei von der VSCode-Webseite herunterzuladen und VSCode damit zu installieren.
 - Clang: Es kann vorkommen, dass trotz scheinbar fehlerfreier Installation ein Fehler auftaucht, bei dem der C-Compiler sich darüber beschwert nicht richtig zu funktionieren. Der Fehler liest sich in etwa als `Clang can't build a simple test program`. In der Regel lässt sich dieser Fehler beheben, indem man die Paketliste aus dieser Anleitung nochmal installiert. Ubuntu repariert/aktualisiert dann bei einer Reinstallation alle möglicherweise fehlerhaften und/oder inaktuallen Pakete, was den Fehler bisher immer behoben hat.
 
-#### Visual Studio Code
+### Visual Studio Code
 Zunächst installiere Visual Studio Code. Dies geht normalerweise über das Software-Center oder, wenn man das bevorzugt, über die Konsole. Wie oben erwähnt kann die Version aus dem Paketmanager mit neueren Ubuntu-Versionen aber Probleme machen, weswegen wir empfehlen die `.deb`-Datei auf der Download-Seite von VSCode herunterzuladen: https://code.visualstudio.com/download
 
-#### Benötigte Packages und Software installieren
+### Benötigte Packages und Software installieren
 
 Man kann die benötigten Pakete und Software in Ubuntu einfach in einem Rutsch über die Konsole installieren. Gib die folgenden Kommandos ein, um die notwendigen Packages und Module zu installieren:
 
@@ -129,14 +129,14 @@ Man kann die benötigten Pakete und Software in Ubuntu einfach in einem Rutsch �
 
 `sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd`
 
-#### Git konfigurieren
+### Git konfigurieren
 
 Um Probleme mit der Zeichensetzung zwischen Betriebssystemen zu vermeiden, gib folgende Befehle in die Konsole ein:
 
 `git config --global core.autocrlf input`
 `git config --global core.eol lf`
 
-### Die Codebase
+## Die Codebase
 
 Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Wechsle hierzu mit dem `cd`-Befehl in das Verzeichnis deiner Wahl, in welches du das Repository klonen willst oder alternativ: Navigiere mit dem installierten File-Explorer zu diesem Ordner und öffne darin eine Konsole.
 
@@ -149,7 +149,7 @@ Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier 
 
 📓 Ein gutes Indiz dafür, dass man es falsch gemacht hat ist, wenn das Repository quasi sofort geklont ist. Wegen der Rekursion sollte es eigentlich einen Moment dauern.
 
-#### Den Simulator bauen
+### Den Simulator bauen
 
 Nachdem du das Repository geklont hast, öffne es mit VSCode. In VSCode öffne nun eine integrierte Konsole (im Menü `Ansicht>Konsole` oder über das Kürzel `Strg + Shift + ~`) und führe dort das folgende Kommando aus:
 `Make/VSCode/generate`
