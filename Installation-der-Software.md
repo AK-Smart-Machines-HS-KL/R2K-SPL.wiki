@@ -107,3 +107,70 @@ Im nächsten Schritt möchten wir Visual Studio 2019 und darin die Datei `B-Huma
 Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
 
 ![VisualStudioWhereButtons](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/92cdad5d-f28c-4651-8636-029549a8ddef)
+
+## Installation unter Ubuntu (Linux)
+
+### Voraussetzungen / Ressourcen
+
+❗ Achtung: Der Simulator, sowie dazugehörige und dafür benötigte Komponenten und Software werden mit Ubuntu-Versionen neuer als 20.04 zwar funktionieren, es kann aber vereinzelt zu Problemen kommen, zu denen individuell nachgebessert werden muss. ❗ 
+
+#### Known Issues
+- VSCode: Installiert man VSCode über das Software-Center oder die Konsole, kann es sein, dass ein neueres Ubuntu Probleme damit hat und einige Funktionen der IDE nicht richtig funktionieren. Es wird empfohlen die `.deb`-Datei von der VSCode-Webseite herunterzuladen und VSCode damit zu installieren.
+- Clang: Es kann vorkommen, dass trotz scheinbar fehlerfreier Installation ein Fehler auftaucht, bei dem der C-Compiler sich darüber beschwert nicht richtig zu funktionieren. Der Fehler liest sich in etwa als `Clang can't build a simple test program`. In der Regel lässt sich dieser Fehler beheben, indem man die Paketliste aus dieser Anleitung nochmal installiert. Ubuntu repariert/aktualisiert dann bei einer Reinstallation alle möglicherweise fehlerhaften und/oder inaktuallen Pakete, was den Fehler bisher immer behoben hat.
+
+#### Visual Studio Code
+Zunächst installiere Visual Studio Code. Dies geht normalerweise über das Software-Center oder, wenn man das bevorzugt, über die Konsole. Wie oben erwähnt kann die Version aus dem Paketmanager mit neueren Ubuntu-Versionen aber Probleme machen, weswegen wir empfehlen die `.deb`-Datei auf der Download-Seite von VSCode herunterzuladen: https://code.visualstudio.com/download
+
+#### Benötigte Packages und Software installieren
+
+Man kann die benötigten Pakete und Software in Ubuntu einfach in einem Rutsch über die Konsole installieren. Gib die folgenden Kommandos ein, um die notwendigen Packages und Module zu installieren:
+
+`sudo apt update && sudo apt upgrade`
+
+`sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd`
+
+#### Git konfigurieren
+
+Um Probleme mit der Zeichensetzung zwischen Betriebssystemen zu vermeiden, gib folgende Befehle in die Konsole ein:
+
+`git config --global core.autocrlf input`
+`git config --global core.eol lf`
+
+### Die Codebase
+
+Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Wechsle hierzu mit dem `cd`-Befehl in das Verzeichnis deiner Wahl, in welches du das Repository klonen willst oder alternativ: Navigiere mit dem installierten File-Explorer zu diesem Ordner und öffne darin eine Konsole.
+
+Richte mit `mkdir R2K` einen Ordner für die Arbeiten am Projekt ein, dieser darf wenn Du möchtest auch gerne anders als `R2K` heißen. Ich empfehle diesen Namen aber, weil dieses Setup auch in anderen Teilen dieses Wikis referenziert wird und Du damit im Zweifelsfall das gleiche Setup hast, wie im Wiki.
+
+Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier hinein klonen wir jetzt unser Repository. Führe dazu den folgenden Befehl aus:
+`git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git`
+
+❗ ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ ❗ 
+
+📓 Ein gutes Indiz dafür, dass man es falsch gemacht hat ist, wenn das Repository quasi sofort geklont ist. Wegen der Rekursion sollte es eigentlich einen Moment dauern.
+
+#### Den Simulator bauen
+
+Nachdem du das Repository geklont hast, öffne es mit VSCode. In VSCode öffne nun eine integrierte Konsole (im Menü `Ansicht>Konsole` oder über das Kürzel `Strg + Shift + ~`) und führe dort das folgende Kommando aus:
+`Make/VSCode/generate`
+
+Dies kopiert die Einstellungen von Make/VSCode/default_settings in den _.vscode_ ordner. Diese Settings sind nur ein Anfang. Konfiguriere dein VSCode so, wie du es gerne hast!
+
+Um empfehlenswerte Extentions zu installieren, navigiere zum Extentions Tab, gebe in die Suchleiste `@recommended` ein und drücke auf das Cloud Icon.
+
+📓 Notiz: Es ist möglich, dass die Workspace Settings nicht direkt von VSCode gesehen werden. Im diesem Fall muss VSCode neu gestartet werden.
+
+![recommended_extensions](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/2eb295f2-8e57-445c-9034-58c4da4dea01)
+
+Mit diesen Extensions ist das Arbeiten an diesem Projekt erleichtert:
+
+* CSV Dateien können als Preview geöffnet werden (r-click > open as preview)
+* Git Blame wird am Ende jeder Zeile angezeigt
+* mit /\*\* ENTER können Doxygen Comment Blocks generiert werden
+* Auf der unteren Taskleiste gibt es Build und Run Buttons für den Simulator
+
+![Buttons](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/13a96ccd-a3eb-49f3-bc2b-904901087c15)
+
+Der Code kann nun mit diesen Buttons gebaut werden, die Konfiguration (ob Debug, Develop oder Release) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
+
+Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
