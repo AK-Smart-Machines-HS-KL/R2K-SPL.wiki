@@ -1,3 +1,45 @@
+# Inhalt
+- <details>
+  <summary>
+  Voraussetzungen 
+  </summary>
+
+  * [Unterstützte Betriebssysteme](#unterstützte-betriebssysteme)
+  * [Unterstützte IDE](#unterstützte-ide)
+ </details>
+
+- <details>
+  <summary>
+  Installation unter Windows
+  </summary>
+
+  * [Voraussetzungen / Ressourcen](#voraussetzungen--ressourcen)
+    + [Visual Studio](#visual-studio)
+    + [CMake](#cmake)
+    + [WSL](#wsl)
+    + [Git](#git)
+  * [Die Codebase](#die-codebase)
+    + [Den Simulator bauen](#den-simulator-bauen)
+  </details>
+
+- <details>
+  <summary>
+  Installation unter Ubuntu (Linux)  
+  </summary>
+
+  * [Voraussetzungen / Ressourcen](#voraussetzungen--ressourcen-1)
+    + [Known Issues](#known-issues)
+    + [Visual Studio Code](#visual-studio-code)
+    + [Benötigte Packages und Software installieren](#benötigte-packages-und-software-installieren)
+    + [Git konfigurieren](#git-konfigurieren)
+  * [Die Codebase](#die-codebase-1)
+    + [Den Simulator bauen](#den-simulator-bauen-1)
+  </details>
+
+
+***
+
+
 # Voraussetzungen
 
 ## Unterstützte Betriebssysteme
@@ -5,7 +47,7 @@
 - Windows 10
 - MacOS
 
-## Unterstützte IDE:
+## Unterstützte IDE
 - Visual Studio Community 2019 Version 16.11.2
 - Visual Studio Code
 - CodeLite
