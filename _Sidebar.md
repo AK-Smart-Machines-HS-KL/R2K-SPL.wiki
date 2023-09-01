@@ -8,7 +8,7 @@
 2. [Installation der Software](Installation-der-Software)  
     + [Voraussetzungen](Installation-der-Software#Voraussetzungen)  
     + [Installation unter Windows](Installation-der-Software#Installation-unter-Windows)  
-    + [Installation unter Ubuntu](Installation-der-Software#Installing-on-Ubuntu)  
+    + [Installation unter Ubuntu](Installation-der-Software#Installation-unter-Ubuntu-Linux)  
 
 3. [Simulator, Playing Games](Simulator-and-Playing-Games)  
     + [GUI, Verwendung von Scenes](Simulator-and-Playing-Games#Using-the-GUI)  
