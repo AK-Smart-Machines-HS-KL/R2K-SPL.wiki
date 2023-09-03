@@ -18,11 +18,13 @@ Mehr dazu: [RoboCup.org](https://www.robocup.org) und [RoboCup SPL](https://spl.
 
 Die RZWEI KICKERS wurden in den Covid-Zeiten im Jahr 2020 gegründet und begannen mit wenigen Robotern und einem Mini-Feld im Labor der Hochschule. Seitdem hat das Team stetig Fortschritte gemacht, bis hin zum Full-Size SPL Feld in der Schwankhalle in St. Ingbert. 
 
-![NAOSchwankhalle](https://github.com/Petrify/r2k-spl/assets/25354977/ef6b51ce-c123-434e-8d6b-ee2ff24e3b23)
+<img src="https://github.com/Petrify/r2k-spl/assets/25354977/ef6b51ce-c123-434e-8d6b-ee2ff24e3b23" alt="drawing" width="1000" height="600"/>
 
 Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der SPL teilgenommen und kontinuierlich unsere Fähigkeiten und Technologien verbessert.
 
 # Unser Team
+
+<img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/ebd5d908-6234-466d-bf5d-e11613f6eb8f" alt="drawing" width="800" height="500"/>
 
 **Aktuelle Mitglieder des R2K-Kickers Teams**:
 
@@ -75,6 +77,8 @@ Jonas Lambing(BBS KL): Cards, Deployment
 
 # Erfolgreich teilgenommene Events
 
+<img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/10127f6c-d502-4c67-85f1-a114b8231da6" alt="drawing" width="600" height="400"/>
+
 2023
 
 - Vize-Weltmeister RoboCup SPL - CHALLENGE SHIELD https://spl.robocup.org/results-2023/
@@ -83,9 +87,11 @@ Jonas Lambing(BBS KL): Cards, Deployment
 
 
 2022
+
 - GORE 8. Platz https://www.robocup.de/en/gore-2022-en/
 
 2021
+
 - Workshop zu Anforderungen an die Bildannotation (http://smart-machines.hskl.de/event/workshop-image-annotation-requirements/)
 
 - GORE 2021 - German RoboCup Replacement Event – mehrere 5vs5 Remote Games.
@@ -134,5 +140,6 @@ B-Human Wiki
 
 # Dankeschön!
 
-PST, abat+
+Industriepartner abat+ & der Freundeskreis der Hochschule 
 
+Dankeschön für die langfristige Unterstützung und die erfolgreiche fachliche Zusammenarbeit.
