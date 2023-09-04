@@ -135,8 +135,10 @@ GORE April 2023, Hamburg
 
 
 # Ressourcen
-Team Paper
-B-Human Wiki
+
+[R2K Team Paper]() 
+
+[B-Human Wiki](https://wiki.b-human.de/master/)
 
 # Dankeschön!
 
