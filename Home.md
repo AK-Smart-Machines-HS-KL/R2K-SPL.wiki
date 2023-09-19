@@ -23,14 +23,19 @@ Mehr dazu: [RoboCup.org](https://www.robocup.org) und [RoboCup SPL](https://spl.
 
 Die RZWEI KICKERS wurden in den Covid-Zeiten im Jahr 2020 gegründet und begannen mit wenigen Robotern und einem Mini-Feld im Labor der Hochschule. Seitdem hat das Team stetig Fortschritte gemacht, bis hin zum Full-Size SPL Feld in der Schwankhalle in St. Ingbert. 
 
-<img src="https://github.com/Petrify/r2k-spl/assets/25354977/ef6b51ce-c123-434e-8d6b-ee2ff24e3b23" alt="drawing" width=33% height=33%>
+<img src="https://github.com/Petrify/r2k-spl/assets/25354977/ef6b51ce-c123-434e-8d6b-ee2ff24e3b23" align="right" alt="drawing" width=33% height=33%>
 
 Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der SPL teilgenommen und kontinuierlich unsere Fähigkeiten und Technologien verbessert.
+
+<br/><br/>
+<br/><br/>
+
 
 # Unser Team - Vize Weltmeister SPL, Challenge League 2023
 
 <img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/ebd5d908-6234-466d-bf5d-e11613f6eb8f" alt="drawing" width="800" height="500"/>
 
+<br/><br/>
 **Aktuelle Mitglieder des R2K-Kickers Teams**:
 
 ![20230706_162839](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/136337224/3aa685ca-ce2c-492b-847b-e1837c221fae)
