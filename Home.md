@@ -22,7 +22,7 @@ Die RZWEI KICKERS wurden in den Covid-Zeiten im Jahr 2020 gegründet und beganne
 
 Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der SPL teilgenommen und kontinuierlich unsere Fähigkeiten und Technologien verbessert.
 
-# Unser Team
+# Unser Team - Vize Weltmeister SPL, Challenge League 2023
 
 <img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/ebd5d908-6234-466d-bf5d-e11613f6eb8f" alt="drawing" width="800" height="500"/>
 
@@ -106,7 +106,9 @@ Jonas Lambing(BBS KL): Cards, Deployment
 # Unser Discord Server
 
 Wie ihr mitmachen könnt:  Den Discord Server joinen und am besten Wilhelm oder Thomas anschreiben.
-[Unser Discord Server](https://discord.gg/DTHqaq2t)
+[Unser Discord Server](https://discord.gg/DTHqaq2t). Unsere wöchentliches Treffen ist immer 
+
+###        Dienstags, 17.oo Uhr, online (Discord)
 
 Wir suchen immer Studierende für Entwicklung, Social Media oder Organisation.
 Es wird keinerlei Erfahrung vorausgesetzt. Bei uns gilt das Motto "Learning by Doing".
