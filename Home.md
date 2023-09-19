@@ -1,24 +1,29 @@
 # Willkommen bei den RZWEI KICKERS!
 
-<img src="https://github.com/Petrify/r2k-spl/assets/25354977/070860fc-7d6b-4e09-a93a-4e1605b034f8" alt="drawing" width="300" height="300"/>
+<img src="https://github.com/Petrify/r2k-spl/assets/25354977/070860fc-7d6b-4e09-a93a-4e1605b034f8" text-align=left alt="drawing" width=25% height=25%>
 
 Wir sind ein Team der Hochschule Kaiserslautern und nehmen regelmäßig an RoboCup SPL Events teil. 
 
-> Unser Ziel ist es, mit humanoiden Robotern Fußball zu spielen.
+Ziel der SPL ist es, mit humanoiden Robotern Fußball zu spielen - und irgendwann später eine menschliche Mannschaft zu besiegen.
+<p>
+<img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/136337224/3bcefdf7-791c-4a34-80ec-0755e9f5c8a8" align="left" width=50% height=50%>
 
 
 # Über den RoboCup SPL
 
-Der RoboCup SPL (Standard Platform League) ist ein internationaler Roboterfußball-Wettbewerb, bei dem Teams aus der ganzen Welt gegeneinander antreten. Die Herausforderung liegt in der Entwicklung von Algorithmen und Strategien für autonome Roboter, die auf einem standardisierten Spielfeld Fußball spielen. Ziel des Wettbewerbs ist es, Forschung und Innovation im Bereich der künstlichen Intelligenz und Robotik voranzutreiben. Der RoboCup dient als Plattform für Wissenschaftler, Studenten und Technikbegeisterte, um ihre Fähigkeiten in einem kooperativen und wettbewerbsorientierten Umfeld unter Beweis zu stellen.
+Der RoboCup SPL (Standard Platform League) ist ein internationaler Roboterfußball-Wettbewerb, bei dem Teams aus der ganzen Welt gegeneinander antreten. Die Herausforderung liegt in der Entwicklung von Algorithmen und Strategien für autonome Roboter, die auf einem standardisierten Spielfeld Fußball spielen. 
+<p>
+Ziel des Wettbewerbs ist es, Forschung und Innovation im Bereich der künstlichen Intelligenz und Robotik voranzutreiben. Der RoboCup dient als Plattform für Wissenschaftler, Studenten und Technikbegeisterte, um ihre Fähigkeiten in einem kooperativen und wettbewerbsorientierten Umfeld unter Beweis zu stellen.
 
 Mehr dazu: [RoboCup.org](https://www.robocup.org) und [RoboCup SPL](https://spl.robocup.org)
 
+<p>
 
 # Über die RZWEI-KICKERS
 
 Die RZWEI KICKERS wurden in den Covid-Zeiten im Jahr 2020 gegründet und begannen mit wenigen Robotern und einem Mini-Feld im Labor der Hochschule. Seitdem hat das Team stetig Fortschritte gemacht, bis hin zum Full-Size SPL Feld in der Schwankhalle in St. Ingbert. 
 
-<img src="https://github.com/Petrify/r2k-spl/assets/25354977/ef6b51ce-c123-434e-8d6b-ee2ff24e3b23" alt="drawing" width="1000" height="600"/>
+<img src="https://github.com/Petrify/r2k-spl/assets/25354977/ef6b51ce-c123-434e-8d6b-ee2ff24e3b23" alt="drawing" width=33% height=33%>
 
 Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der SPL teilgenommen und kontinuierlich unsere Fähigkeiten und Technologien verbessert.
 
@@ -27,6 +32,8 @@ Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der 
 <img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/ebd5d908-6234-466d-bf5d-e11613f6eb8f" alt="drawing" width="800" height="500"/>
 
 **Aktuelle Mitglieder des R2K-Kickers Teams**:
+
+![20230706_162839](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/136337224/3aa685ca-ce2c-492b-847b-e1837c221fae)
 
 Adrian Müller (Prof. Informatik): Scientific Lead, Hybride KI
 
@@ -106,7 +113,7 @@ Jonas Lambing(BBS KL): Cards, Deployment
 # Unser Discord Server
 
 Wie ihr mitmachen könnt:  Den Discord Server joinen und am besten Wilhelm oder Thomas anschreiben.
-[Unser Discord Server](https://discord.gg/DTHqaq2t). Unsere wöchentliches Treffen ist immer 
+[Unser Discord Server](https://discord.gg/pSPruthy6T). Unsere wöchentliche Treffen sind immer 
 
 ###        Dienstags, 17.oo Uhr, online (Discord)
 
