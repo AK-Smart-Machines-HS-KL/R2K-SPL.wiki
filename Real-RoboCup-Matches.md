@@ -3,8 +3,32 @@
 bush, gamecontroller, ssh, logs directories  
 
 
-
 # connecting the robots
+Multiple setups
+
+1. Schnelle Test, ohne GameController
+zwoogle4 (ubuntu ist einfach, da Windows nativ LAN mit Internet für hotspot voraussetzt)
+pass: nao1234
+WLAN 10.0.50.x 
+Naos 1..12
+GC= ???
+
+2. Archer c7 spannt zwoogle4
+password Archer ???
+? fire up -> ok
+remote, deployment WLAN
+
+3. own Turnier Modus, incl. Logs 
+Archer c7 spannt zwoogle4 UND LAN switch-tree (2+x Netgear switch) 
+Logs 
+LAN 192.168.50.x
+4. real Turnier
+- kein WLAN .50.
+
+
+
+
+
 WLAN  
 - IP Adresse Roboter   
 - IP Adresse GameController
