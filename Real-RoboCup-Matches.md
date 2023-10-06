@@ -8,7 +8,7 @@ GameController Repo: [GameController Repo](https://github.com/RoboCup-SPL/GameCo
 
 ```git clone https://github.com/RoboCup-SPL/GameController3```
 
-Anschließend sollte man mit dem Kommando  ```node --version``` überprüfen, ob die richtige Nodejs Version installiert ist (muss > 14. sein).  
+Anschließend sollte man mit dem Kommando  ``` node --version ``` überprüfen, ob die richtige Nodejs Version installiert ist (muss > 14. sein).  
 
 Um Nodejs zu updaten: 
 ```
