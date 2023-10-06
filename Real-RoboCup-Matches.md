@@ -1,7 +1,14 @@
 # Real RoboCup Matches
 ## Tools
-bush, gamecontroller, ssh, logs directories  
+bush, ssh, logs directories  
 
+### GameController
+
+GameController Repo: [Repo](https://github.com/RoboCup-SPL/GameController3)
+
+```git clone https://github.com/RoboCup-SPL/GameController3```
+
+Anschließend sollte man mit dem Kommando `` 
 
 # connecting the robots
 Multiple setups
