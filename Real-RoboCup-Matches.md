@@ -18,7 +18,7 @@ sudo n latest
 
 Jetzt sollte man eine neue Version haben (sehr wahrscheinlich 20.8.0). Um alte Versionen zu entfernen ```sudo n prune```.
 
-Die Version nochmal checken mit ``node --version```.
+Die Version nochmal checken mit ``` node --version ```.
 
 Danach kann das Frontend des GameControllers compiled werden.
 Siehe Anleitung auf [GameController Repo](https://github.com/RoboCup-SPL/GameController3)
