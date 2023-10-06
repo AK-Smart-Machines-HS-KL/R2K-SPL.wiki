@@ -2,9 +2,20 @@
 ## Tools
 bush, ssh, logs directories  
 
-### GameController
+### GameController - die schnelle Installation
+
+B-Human verwaltet unter [GameController3/releases](https://github.com/RoboCup-SPL/GameController3/releases) binare Distributionen für Windows und Linux.
+
+Für Windows: zip download, auspacken in frischen Ordner, GameController.bat starten -> fertig.
+
+Für Linux: to be tested
+
+### GameController - selbst kompilieren
+
+Die Anleitung umfasst mehrere Tools, die installiert werden müssen. Details im Readme.md auf 
 
 GameController Repo: [GameController Repo](https://github.com/RoboCup-SPL/GameController3)
+
 
 ```git clone https://github.com/RoboCup-SPL/GameController3```
 
