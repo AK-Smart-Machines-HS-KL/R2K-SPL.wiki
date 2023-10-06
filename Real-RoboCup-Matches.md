@@ -4,11 +4,38 @@ bush, ssh, logs directories
 
 ### GameController
 
-GameController Repo: [Repo](https://github.com/RoboCup-SPL/GameController3)
+GameController Repo: [GameController Repo](https://github.com/RoboCup-SPL/GameController3)
 
 ```git clone https://github.com/RoboCup-SPL/GameController3```
 
-Anschließend sollte man mit dem Kommando `` 
+Anschließend sollte man mit dem Kommando ``ǹode --version``` überprüfen, ob die richtige Nodejs Version installiert ist (muss > 14. sein).  
+
+Um Nodejs zu updaten: 
+```
+sudo npm install -g n
+sudo n latest
+```
+
+Jetzt sollte man eine neue Version haben (sehr wahrscheinlich 20.8.0). Um alte Versionen zu entfernen ```sudo n prune```.
+
+Die Version nochmal checken mit ``node --version```.
+
+Danach kann das Frontend des GameControllers compiled werden.
+Siehe Anleitung auf [GameController Repo](https://github.com/RoboCup-SPL/GameController3)
+```
+cd frontend
+npm ci
+npm run build
+```
+Der GameController wird mit dem Befehl compiled:
+```
+cargo build
+```
+
+Um ihn zu starten:
+```
+cargo run
+```
 
 # connecting the robots
 Multiple setups
