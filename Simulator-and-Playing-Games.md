@@ -30,7 +30,7 @@ Wichtige Dateien in Config\Scenarios\Default
 * defaultPoseProvider.cfg Wo stehen die Naos by default. Wir haben insgesamt sechs Spieler-Rollen definiert (offense|defense) x (left|middle|right), und zwei Torwart Rollen (goalieOse|goalieForwardPose). Die Rollen werden den fünf Spielern dynamisch zugewiesen, je nach Spielstand, verbleibender Spielzeit, und Zahl der Ausfälle ("penalties", oder technischer Defekt). Der Code für die Taktik-Steuerung findet sich in der <project directory>Src\Modules\BehaviorControl\BehaviorControl\Cards\R2K\R2K_TeamCard.cpp
 
 Wichtige Dateien in Config\Scenarios\Default\BehaviorControl
-* Ein RoboCup SPL Spiel kennt unterschiedliche Situation: Anstoß ("kick-off"), Freistoß ("free kick"), normales Spiel ("normal play") u.v.a.m. Je Situation müssen sich die Roboter unterschiedlich verhalten, z.Bsp. darf muss man beim gegnerischen Freistoß ("opponent free kick") warten bis die gegnerische Mannschaft den Ball berührt hat. Dies wird durch viele, jeweils angepasste Programmabschnitte ("cards") gesteuert. Den Zusammenhang zwischen Situation und Code regelt die gameplayCard.cfg. Die "cards" (.cpp Code) sind in mehreren Ordnern in <project directory>Src\Modules\BehaviorControl\BehaviorControl\Cards organisiert.
+* Ein RoboCup SPL Spiel kennt unterschiedliche Situation ("game states"): Anstoß ("kick-off"), Freistoß ("free kick"), normales Spiel ("normal play") u.v.a.m. Je Situation müssen sich die Roboter unterschiedlich verhalten, z.Bsp. darf muss man beim gegnerischen Freistoß (game state "opponent free kick") warten bis die gegnerische Mannschaft den Ball berührt hat. Dies wird durch viele, jeweils angepasste Programmabschnitte ("cards") gesteuert. Den Zusammenhang zwischen Situation und Code regelt die gameplayCard.cfg. Die "cards" (.cpp Code) sind in mehreren Ordnern in <project directory>Src\Modules\BehaviorControl\BehaviorControl\Cards organisiert.
 
 
 `ownKickoff = {
@@ -52,6 +52,26 @@ Wichtige Dateien in Config\Scenarios\Default\BehaviorControl
 `
 </nobr>
 ## Console commands im Simulator  
+Die Console findet sich nach dem Starten einer Scene ganz oben im SceneGraph. Sie erlaubt 
+* das Steuern der Simulation (z.B. setzen des "game state" - s.o. gameplayCard.cfg)
+* Information und Anweisungen an ausgewählte Roboter zu senden und zu lesen
+* hat eine sehr hilfreiche Auto-Completion, für commands und auch für deren Parameter
+* und ein help 
+
+`help gc
+  gc initial | ready | set | playing | finished | goalByFirstTeam | goalBySecondTeam | kickOffFirstTeam | kickOffSecondTeam | ...`
+
+Empfehlung: 
+
+1. gc ready --> Roboter laufen auf ihre Anstoß-Position
+2. gc playing -> das Spiel startet
+
+
+Weitere nützliche Kommandos 
+* `gc goalByFirstTeam` ein Tor "vergeben"
+* `mvb 0 0 200`  den Ball am Mittelkreis fallen lassen
+* Einen Roboter mit Doppel-Click selektieren, dann `mv 100 200 240`
+ 
 console commands im Simulator  
 auto completion   
 gamestates: gc ready ... playing  
