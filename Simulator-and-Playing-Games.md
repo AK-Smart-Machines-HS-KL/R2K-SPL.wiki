@@ -15,6 +15,9 @@ SimRobot liest Informationen beim Starten (File/Open) aus der ausgewählten "Sce
 
 Empfehlung: nach dem Starten mit File/Open/GameFast.ros2 beginnen. "Fast" bedeutet, die rechen-aufwändige Simulationen der Kameras und der Positionsbestimmung im Simulator sind deaktiviert, die Roboter erhalten die Umgebungsinformation direkt vom Simulator ("ground truth"). 
 
+Empfehlung: Eine sehr informative Scene ist die "OneTeamPerceptOracle". Im SceneGraph wird dort je Robot unter field/worldstate eine Darstellung seiner internen Sicht anzeigt. 
+![View "worldstate"](https://wiki.b-human.de/coderelease2022/images/simrobot/fieldview.png)
+
 Mehr Infos unter  [BHuman Manual: Scene Views](https://wiki.b-human.de/coderelease2021/simrobot/#scene-view)
 
 ## Konfiguration 
@@ -68,23 +71,29 @@ Empfehlung:
 
 
 Weitere nützliche Kommandos 
-* `gc goalByFirstTeam` ein Tor "vergeben"
+* `gc goalByFirstTeam` ein Tor "pfeifen"
 * `mvb 0 0 200`  den Ball am Mittelkreis fallen lassen
-* Einen Roboter mit Doppel-Click selektieren, dann `mv 100 200 240`
+* Einen Roboter mit Doppel-Click selektieren, dann `mv 100 200 240`, bewegt ihn zu dieser Positon
+* `dr debugDrawing3d:representation:RobotInfo` zeigt die Roboter Nummer über den Köpfen
  
-console commands im Simulator  
-auto completion   
-gamestates: gc ready ... playing  
-gamestates: other important states  
-help command  
-verweis auf B-Human Wiki  
-2019 report see  all commands console 
-
+Kommandos werden an alle aktiven Spieler (Roboter) gesendet. Die eventuelle Fehlermeldung "Syntax Error" wird deswegen mehrfach angezeigt. 
 
 ## Using the scene graph
-display information: behavior, teamBehavior  
+
+Für die Code Entwicklung werden typischerweise folgende Views aus dem Scene Graph benötigt
+* Das Spielfeld: Doppel-Click auf "RoboCup"
+* Je Roboter: robot_i/annotations/behavior: zeigt game-state und Zustand ("state") des Roboters 
+* Je Roboter:  robot_i/annotations/teamBehavior: zeigt 
+    * seine "Role"; supporter0 : letzter Spieler (meist der Torwart) - kein Spieler ist hinter mir, supporter1 - ein Spieler ist hinter mir, usw. 
+    * "captain" - welcher Spieler ist dem Ball am nächsten. 
+    * TeamActivity, teammatesRoles: zur Bedeutung s. R2KTeamCard
+
 ## Advanced tips
-getting and seting representations  
- .ros tricks and usefull commands  
-plot (s.a. macros), usefull for debugging 
- 
+* Plots: Zum Tracken von Werten aus den Representations kann man diese in einem oder mehreren Plots anzeigen lassen: [zur Beschreibung](vpd orientationX representation:InertialData:angle:x)
+
+Im Code sind die default Parameter mit dem Makro "DEFINES_PARAMETERS()" gut erkennbar, im Kopf der Dateien, gelistet. Diese Werte können mit 
+* `get parameters:DefenseLongShotCard` zeigt die aktuellen Werte der <projectdir>\Src\Modules\BehaviorControl\BehaviorControl\Cards\R2K\DefenseLongShotCard.cpp
+* Darunter erscheint das `set` Kommando. Hier können diese Werte überschrieben werden, und mit return an die Roboter gesendet werden.
+
+Weitere Verwendungen von `get` und `set` s. [Robot commands](https://wiki.b-human.de/coderelease2021/simrobot/#robot-commands)
+
