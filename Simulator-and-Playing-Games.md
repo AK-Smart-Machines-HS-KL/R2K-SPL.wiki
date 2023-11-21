@@ -29,11 +29,19 @@ Wichtige Dateien in <project directory>\Config\
 
 
 Wichtige Dateien in Config\Scenarios\Default
+
+* defaultPoseProvider.cfg Wo stehen die Naos by default. Wir haben insgesamt sechs Spieler-Rollen definiert 
+    * (offense|defense) x (left|middle|right), 
+    * und zwei Torwart Rollen (goaliePose|goalieForwardPose). 
+
+Die insgesamt acht Rollen werden den fünf Spielern dynamisch zugewiesen, je nach Spielstand, verbleibender Spielzeit, und Zahl der Ausfälle ("penalties", oder technischer Defekt). Der Code für diese Taktik-Steuerung findet sich in der <project directory>Src\Modules\BehaviorControl\BehaviorControl\Cards\R2K\R2K_TeamCard.cpp
+
 * threads.cfg Welche Threads im Nao stellen welche Information ("representation") bereit. Hier muss man strukturelle Änderung am Code eintragen
-* defaultPoseProvider.cfg Wo stehen die Naos by default. Wir haben insgesamt sechs Spieler-Rollen definiert (offense|defense) x (left|middle|right), und zwei Torwart Rollen (goalieOse|goalieForwardPose). Die Rollen werden den fünf Spielern dynamisch zugewiesen, je nach Spielstand, verbleibender Spielzeit, und Zahl der Ausfälle ("penalties", oder technischer Defekt). Der Code für die Taktik-Steuerung findet sich in der <project directory>Src\Modules\BehaviorControl\BehaviorControl\Cards\R2K\R2K_TeamCard.cpp
 
 Wichtige Dateien in Config\Scenarios\Default\BehaviorControl
-* Ein RoboCup SPL Spiel kennt unterschiedliche Situation ("game states"): Anstoß ("kick-off"), Freistoß ("free kick"), normales Spiel ("normal play") u.v.a.m. Je Situation müssen sich die Roboter unterschiedlich verhalten, z.Bsp. darf muss man beim gegnerischen Freistoß (game state "opponent free kick") warten bis die gegnerische Mannschaft den Ball berührt hat. Dies wird durch viele, jeweils angepasste Programmabschnitte ("cards") gesteuert. Den Zusammenhang zwischen Situation und Code regelt die gameplayCard.cfg. Die "cards" (.cpp Code) sind in mehreren Ordnern in <project directory>Src\Modules\BehaviorControl\BehaviorControl\Cards organisiert.
+* Ein RoboCup SPL Spiel kennt unterschiedliche Situation ("game states"): Anstoß ("kick-off"), Freistoß ("free kick"), normales Spiel ("normal play") u.v.a.m. Je Situation müssen sich die Roboter unterschiedlich verhalten, z. Bsp. muss man beim gegnerischen Freistoß (game state "opponent free kick") warten bis die gegnerische Mannschaft den Ball berührt hat. Dies wird durch viele, jeweils angepasste Programmabschnitte ("cards") gesteuert. 
+
+Den Zusammenhang zwischen Situation und Code regelt die gameplayCard.cfg, hier ein Auszug:
 
 
 `ownKickoff = {
@@ -54,6 +62,9 @@ Wichtige Dateien in Config\Scenarios\Default\BehaviorControl
 };
 `
 </nobr>
+
+Die "cards" (.cpp Code) sind in mehreren Ordnern in <project directory>Src\Modules\BehaviorControl\BehaviorControl\Cards organisiert. 
+
 ## Console commands im Simulator  
 Die Console findet sich nach dem Starten einer Scene ganz oben im SceneGraph. Sie erlaubt 
 * das Steuern der Simulation (z.B. setzen des "game state" - s.o. gameplayCard.cfg)
