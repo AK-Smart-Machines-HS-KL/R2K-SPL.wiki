@@ -10,6 +10,8 @@
     + [Installation unter Windows](Installation-der-Software#Installation-unter-Windows)  
     + [Installation unter Ubuntu](Installation-der-Software#Installation-unter-Ubuntu-Linux)  
 
+2a. [Einrichten von SSH-Keys](SSH-Keys)
+
 3. [Simulator, Playing Games](Simulator-and-Playing-Games)  
     + [GUI, Verwendung von Scenes](Simulator-and-Playing-Games#Using-the-GUI)  
     + [Console Kommandos im Simulator](Simulator-and-Playing-Games#Console-commands-im-Simulator)  
