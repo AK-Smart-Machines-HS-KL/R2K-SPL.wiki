@@ -231,4 +231,8 @@ Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
 
 ## Kindschen Modus
 
+![Anleitung von RobotLab](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/92cdad5d-f28c-4651-8636-029549a8ddef)
+
 ## RoboCup Spieler
+
+Genau, wie die Anleitung von RobotLab, allerdings wird eine spezielle ```.opn```-Datei benötigt. Die kann per Email oder in Discord erfragt werden.
