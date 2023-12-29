@@ -1,19 +1,26 @@
-- <details>
-  <summary>
-  R2K Objekterkennung 
-  </summary>
-</details>
-
-- <details>
-  <summary>
-  PlayersDeeptector 
-  </summary>
-</details>
+# Table of Contents
+1. [R2K Objekterkennung](#r2k-objekterkennung)
+   - [Voraussetzungen](#voraussetzungen)
+   - [Setup](#setup)
+   - [Repository klonen](#repository-klonen)
+   - [Datensätze herunterladen](#datensätze-herunterladen)
+   - [Die virtuelle Umgebung installieren](#die-virtuelle-umgebung-installieren)
+   - [Arbeiten mit Jupyter Notebooks](#arbeiten-mit-jupyter-notebooks)
+   - [Weights & Biases](#weights--biases)
+   - [Datenvorverarbeitung](#datenvorverarbeitung)
+   - [Bounding Boxes](#bounding-boxes)
+   - [TFRecords](#tfrecords)
+   - [Die Vorverarbeitungspipeline](#die-vorverarbeitungspipeline)
+   - [Trainieren des Modells](#trainieren-des-modells)
+   - [Evaluation](#evaluation)
+   - [Testkonzept](#testkonzept)
+2. [PlayersDeeptector](#playersdeeptector)
+   - [Übersicht](#übersicht)
+   - [Wie man das CNN anwendet](#wie-man-das-cnn-anwendet)
+   - [Links zum Thema CNN und ObjectDetection](#links-zum-thema-cnn-und-objectdetection)
 
 
 # R2K Objekterkennung
-
-[[_TOC_]]
 
 ## Voraussetzungen
 
@@ -68,7 +75,7 @@ pip install -r requirements.txt
 
 Die virtuelle Umgebung enthält den Kernel zum Ausführen der Jupyter Notebooks, deshalb muss man darauf achten, den Richtigen auszuwählen. Welcher Kernel gerade aktiv ist, sieht man ganz rechts in der oberen Leiste.
 
-![Screenshot_2022-01-02_at_11.02.44](uploads/b431d884b348679d6577ab9161df10f2/Screenshot_2022-01-02_at_11.02.44.png)
+<img width="272" alt="Screenshot_2022-01-02_at_11 02 44" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/f16ac0a4-8533-41e8-91cc-d07309a99c02">
 
 Oder alternativ mit der Tastenkombination ```ctrl + shift + P``` gefolgt von der Eingabe
 Notebook: Select Kernel.
@@ -104,11 +111,12 @@ Mit der Tastenkombination ctrl + shift + P gefolgt von der Eingabe _Jupyter: Cre
 
 Befindet man sich in einem Notebook, zeigt Visual Studio Code in der Leiste am oberen Rand des Bildschirms die wichtigsten Funktionen an. Die folgende Abbildung zeigt diese: Eine Code Zelle hinzufügen, eine Text Zelle hinzufügen und mit der Auswahl _Run All_ kann man alle Zellen mit einem Klick ausführen.
 
-![Screenshot_2022-01-02_at_16.21.05](uploads/aacdc8a114114f48361eafe557a2f5a6/Screenshot_2022-01-02_at_16.21.05.png)
+<img width="266" alt="Screenshot_2022-01-02_at_16 21 05" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/b9ea5856-373a-4bd4-aca7-e566c1094e91">
 
 An dieser Stelle besonders erwähnenswert ist, der _Variables Explorer_. Dieser lässt einen während der Laufzeit die Werte alle Variablen einsehen.
 
-![Screenshot_2022-01-02_at_16.23.15](uploads/1cc8e171548f0c10ba4f773a1f9def50/Screenshot_2022-01-02_at_16.23.15.png)
+<img width="141" alt="Screenshot_2022-01-02_at_16 23 15" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/4e844138-7cd4-4789-bcea-4a2d7087f652">
+
 
 Nützlich zum Debugging: Vorausgesetzt man hat eine Code Zelle ausgewählt, kann man diese mit der Taste ```F10``` Zeile für Zeile ausführen. 
 
@@ -172,7 +180,7 @@ die Farben werden Schwarz-Weiß umgewandelt.
 Zu jedem Bild existiert eine Annotation in Form von Bounding Boxes, die jedes
 Objekt auf dem Bild umranden.
 
-![Screenshot_2022-01-02_at_16.33.00](uploads/933fcb379e01a9c74a88bc30fcbbbd9c/Screenshot_2022-01-02_at_16.33.00.png)
+<img width="298" alt="Screenshot_2022-01-02_at_16 33 00" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/b1e5e91f-029a-4f0f-ab6e-f2e76fae14cd">
 
 Im Folgenden wird erklärt, wie man mit Bounding Boxes arbeitet, 
 gefolgt von einer Erläuterung der gesamten Vorverarbeitungspipeline.
@@ -190,7 +198,7 @@ Es gilt zunächst zwei Hauptkonventionen zu unterscheiden:
 
 Folgende Grafik zeigt die genannten Punkte:
 
-![Screenshot_2022-01-02_at_16.35.40](uploads/3a8e24e4bdd087f5fa844f1ab6d6e432/Screenshot_2022-01-02_at_16.35.40.png)
+<img width="320" alt="Screenshot_2022-01-02_at_16 35 40" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/d54d0f9d-aa8f-4d13-a864-f1f210e7c846">
 
 Zum Umrechnen gelten folgende Formeln:
 
@@ -292,7 +300,8 @@ Die Pipeline besteht aus:
 
 Die Annotationen liegen meist in Form von csv oder txt Dateien vor.
 
-![Screenshot_2022-01-02_at_16.47.18](uploads/76d2e52cf8bab313fb17b3d6e34c5e1e/Screenshot_2022-01-02_at_16.47.18.png)
+<img width="238" alt="Screenshot_2022-01-02_at_16 47 18" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/b1f1192d-9d92-4b39-b289-8674f0177273">
+
 
 In der Tabelle kann man erkennen, dass jedes Objekt eine Zeile darstellt.
 Das bedeutet, hat ein Bild mehrere Objekte, so gibt es mehrere Zeilen in der \textit{csv}-Datei.
@@ -396,7 +405,8 @@ Für jede Zelle dieses Grids gibt das Model eine Vorhersage ab, ob und wo sich d
 befindet. Diese Vorhersage enthält die Koordinaten der Bounding Box und die Confidence,
 eine Aussage über die Wahrscheinlichkeit der Vorhersage.
 
-![Screenshot_2022-01-02_at_17.06.19](uploads/9846d82be459d382d6e1775b8775f334/Screenshot_2022-01-02_at_17.06.19.png)
+<img width="252" alt="Screenshot_2022-01-02_at_17 06 19" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/4e112611-dd69-43f1-97b2-1e9c86517620">
+
 
 Im Programmcode werden die Vorhersagen anhand des Confidence Wertes gefiltert. Konkret bedeutet das, dass eine Vorhersage nur als Objekt wahrgenommen wird, wenn der Confidence Wert über
 60 Prozent liegt. Die 60 Prozent Grenze ist nicht fest vorgegeben und kann verändert werden.
@@ -413,7 +423,8 @@ Der Code zur Funktion findet sich in ```/model/model.py```. Im Grunde wird hier
 Ground-Truth mit dem Output des Modells vergleichen und ein Fehlerwert berechnet.
 Dies geschieht nach den Formeln:
 
-![Screenshot_2022-01-02_at_17.09.09](uploads/976f12ed1ff53c119f744d3c771fb693/Screenshot_2022-01-02_at_17.09.09.png)
+<img width="290" alt="Screenshot_2022-01-02_at_17 09 09" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/f2dffdba-0781-4ace-98d8-cf46ffc5d300">
+
 
 Mit der Formel 2.6 wird der Fehler der Lokalisation berechnet und mit Formel 2.7
 der Fehler über die Größe der Bounding Box. 
@@ -516,8 +527,8 @@ Merkmale gelernt hat, die in den Testdaten nicht vorkommen. Daraufhin sinkt das 
 für die Trainingsdaten weiter, während es für die Testdaten steigt. Dieser Punkt ist in einem
 Machine Learning Projekt unvermeidbar.
 
-![Screenshot_2022-01-02_at_17.16.36](uploads/0fbc8584f11c047be23f8b37eb966dbd/Screenshot_2022-01-02_at_17.16.36.png)
 
+<img width="359" alt="Screenshot_2022-01-02_at_17 16 36" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/837cc477-5d7f-45f9-af05-6b104221c7cb">
 
 
 Wie man in Abbildung \ref{fig:overfitting} erkennen kann, tritt der Punkt des \textit{Overfitting}
@@ -530,11 +541,11 @@ Es gibt drei Optimierungsmöglichkeiten, um Overfittung zu vermeiden.
 - Die Anzahl der Parameter im Modell reduzieren (Modell kleiner machen)
 - Regularisierung benutzen
 
-![Screenshot_2022-01-02_at_17.18.06](uploads/53a5d38ab44d7bd4b1d44704ebdbb8d2/Screenshot_2022-01-02_at_17.18.06.png)
+<img width="302" alt="Screenshot_2022-01-02_at_17 18 06" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/1c7fa74e-c3f2-41c8-8695-bd437c164540">
 
 Abbildung 8 zeigt den Einfluss von Data Augmentation und der Verkleinerung des Modells. Wie man sieht, haben beide Techniken zusammen angewendet den größten Effekt.Von ursprünglich 24,000 Bildern, wurde die Anzahl durch Data Augmentation um 20% (5000 Bilder) erhöht. Der Zeitpunkt des Overfitting verlagert sich bei diesem Modell um ungefähr 16 Epochen nach hinten.
 
-![Screenshot_2022-01-02_at_17.19.12](uploads/ab60f2bb5b3d1b058b9e96d4d084e49e/Screenshot_2022-01-02_at_17.19.12.png)
+<img width="297" alt="Screenshot_2022-01-02_at_17 19 12" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/f7130d11-c273-45c0-8bc5-f77d4cd802e7">
 
 Wie man sieht, hat eine Verkleinerung um 35 % des Modells nur einen kleinen Effekt 
 auf die mAP.
@@ -551,7 +562,7 @@ Um zu messen, ob eine Objekterkennung des Modells erfolgreich ist, wird die Metr
 Intersection over Union (IoU) genutzt. Sie gibt die Überlappung der vorhergesagten 
 Box mit der Ground-Truth Box an.
 
-![Screenshot_2022-01-02_at_17.39.01](uploads/0732d7ce59f2b548a856436bd10a149f/Screenshot_2022-01-02_at_17.39.01.png)
+<img width="299" alt="Screenshot_2022-01-02_at_17 39 01" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/05238772-0ecf-4540-8e77-d444fd94b252">
 
 
 Abbildung 9 zeigt die IoU zwischen einer Ground-Truth Box in Grün
@@ -571,15 +582,18 @@ Darüber hinaus existieren noch die weiteren Fälle:
 - **False Negative (FN)**: Eine Ground-Truth Box, die garnicht entdeckt wurde.
 - **True Negative (TN)**: Ist nicht relevant. Betrachtet die erfolgreiche Vorhersage einer nicht existenten Ground-Truth Box.
 
-Darausfolgt als Definition für Precision und Recall:
+Daraus folgt als Definition für Precision und Recall:
 
-![Screenshot_2022-01-02_at_17.42.51](uploads/3f32a98afd128a3bc189925aba5da5f8/Screenshot_2022-01-02_at_17.42.51.png)
+
+<img width="316" alt="Screenshot_2022-01-02_at_17 42 51" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/70d69622-564f-4595-9a51-3753f5747cba">
+
 
 Eine hohe Precision deutet darauf hin, dass viele Vorhersagen korrekt getroffen wurden.
 Ein hoher Recall Wert impliziert, dass die meisten Objekte gefunden wurden. Der Zusammenhang 
 der beiden Werten lässt in einer Precision-Recall Kurve visuell zeigen.
 
-![Screenshot_2022-01-02_at_17.44.00](uploads/3804c11fda9aaa61f8e9612627cd4957/Screenshot_2022-01-02_at_17.44.00.png)
+<img width="263" alt="Screenshot_2022-01-02_at_17 44 00" src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/5d7a2ac0-d7cc-4985-ab97-1002b7b2c991">
+
 
 Am Anfang ist die Precision hoch, da noch wenige fehlerhafte Erkennungen vorliegen (niedrige FP). Viele Objekte wurden jedoch noch nicht erkannt (hohe FN), was zu einem niedrigem Recall
 führt. Mit zunehmender Betrachtung weiterer Vorhersagen steigt der Recall, da mehr und mehr Objekte erkannt werden. Allerdings treten auch mehr Fehler auf, was zu einer Verringerung der Precision führt.
@@ -741,7 +755,8 @@ Im Branch eperimental-objectdetection ist eine Version mit Anchor Boxes, die abe
 
 ## Übersicht
 
-![Screenshot_from_2021-07-31_15-38-41](uploads/d573d49ce12699763df39625bd0059be/Screenshot_from_2021-07-31_15-38-41.png)
+![Screenshot_from_2021-07-31_15-38-41](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/d579f487-04b7-436b-9590-25827e402888)
+
 
 ---
 Note: Zur Übersichtlichkeit wurden viele Representations weggelassen.
@@ -846,12 +861,13 @@ rzweiConvModel.apply();
 ```
 
 Der Output ist ein Tensor mit den Dimensionen 10 * 8 * 5. Wie in folgender Grafik sehen kann (made by David).
-
-![Screenshot_from_2021-08-16_19-12-12](uploads/237b6d477add4bc59eacdd1dcbc6d206/Screenshot_from_2021-08-16_19-12-12.png)
  
+![Screenshot_from_2021-08-16_19-12-12](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/97f9848d-50bb-4bb3-b9e3-e4ef31543d4a)
+
 Die 3. Dimension ist ein Feature Vektor der Länge 5 (Für jede Zelle des Rasters wird ein Feature Vektor geschätzt).
 
-![Screenshot_from_2021-08-16_19-12-29](uploads/3e2b8a9d04be25ad228322ce868d97eb/Screenshot_from_2021-08-16_19-12-29.png)
+![Screenshot_from_2021-08-16_19-12-29](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/4a51885b-7199-42b5-a2d8-d82ba95e86ae)
+
 
 Der Feature Vektor enthält folgendes:
 
@@ -906,7 +922,7 @@ Man muss diese lokalen Koordinaten in globale Pixelkoordinaten transformieren.
 
 Dies geschieht mit der Formel:
 
-![Screenshot_from_2021-08-17_08-52-25](uploads/136b06dfa1cc48f0bd9c8029619c522b/Screenshot_from_2021-08-17_08-52-25.png)
+![Screenshot_from_2021-08-17_08-52-25](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/afe8e958-2dbf-48cb-9fa5-2529ee157847)
 
 
 m x n -> steht für unser 10x8 Raster
@@ -983,8 +999,7 @@ Anschließend können wir auch den Abstand zur BBox berechnen. Dazu konstruieren
 
 Wenn ein Objekt erkannt wird, kann sich dieses natürlich über mehrere Zellen strecken. Dadurch kann es vorkommen, dass ein Objekt mehrmals erkannt wird. Wie man auf folgendem Bild (geklaut von David) sieht:
 
-![Screenshot_from_2021-08-17_20-01-28](uploads/e10575b7d57c890c309e73d28007068c/Screenshot_from_2021-08-17_20-01-28.png)
-
+![Screenshot_from_2021-08-17_20-01-28](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/6dd574fe-3d13-4bf6-b5f0-16a26f0a6d88)
 
 Zu diesem Zweck existiert der Non-Maximum Supression Algorithmus.
 
