@@ -231,7 +231,7 @@ Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
 
 ## Kindschen Modus
 
-![Anleitung von RobotLab](https://www.robotlab.com/hubfs/NAO%20V6%202.8.7%20Guide.pdf?hsCtaTracking=22aaeced-52b8-4bdc-8e1a-869a379ad39e%7Cdf690622-6b7f-4607-8531-15a4862cf0ae)
+[Anleitung von RobotLab](https://www.robotlab.com/hubfs/NAO%20V6%202.8.7%20Guide.pdf?hsCtaTracking=22aaeced-52b8-4bdc-8e1a-869a379ad39e%7Cdf690622-6b7f-4607-8531-15a4862cf0ae)
 
 ## RoboCup Spieler
 
