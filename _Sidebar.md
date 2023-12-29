@@ -50,5 +50,5 @@
 
 9. [Frühere Projekte der R-ZWEI KICKERS](Previous-Projects)
     + [R2K Objekterkennung](Previous-Projects#R2K-Objekterkennung)
-    + [PlayersDeeptector](Previous-Projects#PlayersDeeptector)
+    + [PlayersDeeptector (B-Human Code)](Previous-Projects#PlayersDeeptector)
 
