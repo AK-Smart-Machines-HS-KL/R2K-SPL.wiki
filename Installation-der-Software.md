@@ -231,7 +231,7 @@ Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
 
 ## Kindschen Modus
 
-![Anleitung von RobotLab](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/92cdad5d-f28c-4651-8636-029549a8ddef)
+![Anleitung von RobotLab](https://www.robotlab.com/hubfs/NAO%20V6%202.8.7%20Guide.pdf?hsCtaTracking=22aaeced-52b8-4bdc-8e1a-869a379ad39e%7Cdf690622-6b7f-4607-8531-15a4862cf0ae)
 
 ## RoboCup Spieler
 
