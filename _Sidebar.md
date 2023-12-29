@@ -8,7 +8,8 @@
 2. [Installation der Software](Installation-der-Software)  
     + [Voraussetzungen](Installation-der-Software#Voraussetzungen)  
     + [Installation unter Windows](Installation-der-Software#Installation-unter-Windows)  
-    + [Installation unter Ubuntu](Installation-der-Software#Installation-unter-Ubuntu-Linux)  
+    + [Installation unter Ubuntu](Installation-der-Software#Installation-unter-Ubuntu-Linux) 
+    + [Den NAO flashen](Installation-der-Software#Den-NAO-flashen) 
 
 2a. [Einrichten von SSH-Keys](SSH-Keys)
 
