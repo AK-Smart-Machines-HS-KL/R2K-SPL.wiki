@@ -36,6 +36,14 @@
     + [Den Simulator bauen](#den-simulator-bauen-1)
   </details>
 
+- <details>
+  <summary>
+  Den NAO flashen  
+  </summary>
+* [Kindschen-Modus](#kindschen)
+* [RoboCup-Spieler](#robocup)
+</details>
+
 
 ***
 
