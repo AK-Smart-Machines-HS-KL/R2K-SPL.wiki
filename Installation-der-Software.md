@@ -40,8 +40,9 @@
   <summary>
   Den NAO flashen  
   </summary>
-* [Kindschen-Modus](#kindschen)
-* [RoboCup-Spieler](#robocup)
+  
+  * [Kindschen-Modus](#kindschen)
+  * [RoboCup-Spieler](#robocup)
 </details>
 
 
