@@ -49,3 +49,6 @@
     + [Analyse der Log-Dateien](Real-RoboCup-Matches#Saving-and-analysing-the-logs)  
 
 9. [Frühere Projekte der R-ZWEI KICKERS](Previous-Projects)
+    + [R2K Objekterkennung](Previous-Projects#R2K-Objekterkennung)
+    + [PlayersDeeptector](Previous-Projects#PlayersDeeptector)
+
