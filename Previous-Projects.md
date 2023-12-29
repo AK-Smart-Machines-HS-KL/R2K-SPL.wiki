@@ -14,7 +14,7 @@
    - [Trainieren des Modells](#trainieren-des-modells)
    - [Evaluation](#evaluation)
    - [Testkonzept](#testkonzept)
-2. [PlayersDeeptector](#playersdeeptector)
+2. [PlayersDeeptector (B-Human Code)](#playersdeeptector)
    - [Übersicht](#übersicht)
    - [Wie man das CNN anwendet](#wie-man-das-cnn-anwendet)
    - [Links zum Thema CNN und ObjectDetection](#links-zum-thema-cnn-und-objectdetection)
