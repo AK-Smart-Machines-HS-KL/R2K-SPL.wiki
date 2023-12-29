@@ -41,8 +41,8 @@
   Den NAO flashen  
   </summary>
   
-  * [Kindschen-Modus](#kindschen)
-  * [RoboCup-Spieler](#robocup)
+  * [Kindschen Modus](#kindschen)
+  * [RoboCup Spieler](#robocup)
 </details>
 
 
@@ -225,3 +225,10 @@ Mit diesen Extensions ist das Arbeiten an diesem Projekt erleichtert:
 Der Code kann nun mit diesen Buttons gebaut werden, die Konfiguration (ob Debug, Develop oder Release) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
 
 Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
+
+
+# Den NAO flashen
+
+## Kindschen Modus
+
+## RoboCup Spieler
