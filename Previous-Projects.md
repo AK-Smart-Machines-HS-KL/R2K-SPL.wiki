@@ -737,7 +737,7 @@ Um die Reproduzierbarkeit der Tests zu gewährleisten ist es wichtig, von beiden
 (R2K-Objectdetection und r2k_robocup) den Branch und Commit anzugeben, sowie möglicherweise auch ein Tag. Zusätzlich kann während des Tests ein Log erstellt werden und anschließend als gezippter Datensatz auf der Dropbox hinterlegt werden. Der Dropbox Link kann daraufhin in der Testtabelle ergänzt werden.
 
 
-# PlayersDeeptector
+# PlayersDeeptector (B-Human Code)
 
 Der PlayersDeeptector ist ein Modul, welches mit Hilfe eines Convolutional Neural Network Roboter im Kamerabild der oberen Kamera lokalisiert.
 
@@ -750,8 +750,6 @@ Der aktuelle **PlayersDeeptector** kann nur Roboter erkennen. Der Output des CNN
 Im Branch eperimental-objectdetection ist eine Version mit Anchor Boxes, die aber noch nicht so gut funktioniert.
 
 ---
-
-[[_TOC_]]
 
 ## Übersicht
 
