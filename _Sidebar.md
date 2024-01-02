@@ -22,7 +22,7 @@
 4. [Code Development: Behavior](Code-Development-Behavior)  
     + [Einführung](Code-Development-Behavior#Overview)  
     + [Meine erste Card](Code-Development-Behavior#Programming-my-first-card)  
-    + [Programmierung der Verhaltensteuerung] (Code-Development-Behavior#ReferenceCard)
+    + [Programmierung der Verhaltensteuerung](Code-Development-Behavior#ReferenceCard)
     + [Strategiesteuerung in der R2KTeamCard ](Code-Development-Behavior#R2KTeamCard-and-friends)  
     + [GoalShotCard](Code-Development-Behavior#GoalShotCard)  
     + [Passpiel, Abstimmung zwischen zwei Robotern](Code-Development-Behavior#Passing-the-ball)  
