@@ -26,7 +26,7 @@ Unsere Programmierpraxis: `postconditions() {!preconditions()}`, mit Ausnahmen. 
 Hinweis: die - neue - Aktivität  (einer neuen Card) muss im ENUM(Activity) in Src\Representations\BehaviorControl\BehaviorStatus.h manuell eingetragen werden. Das gleiche gilt übrigens für (neue) Skills. 
 
 ## ReferenceCard  
- 
+ to be written 
 
 ## R2KTeamCard and friends
 TeamateRoles, PlayerRole, TeamBehaviorStatus  
