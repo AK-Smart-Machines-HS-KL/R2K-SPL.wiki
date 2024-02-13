@@ -89,7 +89,7 @@ Führe die heruntergeladene Datei `vs_community.exe` aus, bis Du den 'Visual Stu
 Wähle abschließend 'Installieren' um die Installation von Visual Studio 2019 Community abzuschließen. Wir kommen später zu Visual Studio zurück, sobald alles installiert ist.
 
 ### CMake
-Der Simulator und alle dazugehörigen Dateien müssen mit CMake gebaut werden. Bevor wir das Repository aus dem Internet ziehen, müssen wir daher CMake installieren. Folge einfach dem unten stehenden Link, lade den Installer herunter und folge den Installationsanweisungen.
+Der Simulator und alle dazugehörigen Dateien müssen mit CMake gebaut werden. Bevor wir das Repository aus dem Internet ziehen, müssen wir daher CMake installieren. Folge einfach (diesem Link)[https://cmake.org/download/], lade den Installer herunter (in der angegebenen Liste die .msi-Datei) und folge den Installationsanweisungen.
 
 ![CMakeInstaller](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/12cdc561-b814-4ae6-8d48-21e9a51cc0ff)
 
