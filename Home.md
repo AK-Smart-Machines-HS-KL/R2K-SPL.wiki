@@ -33,7 +33,8 @@ Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der 
 
 # Unser Team - Vize Weltmeister SPL, Challenge League 2023
 
-<img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/ebd5d908-6234-466d-bf5d-e11613f6eb8f" alt="drawing" width="800" height="500"/>
+<img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/5b3fa6d3-04ee-4b19-adef-801052d71bcc" alt="drawing" width="800" height="500"/>
+
 
 <br/><br/>
 **Aktuelle Mitglieder des R2K-Kickers Teams**:
