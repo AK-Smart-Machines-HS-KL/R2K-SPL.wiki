@@ -109,7 +109,7 @@ Folge diesen Anweisungen bis zum Abschnitt: 'Update and Upgrade Packages'. Dann 
 
 `sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd`
 
-Sobald alles fertig ist, gib `exit` in die Konsole ein, um WSL wieder zu verlassen.
+Sobald alles fertig ist, gib `exit` in die Konsole ein, um WSL wieder zu verlassen. Es wird empfohlen nach der Installation aller notwendigen Komponenten in WSL das System neu zu starten.
 
 ### Git
 
