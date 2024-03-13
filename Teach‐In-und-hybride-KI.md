@@ -1,11 +1,33 @@
-## Teach-In
+## Motivation
 
-Als Teach-In bezeichnen wir folgendes Szenario:
-- unsere Roboter handeln anhand des Card Stacks im implementierten [Skills und Cards](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards) - System
-- ein menschlicher Operator kann während einer Simulation in dieses Geschehen eingreifen und einem Roboter eine alternative Handlungsweise vorschlagen. Dies wird gemacht, in dem - mit Hilfe eines Controllers - die Kontrolle übernommen, der Roboter gesteuert und die gespielte Sequenz an Aktionen aufgenommen wird.
-- diese Interventionen werden einer Datenanalyse unterzogen, welche strategisch wertvolle Handlungen ermittelt
-- über eine bestimmte Karte im Stapel, die Teach-In-Card, wird in bekannten Aufzeichnungen nach einer aktuell sinnvollen Strategie gesucht und entsprechendes Handeln eingeleitet. Die Teach-In-Card wird vom Roboter z.B. in einer unbekannten Spielsituation gezogen, wenn bereits häufigere, als eigene Karten implementierte, Standard-Situationen nicht qualifiziert haben. Sie erlaubt das Trainieren sinnvoller Handlungen ohne für jeden Randfall ein eigenes Verhalten zu überlegen und implementieren zu müssen.
-- die Datenanalyse ermittelt auf Dauer auch besonders häufig gebrauchte oder besonders erfolgreiche Strategien, welche dann wiederum die Entwicklung voran treiben, weil sie Verhalten identifizieren, welches man mit einer eigenen Karte optimieren kann.
+Während das von B-Human entwickelte [Skills und Cards](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards)-System für eine sinnvolle hierarchische Abfolge strategischer Handlungen sorgt und die Implementierung von komplexem Verhalten durch das Schreiben von Verhaltenskarten stark erleichtert wird, ist die Wartung dieses Systems an Strategien alles andere als einfach. Je mehr Strategien für den Card-Stack implementiert werden, desto komplexer wird deren Verwaltung. Die Pre- und Post-Conditions müssen immer passen und die Strategien nicht gegenseitig interferieren. Beim Hinzufügen einer einzigen Strategie müssen potentiell mehrere Karten angefasst und überarbeitet werden, um die Strategie sinnvoll ins Geschehen zu integrieren. Es wäre vorteilhaft dieses System nutzen zu können, aber das Einarbeiten von Strategien in den Card Stack zu automatisieren. Gleichzeitig erlaubt es einem Coding-Laien, aber Fußball-Experten, bekannte Standard-Situationen mit dem Controller einzuspielen ohne die Codebase dafür anfassen zu müssen.
+
+## Teach-In in unserer Codebase (Übersicht)
+
+Als Teach-In werden in der Robotik im Allgemeinen Verfahren bezeichnet, in denen einem Roboter ein bestimmter Ablauf von Aktionen vorgemacht wird, vom Roboter als Sequenz abgespeichert wird und anhand eines vorher definierten Triggers wieder abgespielt wird: z.B. ein Roboterarm wird auf eine Sequenz von Positionen eingestellt, die ihn etwas von einer Position greifen, an eine andere Position bewegen und dort ablegen lassen. Als Trigger könnte ein Bildsensor erkennen, ob auf der vorher definierten Startposition ein blaues Objekt liegt.
+
+Teach-In als Verfahren lässt sich also recht einfach in einer Sequenz beschreiben:
+- Aufnahme: Sequenz von Aktionen aufnehmen
+- Binding: Trigger festlegen
+- Deployment: Sequenzen von Aktionen anhand von vorher definierten und aktivierten Triggern abspielen
+
+Für unsere Fußball spielenden Roboter spielt sich das Teach-In in etwa wie folgt ab:
+- **Aufnahme**:
+    - im Simulator `SimRobot` wird eine Spielsituation simuliert
+    - zunächst spielen die simulierten Roboter anhand der im Card Stack implementierten Karten vollautomatisch
+    - ein menschlicher Operator kann in entscheidenden Situationen (spätere Trigger-Points) in das Geschehen eingreifen, mit einem Controller die Kontrolle über einen Roboter übernehmen und eine alternative Handlungsweise einspielen
+    - der Roboter wird hierzu mit dem Controller gesteuert und die gespielte Sequenz an Aktionen wird in einem passenden Dateiformat aufgenommen
+- **Binding**:
+    - damit Roboter möglichst genau eine gegebene Spielsituation erkennen können, wird mit jeder Sequenz an Aktionen auch ein Abbild des Roboter-Weltmodells gespeichert, zu dem Zeitpunkt, als das Teach-In getriggert wurde
+    - die aufgenommenen Interventionen werden einer Datenanalyse unterzogen, welche aus den Weltmodellen die relevanten Parameter ermittelt, die nötig sind, damit ein Roboter die gegebene Spielsituation wiedererkennen kann
+    - die so ermittelten Weltbild-Parameterlisten werden als Trigger an geeigneter Stelle festgehalten
+- **Deployment**:
+    - damit Roboter das erlernte Verhalten im Spiel strategisch deployen können, wird in das Kartensystem eine neue Karte eingeführt, die Teach-In-Card
+    - wenn die Teach-In-Card qualifiziert, wird in bekannten Aufzeichnungen nach einer aktuell sinnvollen Strategie gesucht und entsprechendes Handeln eingeleitet
+- **Patching**:
+    - die Datenanalyse ermittelt auf Dauer auch besonders häufig gebrauchte oder besonders erfolgreiche Strategien, welche dann wiederum die Entwicklung voran treiben, weil sie Verhalten identifizieren, welches man mit einer eigenen Karte optimieren kann
+
+## Der Teach-In Code
 
 ### Teach-In Cards
 
