@@ -229,10 +229,42 @@ Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
 
 # Den NAO flashen
 
-## Kindschen Modus
+## Vom Fußball- in den Kindchen-Modus
 
-[Anleitung von RobotLab](https://www.robotlab.com/hubfs/NAO%20V6%202.8.7%20Guide.pdf?hsCtaTracking=22aaeced-52b8-4bdc-8e1a-869a379ad39e%7Cdf690622-6b7f-4607-8531-15a4862cf0ae)
+Als Kindchen-Modus bezeichnen wir intern den vom Hersteller gestellten Modus mit dem NAOQi Betriebssystem, welches standardmäßig in Schul-Settings eingesetzt wird. Zu Einsätzen außerhalb des RoboCup (z.B. in der Lehre) kann man einem NAO das Default-Image wieder aufspielen. 
 
-## RoboCup Spieler
+### Vorbereitung
 
-Genau, wie die Anleitung von RobotLab, allerdings wird eine spezielle ```.opn```-Datei benötigt. Die kann per Email oder in Discord erfragt werden.
+Zur Vorbereitung sollte man 4 Dinge bereit halten:
+
+1. Den NAO Flasher (Download [hier](https://www.aldebaran.com/en/support/nao-6/downloads-softwares))
+2. Ein Image-File mit dem [Betriebssystem NAOQi](https://www.robotlab.com/hubfs/2.8.7.4_20210820_094013.opn) vom Hersteller
+3. Einen unformatierten USB-Stick
+4. Einen (bestenfalls) voll aufgeladenen NAO
+
+### Flashen
+
+Das Flashen selbst ist dank des Flasher-Programms ziemlich einfach:
+
+1. Kopiere das Betriebssystem auf den USB-Stick
+- Starte den Flasher im Admin-Modus (Rechtsklick + "Als Administrator ausführen" oder mit "sudo" unter Linux)
+- Suche in der Dateisuche nach der OPN-Datei mit dem Betriebssystem-Image und wähle sie an
+- Wähle aus dem Dropdown-Menü den vorbereiteten USB-Stick
+- Starte den Prozess mit dem Button `Write`
+- Das Konsolenfenster informiert dich über den Prozess und sagt dir, wann du den USB-Stick entfernen darfst
+
+2. Flashe den NAO mit dem USB Stick
+- Sorge dafür, dass der NAO ausgeschaltet ist
+- Stecke den USB-Stick in die vorgesehene Aussparung am Hinterkopf des NAO
+- Drücke für etwa 6 Sekunden auf den Chest-Button, bis dieser blau aufleuchtet
+- Wenn der Chestbutton beim Loslassen nicht weiter blau flimmert, fahre den Roboter herunter und versuche es erneut
+- Sobald der Chestbutton blau flimmert ist der Flashing-Prozess eingeleitet, lass dem Roboter etwas Zeit um diesen Prozess abzuschließen
+- Wenn der Roboter fertig ist, spielt er einen Startup-Sound ab
+
+### Quelle
+
+Als Quelle für diesen Teil der Anleitung dient diese [Anleitung von RobotLab](https://www.robotlab.com/hubfs/NAO%20V6%202.8.7%20Guide.pdf?hsCtaTracking=22aaeced-52b8-4bdc-8e1a-869a379ad39e%7Cdf690622-6b7f-4607-8531-15a4862cf0ae). Wir haben Sie hier nochmal verlinkt, für den Fall, dass es bei Robotlab auf der Seite Änderungen gibt und unsere Links nicht mehr aktuell sind. Sollte der Link zu dieser Anleitung auch ins Leere führen, bitte meldet euch bei uns.
+
+## Vom Kindchen zum RoboCup-Spieler
+
+Gleich, wie in der Anleitung von RobotLab, wird auch das RoboCup-Betriebssystem auf die NAOs geflasht. Hierzu wird eine spezielle ```.opn```-Datei benötigt, die öffentlich nicht zugänglich gemacht werden soll. Bei Bedarf kann man das Team über [E-Mail](mailto:r.zwei-kickers@hs-kl.de) oder im Discord nach Zugang fragen.
