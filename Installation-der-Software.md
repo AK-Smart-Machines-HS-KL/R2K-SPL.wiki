@@ -267,4 +267,4 @@ Als Quelle für diesen Teil der Anleitung dient diese [Anleitung von RobotLab](h
 
 ## Vom Kindchen zum RoboCup-Spieler
 
-Gleich, wie in der Anleitung von RobotLab, wird auch das RoboCup-Betriebssystem auf die NAOs geflasht. Hierzu wird eine spezielle ```.opn```-Datei benötigt, die öffentlich nicht zugänglich gemacht werden soll. Bei Bedarf kann man das Team über [E-Mail](mailto:r.zwei-kickers@hs-kl.de) oder im Discord nach Zugang fragen.
+Gleich, wie in der Anleitung von RobotLab, wird auch das RoboCup-Betriebssystem auf die NAOs geflasht. Hierzu wird eine spezielle ```.opn```-Datei benötigt, die öffentlich nicht zugänglich gemacht werden soll. Bei Bedarf kann man das Team über [E-Mail](mailto:rzwei.kickers@hs-kl.de) oder im [Discord](https://discord.gg/pSPruthy6T) nach Zugang fragen.
