@@ -3,6 +3,7 @@ ImageSource( https://ds4-windows.com/how-to-connect-ps4-controller/ )
 
 
 ##Pairing the Controller with your PC
+
 - Open Bluetooth on your PC, then make sure your PC can be found by other Devices
 - Your then click on Add a Device, the choose the first option with the Bluetooth logo
 - Now on to your Controller.
@@ -13,4 +14,11 @@ ImageSource( https://ds4-windows.com/how-to-connect-ps4-controller/ )
 - It mostly apaires as **WirelessController**. Click on it and your both Devices will be paired
 
 ##How to use the Controller for TeachIn?
-- 
+- Once your SimRobot.exe has been opened you have the following keys and thier functions
+  - Once you click on a Robot and in your console it's name appie your click on the **Option botton** on your Controller to take control of the Robot
+  - **Share botton** to start and Stop the Recording
+  - **L1** to save the recorded Data
+  - **Circle botton** to trigger the skill **standAction**
+  - **triangle** the **goalKickAction**
+  - **Square** the  **goToBallAction**
+- The other Bottons are for now not used
