@@ -112,4 +112,4 @@ To analyse the recently played macht:
 - Open your IDE(VS2019) 
 - Compile your code with preference under Develop Mode
 - Go to your SimRobot.exe the Scene **ReplayRobot** 
-- A window will pop up then you follow the following Path C:\mkdir R2K\R2K-SPL\Config\Logs\datum\{chose the name of the Robot you want to Analyse}
+- A window will pop up then you follow the following Path C:\mkdir R2K\R2K-SPL\Config\Logs\datum\\{chose the name of the Robot you want to Analyse}
