@@ -1,5 +1,6 @@
 ![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/1b905a91-55b6-4548-9e7a-4ae9c15e492e)
-h
+ImageSource( https://ds4-windows.com/how-to-connect-ps4-controller/ )
+
 
 ##Pairing the Controller with your PC
 - Open Bluetooth on your PC, then make sure your PC can be found by other Devices
