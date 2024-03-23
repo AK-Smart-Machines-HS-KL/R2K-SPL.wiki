@@ -105,7 +105,6 @@ preparing the logs
 tbw.
 
 ## Saving and analysing the logs
-use scene "Replay..."
 
 
 #Pre-requirements : Logs should be already download and present in your system
