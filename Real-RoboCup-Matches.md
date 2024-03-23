@@ -98,11 +98,17 @@ walk-in positions
 preparing the logs  
 
 ## Checklist: during the break
-tbw.
+- During the break the Team Captain asines someone to download the logs from Bush so as to analyse and find out what went wrong with a particular. To download, yoou click on the Symbol Replay Robot, then modus, then download. 
+- The Bots are to be plugged for recharge
 
 ## Checklist: after the match
 tbw.
 
 ## Saving and analysing the logs
 use scene "Replay..."
-tbw.
+#Pre-requirements : Logs should be already download and present in your system
+To analyse the recently played macht:
+- Open your IDE(VS2019) 
+- Compile your code with preference under Develop Mode
+- Go to your SimRobot.exe the Scene **ReplayRobot** 
+- A window will pop up then you follow the following Path C:\mkdir R2K\R2K-SPL\Config\Logs\datum\{chose the name of the Robot you want to Analyse}
