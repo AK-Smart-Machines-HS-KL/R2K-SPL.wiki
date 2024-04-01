@@ -58,8 +58,8 @@ Für mehr Informationen in _TI_WorldModelPlayback.h_, _TI_WorldModelPlaybackProv
 
 
 
-![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/1b905a91-55b6-4548-9e7a-4ae9c15e492e)
-ImageSource( https://ds4-windows.com/how-to-connect-ps4-controller/ )
+![Z1](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/7d2ce0e5-88b8-403c-bb0b-f6a785aa083b)
+
 
 
 ##Pairing the Controller with your PC
