@@ -72,6 +72,10 @@ Für mehr Informationen in _TI_WorldModelPlayback.h_, _TI_WorldModelPlaybackProv
 - Kontextualisierung: Die zusätzlichen Datenreihen könnten Kontextinformationen liefern, die für die Interpretation des Trigger-Punkts wichtig sind. Zum Beispiel könnten Informationen über die Bewegung des Roboters, die Position anderer Objekte im Spielfeld usw. hilfreich sein, um den Trigger-Punkt besser zu verstehen und angemessen darauf zu reagieren.
 
 
+### welche TeachIn Recordings sind aktuell vorhanden 
+TODO(das ist jetzt noch leer, wird sich aber ändern)
+
+
 
 ## Pairing the Controller with your PC
 
