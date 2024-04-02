@@ -63,7 +63,7 @@ Für mehr Informationen in _TI_WorldModelPlayback.h_, _TI_WorldModelPlaybackProv
 
 
 
-##warum die „Wordmodel“ Dateien 20 Datenreihen _vor_ dem eigentlichen Datenreihe (Trigger Point in Zeile 21) haben
+## warum die „Wordmodel“ Dateien 20 Datenreihen _vor_ dem eigentlichen Datenreihe (Trigger Point in Zeile 21) haben
 
 - Initialisierung: Diese 20 Datenreihen könnten verwendet werden, um die Anfangsbedingungen der Szene festzulegen, z. B. die Position des Balls, der Roboter, Hindernisse usw. Dies ermöglicht es dem System, eine realistische Ausgangssituation für die Ausführung einer bestimmten Szene zu schaffen.
 
@@ -73,7 +73,7 @@ Für mehr Informationen in _TI_WorldModelPlayback.h_, _TI_WorldModelPlaybackProv
 
 
 
-##Pairing the Controller with your PC
+## Pairing the Controller with your PC
 
 - Open Bluetooth on your PC, then make sure your PC can be found by other Devices
 - Your then click on Add a Device, the choose the first option with the Bluetooth logo
@@ -84,7 +84,7 @@ Für mehr Informationen in _TI_WorldModelPlayback.h_, _TI_WorldModelPlaybackProv
 - Then the controller will be visible on your PC. 
 - It mostly apaires as **WirelessController**. Click on it and your both Devices will be paired
 
-##How to use the Controller for TeachIn?
+## How to use the Controller for TeachIn?
 - Once your SimRobot.exe has been opened you have the following keys and thier functions
   - Once you click on a Robot and in your console it's name appie your click on the **Option botton** on your Controller to take control of the Robot
   - **Share botton** to start and Stop the Recording
