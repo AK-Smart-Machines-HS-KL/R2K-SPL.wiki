@@ -111,7 +111,8 @@ tbw.
 
 ### Saving the logs
 
-![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/3eb261aa-613b-466b-9344-53cb99aedcd6)
+![image1](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/bbfade27-9327-4034-ba98-ded3c3849876)
+
 
 ### Analysing
 To analyse the recently played macht:
