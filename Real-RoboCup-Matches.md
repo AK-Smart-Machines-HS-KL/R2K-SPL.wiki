@@ -109,10 +109,11 @@ tbw.
 
 #Pre-requirements : Logs should be already download and present in your system
 
-# Saving the logs
+### Saving the logs
+
 ![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/3eb261aa-613b-466b-9344-53cb99aedcd6)
 
-# Analysing
+### Analysing
 To analyse the recently played macht:
 - Open your IDE(VS2019) 
 - Compile your code with preference under Develop Mode
