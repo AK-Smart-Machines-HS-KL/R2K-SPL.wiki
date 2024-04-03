@@ -1,20 +1,37 @@
 # Real RoboCup Matches
+In realen RoboCup-Matches müssen Dinge auch über den Simulator hinaus funktionieren und vor allem ist die idealisierte Simulator-Welt immer noch nur ein Modell der Realität. Und wie allgemein bekannt ist
+
+> Was schief gehen kann, wird eventuell schief gehen.
+
+***Murphy's Gesetz***
+
+Deswegen kommt hier nun eine Übersicht der gängigen Tools und Strategien, mit denen man den Turnieralltag meistern kann.
+
 ## Tools
-bush, ssh, logs directories  
+
+### Bush
+Die "**B**Human **U**ser **SH**ell", kurz "bush" ist ein Software-Tool, welches mit dem Simulator des *BHuman Code Release 2021* ausgeliefert wurde, auf welchem unsere Codebasis aufbaut.
+
+Mit diesem Tool lassen sich Bots in verschiedene Codebasen deployen, Logs auslesen, die Bots remote neu starten und vieles mehr.
+
+*TODO: Funktionen der Bush kurz beschreiben*
+
+### SSH
+Zwar ist das eine in die **Bush** integrierte Funktion, aber es kommt vor, dass es Verbindungsprobleme mit der Bush gibt (z.B. nachdem man einen Bot aus einer anderen Codebase deployed hat und manchmal abhängig vom Betriebssystem). Wenn dies vorkommt, kann man immer noch über SSH mit dem Bot verbinden, wenn man weiß wie: Mit `ssh nao@192.168.<teamNr>.<botNr>` kann man sich aus einem LAN-Netz mit einem Bot verbinden, mit `ssh nao@10.0.<teamNr>.<botNr>` bekommt man das auch aus dem WLAN-Netz hin. So kann man im Zweifelsfall auch Logs lesen (z.B. nach einem Absturz) ohne sie explizit herunterladen zu müssen.
+
+### Logs
+Mit der **Bush** heruntergeladene Logs findet man im Repository unter `Config/Logs/<DatumDesDownloads>/<BotName>`. Es wird empfohlen Logs einzeln herunterzuladen, da es bei multiplen Downloads oft lang dauert bis einzelne Logs da sind, im Turnier aber häufig nur vereinzelt Spielsituationen direkt replayed werden wollen.
 
 ### GameController - die schnelle Installation
 
 B-Human verwaltet unter [GameController3/releases](https://github.com/RoboCup-SPL/GameController3/releases) binare Distributionen für Windows und Linux.
 
-Für Windows: zip download, auspacken in frischen Ordner, GameController.bat starten -> fertig.
-
-Für Linux: to be tested
+- **Für Windows**: ZIP-file herunterladen, in passendem neuen Ordner entpacken, GameController.bat starten &rarr; fertig.
+- **Für Linux**: *to be tested*
 
 ### GameController - selbst kompilieren
 
-Die Anleitung umfasst mehrere Tools, die installiert werden müssen. Details im Readme.md auf 
-
-GameController Repo: [GameController Repo](https://github.com/RoboCup-SPL/GameController3)
+Die Anleitung umfasst mehrere Tools, die installiert werden müssen. Details im File `Readme.md` im [GameController Repository](https://github.com/RoboCup-SPL/GameController3)
 
 
 ```git clone https://github.com/RoboCup-SPL/GameController3```
@@ -48,15 +65,16 @@ Um ihn zu starten:
 cargo run
 ```
 
-# connecting the robots
-Multiple setups
+## Die Roboter deployen/verbinden
+Zu diesem Zweck gibt es multiple Netzwerk-Setups:
 
-1. Schnelle Test, ohne GameController
-zwoogle4 (ubuntu ist einfach, da Windows nativ LAN mit Internet für hotspot voraussetzt)
-pass: nao1234
-WLAN 10.0.50.x 
-Naos 1..12
-GC= ???
+**1. Schnelle Tests (ohne GameController)**
+Es wird idR ein WLAN-Netzwerk verwendet, welches wir mit einem eigenen Router aufspannen. In diesem Netzwerk existieren dann nur die Bots und eventuell der GameController. Hier sind die Randdaten für dieses Test-Netzwerk
+- SSID:`zwoogle4` (wird demnächst umbenannt in `SPL_X`)
+- Passwort: *Captain oder Professor fragen.* Wir machen das PW nicht öffentlich, weil sonst das Risiko besteht das Leute unser Testnetzwerk mit mehr Traffic blockieren.
+- WLAN-Adressen der Bots 10.0.50.x (wobei x die Nummer des Bots [derzeit ein Wert zwischen 1 und 12] ist und 50 unsere Teamnr. ist)
+
+*TODO: fertig formatieren*
 
 2. Archer c7 spannt zwoogle4
 password Archer ???
@@ -70,14 +88,9 @@ LAN 192.168.50.x
 4. real Turnier
 - kein WLAN .50.
 
-
-
-
-
 WLAN  
 - IP Adresse Roboter   
 - IP Adresse GameController
-
 
 LAN 
 - patch cable Robot - PC direkt, welche Adressen wo konfigurieren  
@@ -87,7 +100,8 @@ LAN
 ## Deploying the code
 develop or optimize?  
 usage of ASSERT  
-## Checklist before the match
+
+## Checklist - **Before the Match**
 no more calibration?  
 read and understand configs  
 
