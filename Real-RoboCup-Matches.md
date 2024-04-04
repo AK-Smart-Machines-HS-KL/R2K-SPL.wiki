@@ -102,6 +102,7 @@ develop or optimize?
 usage of ASSERT  
 
 ## Checklist - **Before the Match**
+TODO: Commit rest of checklists
 no more calibration?  
 read and understand configs  
 
