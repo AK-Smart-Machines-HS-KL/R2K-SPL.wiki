@@ -94,9 +94,9 @@ TODO(das ist jetzt noch leer, wird sich aber ändern)
 - Sobald Sie Ihre SimRobot.exe geöffnet haben, stehen Ihnen die folgenden Tasten und ihre Funktionen zur Verfügung
   - Sobald du auf einen Roboter klickst und sein Name in der Konsole erscheint, klicke auf die **Options Taste** auf deinem Controller, um die Kontrolle über den Roboter zu übernehmen
   - Taste **Share** zum Starten und Stoppen der Aufnahme
-  - L1** (nummer 3)zum Speichern der aufgezeichneten Daten
+  - **L1** (nummer 3)zum Speichern der aufgezeichneten Daten
   - **Kreisknopf** (nummer 10) zum Auslösen der Fähigkeit **StandAction**
-  - **Dreieck** (nummer 7) die **ZielKickAktion**
+  - **Dreieck** (nummer 7) die **GoalKickAction**
   - **Viereck** (nummer 8) die **goToBallAction**
 - Die anderen Bottons(2,4,5,6,9,14) werden vorerst nicht verwendet
 
