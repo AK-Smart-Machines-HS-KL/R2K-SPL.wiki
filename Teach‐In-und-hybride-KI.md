@@ -77,23 +77,26 @@ TODO(das ist jetzt noch leer, wird sich aber ändern)
 
 
 
-## Pairing the Controller with your PC
+## Pairing des Controllers mit Ihrem PC
 
-- Open Bluetooth on your PC, then make sure your PC can be found by other Devices
-- Your then click on Add a Device, the choose the first option with the Bluetooth logo
-- Now on to your Controller.
-- Your Controller has two blicking modes one when it's waiting to pair with it's opponent and the other when it's bluetooth mode is active and waiting to pair with your PC. And to activate this mode, your do the following:
-  - Press and hold the PS button and Share button on your controller at the same time
-  - The light bar on the back of your Controller will start flashing once pairing mode is active
-- Then the controller will be visible on your PC. 
-- It mostly apaires as **WirelessController**. Click on it and your both Devices will be paired
+- Öffnen Sie Bluetooth auf Ihrem PC und stellen Sie sicher, dass Ihr PC von anderen Geräten gefunden werden kann.
+- Klicken Sie dann auf Gerät hinzufügen und wählen Sie die erste Option mit dem Bluetooth-Logo.
+- Nun zu Ihrem Controller.
+- Dein Controller hat zwei Blinkmodi: einen, wenn er darauf wartet, sich mit seinem Gegner zu koppeln, und einen anderen, wenn sein Bluetooth-Modus aktiv ist und darauf wartet, sich mit deinem PC zu koppeln. Um diesen Modus zu aktivieren, musst du Folgendes tun:
 
-## How to use the Controller for TeachIn?
-- Once your SimRobot.exe has been opened you have the following keys and thier functions
-  - Once you click on a Robot and in your console it's name appie your click on the **Option botton** on your Controller to take control of the Robot
-  - **Share botton** to start and Stop the Recording
-  - **L1** to save the recorded Data
-  - **Circle botton** to trigger the skill **standAction**
-  - **triangle** the **goalKickAction**
-  - **Square** the  **goToBallAction**
-- The other Bottons are for now not used
+  - Halten Sie die PS-Taste und die Share-Taste an Ihrem Controller gleichzeitig gedrückt.
+  - Der Lichtbalken auf der Rückseite des Controllers beginnt zu blinken, sobald der Pairing-Modus aktiviert ist.
+- Dann wird der Controller auf Ihrem PC sichtbar. 
+- Er erscheint meist als **WirelessController**. Klicken Sie darauf und Ihre beiden Geräte werden verbunden.
+
+## Wie benutzt man den Controller für TeachIn?
+
+- Sobald Sie Ihre SimRobot.exe geöffnet haben, stehen Ihnen die folgenden Tasten und ihre Funktionen zur Verfügung
+  - Sobald du auf einen Roboter klickst und sein Name in der Konsole erscheint, klicke auf die **Options Taste** auf deinem Controller, um die Kontrolle über den Roboter zu übernehmen
+  - Taste **Share** zum Starten und Stoppen der Aufnahme
+  - L1** zum Speichern der aufgezeichneten Daten
+  - **Kreisknopf** zum Auslösen der Fähigkeit **StandAction**
+  - **Dreieck** die **ZielKickAktion**
+  - **Viereck** die **goToBallAction**
+- Die anderen Bottons werden vorerst nicht verwendet
+
