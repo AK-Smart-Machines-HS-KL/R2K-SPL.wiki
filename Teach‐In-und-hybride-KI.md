@@ -77,7 +77,7 @@ TODO(das ist jetzt noch leer, wird sich aber ändern)
 
 
 
-## Pairing des Controllers mit Ihrem PC
+## Koppeln des Controllers mit Ihrem PC
 
 - Öffnen Sie Bluetooth auf Ihrem PC und stellen Sie sicher, dass Ihr PC von anderen Geräten gefunden werden kann.
 - Klicken Sie dann auf Gerät hinzufügen und wählen Sie die erste Option mit dem Bluetooth-Logo.
