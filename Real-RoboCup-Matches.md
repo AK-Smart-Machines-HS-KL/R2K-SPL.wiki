@@ -122,16 +122,17 @@ tbw.
 ## Saving and analysing the logs
 
 
-#Pre-requirements : Logs should be already download and present in your system
 
 ### Saving the logs
+
+- Wenn du Bush geöffnet habe, wählst dein Bot dann auf **Download logs** klicken
 
 ![image1](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/bbfade27-9327-4034-ba98-ded3c3849876)
 
 
 ### Analysing
-To analyse the recently played macht:
-- Open your IDE(VS2019) 
-- Compile your code with preference under Develop Mode
-- Go to your SimRobot.exe the Scene **ReplayRobot** 
-- A window will pop up then you follow the following Path C:\mkdir R2K\R2K-SPL\Config\Logs\datum\\{chose the name of the Robot you want to Analyse}
+Um die kürzlich gespielte Macht zu analysieren:
+- Öffnen Sie Ihre IDE (VS2019) 
+- Kompilieren Sie Ihren Code mit Präferenz unter Develop Mode
+- Gehe zu deiner SimRobot.exe die Scene **ReplayRobot** 
+- Es öffnet sich ein Fenster und du folgst folgendem Pfad C:\mkdir R2K\R2K-SPL\Config\Logs\Datum\\{wähle den Namen des Roboters, den du analysieren möchtest}
