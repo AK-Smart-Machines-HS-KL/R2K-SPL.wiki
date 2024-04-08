@@ -58,7 +58,7 @@ Für mehr Informationen in _TI_WorldModelPlayback.h_, _TI_WorldModelPlaybackProv
 
 
 
-![Z1](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/7d2ce0e5-88b8-403c-bb0b-f6a785aa083b)
+![imageTI](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/cb5331ba-1970-44b6-bd5e-659c2c5c0b15)
 
 
 
@@ -94,9 +94,10 @@ TODO(das ist jetzt noch leer, wird sich aber ändern)
 - Sobald Sie Ihre SimRobot.exe geöffnet haben, stehen Ihnen die folgenden Tasten und ihre Funktionen zur Verfügung
   - Sobald du auf einen Roboter klickst und sein Name in der Konsole erscheint, klicke auf die **Options Taste** auf deinem Controller, um die Kontrolle über den Roboter zu übernehmen
   - Taste **Share** zum Starten und Stoppen der Aufnahme
-  - **L1** (nummer 3)zum Speichern der aufgezeichneten Daten
-  - **Kreisknopf** (nummer 10) zum Auslösen der Fähigkeit **StandAction**
-  - **Dreieck** (nummer 7) die **GoalKickAction**
-  - **Viereck** (nummer 8) die **goToBallAction**
-- Die anderen Bottons(2,4,5,6,9,14) werden vorerst nicht verwendet
+  - **L1** (nummer 4)zum Speichern der aufgezeichneten Daten
+  - **Kreisknopf** (nummer 2) zum Auslösen der Fähigkeit **StandAction**
+  - **Dreieck** (nummer 1) die **GoalKickAction**
+  - **Viereck** (nummer 3) die **goToBallAction**
+  - **Die nummer 5** dienst dazu den Robot zu bewegen. 
+
 
