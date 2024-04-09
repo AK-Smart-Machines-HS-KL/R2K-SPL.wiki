@@ -65,19 +65,24 @@ Für mehr Informationen
 * in _TIPlaybackProvider.h/.cpp"_ file i/o,
 * in _TIRecordingProvider.h/.cpp  start/stop recording, buffering, ...
 
+## Der Conroller und die Bindings
 
 ![imageTI](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/cb5331ba-1970-44b6-bd5e-659c2c5c0b15)
 
 
 
+## Aufbau der .csv Dateien
+Warum die „Wordmodel“ Dateien 20 Datenreihen _vor_ dem eigentlichen Datenreihe (Trigger Point in Zeile 21) haben?
 
-## warum die „Wordmodel“ Dateien 20 Datenreihen _vor_ dem eigentlichen Datenreihe (Trigger Point in Zeile 21) haben
+DM Training positiv Daten, Evaluierungsdaten (20 Zeilen KEIN Trigger Punkt) Sensitivät / je näher an der 21 Zeile akzebellere false-positive. 
+x evaluierung ob 20 spuren trigger point andere Aufnahmen drin 
 
-- Initialisierung: Diese 20 Datenreihen könnten verwendet werden, um die Anfangsbedingungen der Szene festzulegen, z. B. die Position des Balls, der Roboter, Hindernisse usw. Dies ermöglicht es dem System, eine realistische Ausgangssituation für die Ausführung einer bestimmten Szene zu schaffen.
+- FASLCH Initialisierung: 
+Diese 21 Datenreihen dient dazu, um die Anfangsbedingungen der Szene ("trigger point") festzulegen, z. B. die Position des Balls, der Roboter, Hindernisse usw. Dies ermöglicht es dem System, eine selektive Ausgangsbeindng für die Ausführung einer bestimmten Plaback zu schaffen -ys .thisIsATriggerPoint() in TIPlaybackCard.cpp
 
-- Vorlaufzeit: Die Datenreihen vor dem Trigger-Punkt könnten dazu dienen, dem System genügend Vorlaufzeit zu geben, um sich auf den bevorstehenden Trigger-Punkt vorzubereiten. Dies kann dazu beitragen, dass das System reibungslos und konsistent auf den eingehenden Trigger reagiert.
+- FALSCH orlaufzeit: Die Datenreihen vor dem Trigger-Punkt könnten dazu dienen, dem System genügend Vorlaufzeit zu geben, um sich auf den bevorstehenden Trigger-Punkt vorzubereiten. Dies kann dazu beitragen, dass das System reibungslos und konsistent auf den eingehenden Trigger reagiert.
 
-- Kontextualisierung: Die zusätzlichen Datenreihen könnten Kontextinformationen liefern, die für die Interpretation des Trigger-Punkts wichtig sind. Zum Beispiel könnten Informationen über die Bewegung des Roboters, die Position anderer Objekte im Spielfeld usw. hilfreich sein, um den Trigger-Punkt besser zu verstehen und angemessen darauf zu reagieren.
+- FALSCH Kontextualisierung: Die zusätzlichen Datenreihen könnten Kontextinformationen liefern, die für die Interpretation des Trigger-Punkts wichtig sind. Zum Beispiel könnten Informationen über die Bewegung des Roboters, die Position anderer Objekte im Spielfeld usw. hilfreich sein, um den Trigger-Punkt besser zu verstehen und angemessen darauf zu reagieren.
 
 
 ### welche TeachIn Recordings sind aktuell vorhanden 
