@@ -4,13 +4,14 @@ Während das von B-Human entwickelte [Skills und Cards](https://github.com/AK-Sm
 
 ## Teach-In in unserer Codebase (Übersicht)
 
-Als Teach-In werden in der Robotik im Allgemeinen Verfahren bezeichnet, in denen einem Roboter ein bestimmter Ablauf von Aktionen vorgemacht wird, vom Roboter als Sequenz abgespeichert wird und anhand eines vorher definierten Triggers wieder abgespielt wird: z.B. ein Roboterarm wird auf eine Sequenz von Positionen eingestellt, die ihn etwas von einer Position greifen, an eine andere Position bewegen und dort ablegen lassen. Als Trigger könnte ein Bildsensor erkennen, ob auf der vorher definierten Startposition ein blaues Objekt liegt.
 
-Teach-In als Verfahren lässt sich also recht einfach in einer Sequenz beschreiben:
-- Aufnahme: Sequenz von Aktionen aufnehmen
-- Binding: Trigger festlegen
+### TeachIn als Verfahren - Aufnahme :
+- Game im Simulator starten. In der gamePlay.cfg muss die TIRecording.cpp enthalten. Die check als pre-cond auf Taste "share" -s.u. für mehr .bindings. Toggle start/stopp recording wird unterstützt
+Aufnahme: Sequenz von Aktionen aufnehmen. Auslösen s. u. bindings.
+- Binding: Mapping ist definiert in Keylogger.h (controlle ->  symb.constanten) und in der TIRecorderCard.cpp (bspw. "actionCallbacks[Keys::Circle] = standAction;"
 - Deployment: Sequenzen von Aktionen anhand von vorher definierten und aktivierten Triggern abspielen
 
+### TeachIn als Verfahren - Wiedergabe :
 Für unsere Fußball spielenden Roboter spielt sich das Teach-In in etwa wie folgt ab:
 - **Aufnahme**:
     - im Simulator `SimRobot` wird eine Spielsituation simuliert
@@ -31,21 +32,27 @@ Für unsere Fußball spielenden Roboter spielt sich das Teach-In in etwa wie fol
 
 ### Teach-In Cards
 
-Bei diesen Cards handelt es sich um festgelegte Abläufe, die von einem menschlichen Operator aufgezeichnet wurden. Die Daten befinden sich in _<Repo>/Config/TeachIn_. Diese Playbacks bestehen immer aus 2 Dateien: einem WorldModel, welches als Triggerpunkt zum Ausführen verwendet wird und einer Playback-Datei, die eine Abfolge von Skills und Parametern enthält, die beim Abfahren ausgeführt werden.
+Bei diesen Cards handelt es sich um festgelegte Abläufe, die von einem menschlichen Operator aufgezeichnet wurden. Die Daten befinden sich in _<Repo>/Config/TeachIn/<Unterordner>, bspw. /Recording_. 
+
+Diese Playbacks bestehen immer aus 2 Dateien: einem WorldModel, welches als Triggerpunkt zum Ausführen verwendet wird und einer Playback-Datei, die eine Abfolge von Skills und Parametern enthält, die beim Abfahren ausgeführt werden.
 
 Diese Playbacks verwenden immer einen Prefix, der vor dem Aufzeichnen vom menschlichen Operator spezifiziert wird. Dieses Prefix wird als Unterordner in _<Repo>/Config/TeachIn/<Prefix>_ angelegt und beinhaltet alle Dateien, die unter diesem Prefix angelegt wurden.
 
 Eine mögliche Ordnerstruktur wäre z.B.:
 
 ```
-PassingChallenge
+Recording     // general purpose
  - worldmodel.0001.csv
  - playback.0001.csv
  - worldmodel.0002.csv
  - playback.0002.csv
-ObstacleChallenge
+Standards       // KICK-IN, CORNER_KICK - Achtung: dazu muss der gamestate in den trigger check integriert 
  - worldmodel.0001.csv
  - playback.0001.csv
+Sparse       // z.Bsp. Überzahlspiel -> mehr direkte Fernschüsse etc.
+ - worldmodel.0001.csv
+ - playback.0001.csv
+
 ```
 
 Die Dateien folgen alle dem gleichen Format: _worldmodel.XXXX.csv_ und _playback.XXXX.csv_
@@ -54,8 +61,9 @@ Die Playbacks werden beim Laden auf Fehler überprüft (z.B. falsches Format, no
 
 Nach dem Ladevorgang werden WorldModels ohne Playbacks aus der Liste entfernt.
 
-Für mehr Informationen in _TI_WorldModelPlayback.h_, _TI_WorldModelPlaybackProvider.h_ und _TI_WorldModelPlaybackProvider.cpp_ im  Repository nachschauen.
-
+Für mehr Informationen 
+* in _TIPlaybackProvider.h/.cpp"_ file i/o,
+* in _TIRecordingProvider.h/.cpp  start/stop recording, buffering, ...
 
 
 ![imageTI](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/cb5331ba-1970-44b6-bd5e-659c2c5c0b15)
