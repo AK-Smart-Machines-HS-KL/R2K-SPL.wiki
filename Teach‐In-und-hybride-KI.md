@@ -74,15 +74,17 @@ Für mehr Informationen
 ## Aufbau der .csv Dateien
 Warum die „Wordmodel“ Dateien 20 Datenreihen _vor_ dem eigentlichen Datenreihe (Trigger Point in Zeile 21) haben?
 
-DM Training positiv Daten, Evaluierungsdaten (20 Zeilen KEIN Trigger Punkt) Sensitivät / je näher an der 21 Zeile akzebellere false-positive. 
+- DM Training positiv Daten, Evaluierungsdaten (20 Zeilen KEIN Trigger Punkt) Sensitivät / je näher an der 21 Zeile akzebellere false-positive. 
 x evaluierung ob 20 spuren trigger point andere Aufnahmen drin 
 
-- FASLCH Initialisierung: 
-Diese 21 Datenreihen dient dazu, um die Anfangsbedingungen der Szene ("trigger point") festzulegen, z. B. die Position des Balls, der Roboter, Hindernisse usw. Dies ermöglicht es dem System, eine selektive Ausgangsbeindng für die Ausführung einer bestimmten Plaback zu schaffen -ys .thisIsATriggerPoint() in TIPlaybackCard.cpp
+- Diese 21 Datenreihen dient dazu, um die Anfangsbedingungen der Szene ("trigger point") festzulegen, z. B. die Position des Balls, der Roboter, 
+  Hindernisse usw. Dies ermöglicht es dem System, eine selektive Ausgangsbedingung für die Ausführung einer bestimmten Playback zu schaffen
+ -ys .thisIsATriggerPoint() in TIPlaybackCard.cpp
 
-- FALSCH orlaufzeit: Die Datenreihen vor dem Trigger-Punkt könnten dazu dienen, dem System genügend Vorlaufzeit zu geben, um sich auf den bevorstehenden Trigger-Punkt vorzubereiten. Dies kann dazu beitragen, dass das System reibungslos und konsistent auf den eingehenden Trigger reagiert.
+- Die Datenreihen vor dem Trigger-Punkt könnten dazu dienen, dem System genügend Vorlaufzeit zu geben, um sich auf den bevorstehenden Trigger-Punkt vorzubereiten. Dies kann dazu beitragen, dass das System reibungslos und konsistent auf den eingehenden Trigger reagiert.
 
-- FALSCH Kontextualisierung: Die zusätzlichen Datenreihen könnten Kontextinformationen liefern, die für die Interpretation des Trigger-Punkts wichtig sind. Zum Beispiel könnten Informationen über die Bewegung des Roboters, die Position anderer Objekte im Spielfeld usw. hilfreich sein, um den Trigger-Punkt besser zu verstehen und angemessen darauf zu reagieren.
+- Die zusätzlichen Datenreihen könnten Kontextinformationen liefern, die für die Interpretation des Trigger-Punkts wichtig sind. Zum Beispiel könnten Informationen über die Bewegung des Roboters, die Position anderer Objekte im Spielfeld usw. hilfreich sein, um den Trigger-Punkt besser zu verstehen und angemessen darauf zu reagieren.
+- 
 
 
 ### welche TeachIn Recordings sind aktuell vorhanden 
