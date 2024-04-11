@@ -36,9 +36,9 @@ Für unsere Fußball spielenden Roboter spielt sich das Teach-In in etwa wie fol
 - **Patching**:
     - die Datenanalyse ermittelt auf Dauer auch besonders häufig gebrauchte oder besonders erfolgreiche Strategien, welche dann wiederum die Entwicklung voran treiben, weil sie Verhalten identifizieren, welches man mit einer eigenen Karte optimieren kann
 
-## Der Teach-In Code
+## Der Teach-In Recordings
 
-### Teach-In Cards
+### Teach-In Recordings
 
 Bei diesen Cards handelt es sich um festgelegte Abläufe, die von einem menschlichen Operator aufgezeichnet wurden. Die Daten befinden sich in _<Repo>/Config/TeachIn/<Unterordner>, bspw. /Recording_. 
 
