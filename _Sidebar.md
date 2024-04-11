@@ -42,8 +42,10 @@
   
 7. [Teach-In, hybrid AI](Teach‐In-und-hybride-KI)
     + [Motivation](Teach‐In-und-hybride-KI#Motivation)
+    + [Der Conroller und die Bindings](Teach‐In-und-hybride-KI#Der-Conroller-und-die-Bindings)
     + [Koppeln des Controllers mit Ihrem PC](Teach‐In-und-hybride-KI#Koppeln-des-Controllers-mit-Ihrem-PC)
     + [Wie benutzt man den Controller für TeachIn](Teach‐In-und-hybride-KI#Wie-benutzt-man-den-Controller-für-TeachIn)
+   
 8. [Real RoboCup Matches](Real-RoboCup-Matches)  
     + [Tools und Utilities](Real-RoboCup-Matches#Tools)  
     + [Deploying the code](Real-RoboCup-Matches#Deploying-the-code)  
