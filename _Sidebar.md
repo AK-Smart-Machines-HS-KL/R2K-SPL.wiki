@@ -41,6 +41,7 @@
     + [Experimental Features: Audio](Code-Development-Communication##Experimental-Features--Audio)  
   
 7. [Teach-In, hybrid AI](Teach‐In-und-hybride-KI)
+    + [Motivation](Teach‐In-und-hybride-KI#Motivation)
     + [Koppeln des Controllers mit Ihrem PC](Teach‐In-und-hybride-KI#Koppeln-des-Controllers-mit-Ihrem-PC)
     + [Wie benutzt man den Controller für TeachIn](Teach‐In-und-hybride-KI#Wie-benutzt-man-den-Controller-für-TeachIn)
 8. [Real RoboCup Matches](Real-RoboCup-Matches)  
