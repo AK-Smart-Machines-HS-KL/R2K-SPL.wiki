@@ -38,7 +38,7 @@ Für unsere Fußball spielenden Roboter spielt sich das Teach-In in etwa wie fol
 
 ## Der Teach-In Recordings
 
-### Teach-In Recordings
+### Teach-In Card
 
 Bei diesen Cards handelt es sich um festgelegte Abläufe, die von einem menschlichen Operator aufgezeichnet wurden. Die Daten befinden sich in _<Repo>/Config/TeachIn/<Unterordner>, bspw. /Recording_. 
 
