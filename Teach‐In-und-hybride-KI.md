@@ -1,8 +1,16 @@
 ## Motivation
 
-Während das von B-Human entwickelte [Skills und Cards](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards)-System für eine sinnvolle hierarchische Abfolge strategischer Handlungen sorgt und die Implementierung von komplexem Verhalten durch das Schreiben von Verhaltenskarten stark erleichtert wird, ist die Wartung dieses Systems an Strategien alles andere als einfach. Je mehr Strategien für den Card-Stack implementiert werden, desto komplexer wird deren Verwaltung. Die Pre- und Post-Conditions müssen immer passen und die Strategien nicht gegenseitig interferieren. Beim Hinzufügen einer einzigen Strategie müssen potentiell mehrere Karten angefasst und überarbeitet werden, um die Strategie sinnvoll ins Geschehen zu integrieren. Es wäre vorteilhaft dieses System nutzen zu können, aber das Einarbeiten von Strategien in den Card Stack zu automatisieren. Gleichzeitig erlaubt es einem Coding-Laien, aber Fußball-Experten, bekannte Standard-Situationen mit dem Controller einzuspielen ohne die Codebase dafür anfassen zu müssen.
+Um die Fähigkeiten unserer Roboter kontinuierlich zu verbessern, haben wir ein spezielles Paket implementiert. Dieses Paket befindet sich im Verzeichnis "c:\mkdir r2k\r2k-spl\Src\Modules\BehaviorControl\BehaviorControl\TI". Mit diesem Paket können wir die Roboter im SimRobot-Simulator steuern, Spielaktionen ausführen und Daten speichern (Data Mining).
 
-## Teach-In in unserer Codebase (Übersicht)
+Das Paket bietet folgende Funktionalitäten:
+
+Steuerung der Roboter: Durch den integrierten Controller können wir die Roboter im Simulator gezielt steuern. Dies ermöglicht es uns, verschiedene Verhaltensmuster zu testen und zu analysieren.
+
+Ausführung von Spielaktionen: Das Paket ermöglicht es uns, vordefinierte Spielaktionen auszuführen. Diese Aktionen können beispielsweise Bewegungen, Interaktionen mit Objekten oder taktische Manöver umfassen.
+
+Daten speichern (Data Mining): Während die Roboter im Simulator agieren, werden verschiedene Daten generiert. Das Paket ermöglicht es uns, diese Daten zu erfassen, zu speichern und zu analysieren. Auf diese Weise können wir Erkenntnisse über das Verhalten der Roboter gewinnen und Verbesserungsmöglichkeiten identifizieren.
+
+Durch die Implementierung dieses Pakets streben wir eine kontinuierliche Verbesserung der Leistung unserer Roboter im SimRobot-Simulator an. Dies unterstützt uns dabei, innovative Lösungen zu entwickeln und unsere Wettbewerbsfähigkeit zu stärken.
 
 
 ### TeachIn als Verfahren - Aufnahme :
