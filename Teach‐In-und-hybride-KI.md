@@ -80,7 +80,13 @@ Für mehr Informationen
 
 
 ## Aufbau der .csv Dateien
-Warum die „Wordmodel“ Dateien 20 Datenreihen _vor_ dem eigentlichen Datenreihe (Trigger Point in Zeile 21) haben?
+### Wieviel .csv Dateien findet man im Ordner?
+Es wird immer .csv Dateien im Ordner finden. Es ist durch den pfad _\mkdir R2K\R2K-SPL\Config\TeachIn\Recording_ zugreifbar und sieht es aus:
+
+![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/bd1f291d-6220-44c3-8bb7-290745a884f0)
+
+
+### Warum die „Wordmodel“ Dateien 20 Datenreihen _vor_ dem eigentlichen Datenreihe (Trigger Point in Zeile 21) haben?
 
 - DM Training positiv Daten, Evaluierungsdaten (20 Zeilen KEIN Trigger Punkt) Sensitivät / je näher an der 21 Zeile akzebellere false-positive. 
 x evaluierung ob 20 spuren trigger point andere Aufnahmen drin 
