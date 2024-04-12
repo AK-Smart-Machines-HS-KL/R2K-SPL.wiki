@@ -98,11 +98,8 @@ x evaluierung ob 20 spuren trigger point andere Aufnahmen drin
 - Die Datenreihen vor dem Trigger-Punkt könnten dazu dienen, dem System genügend Vorlaufzeit zu geben, um sich auf den bevorstehenden Trigger-Punkt vorzubereiten. Dies kann dazu beitragen, dass das System reibungslos und konsistent auf den eingehenden Trigger reagiert.
 
 - Die zusätzlichen Datenreihen könnten Kontextinformationen liefern, die für die Interpretation des Trigger-Punkts wichtig sind. Zum Beispiel könnten Informationen über die Bewegung des Roboters, die Position anderer Objekte im Spielfeld usw. hilfreich sein, um den Trigger-Punkt besser zu verstehen und angemessen darauf zu reagieren.
-- 
+- Die 21 Zeil( trigger Point) wird auch genutzt, um zu überprüfen, ob die trigger point sich im der andere Datensatz finden. 
 
-
-### welche TeachIn Recordings sind aktuell vorhanden 
-TODO(das ist jetzt noch leer, wird sich aber ändern)
 
 
 
