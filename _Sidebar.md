@@ -46,17 +46,17 @@
     + [Koppeln des Controllers mit Ihrem PC](Teach‐In-und-hybride-KI#Koppeln-des-Controllers-mit-Ihrem-PC)
     + [Wie benutzt man den Controller für TeachIn](Teach‐In-und-hybride-KI#Wie-benutzt-man-den-Controller-für-TeachIn)
    
-8. [Real RoboCup Matches](Real-RoboCup-Matches)  
-    + [Tools und Utilities](Real-RoboCup-Matches#Tools)  
+8. [Real RoboCup Matches](Real-RoboCup-Matches)
+    + [Tools und Utilities](Real-RoboCup-Matches#Tools)
     + [Deploying the code](Real-RoboCup-Matches#Deploying-the-code)
-  8.1 Checklisten
-    + [Vor einem Turnier - die Packliste](Real-RoboCup-Matches#vor-einem-turnier)  
-    + [Vor einem Match](Real-RoboCup-Matches#vor-einem-match)  
-    + [In der Halbzeit-Pause](Real-RoboCup-Matches#in-der-halbzeitpause)  
-    + [Nach einem Match](Real-RoboCup-Matches#nach-einem-match)  
-    + [Analyse der Log-Dateien](Real-RoboCup-Matches#logs-herunterladen-speichern-und-analysieren)  
+
+8a. [Checklisten](Real-RoboCup-Matches#wichtige-checklisten)
+    + [Vor einem Turnier - die Packliste](Real-RoboCup-Matches#vor-einem-turnier)
+    + [Vor einem Match](Real-RoboCup-Matches#vor-einem-match)
+    + [In der Halbzeit-Pause](Real-RoboCup-Matches#in-der-halbzeitpause)
+    + [Nach einem Match](Real-RoboCup-Matches#nach-einem-match)
+    + [Analyse der Log-Dateien](Real-RoboCup-Matches#logs-herunterladen-speichern-und-analysieren)
 
 9. [Frühere Projekte der R-ZWEI KICKERS](Previous-Projects)
     + [R2K Objekterkennung](Previous-Projects#R2K-Objekterkennung)
     + [PlayersDeeptector (B-Human Code)](Previous-Projects#PlayersDeeptector)
-
