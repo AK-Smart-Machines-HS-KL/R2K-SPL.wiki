@@ -48,11 +48,13 @@
    
 8. [Real RoboCup Matches](Real-RoboCup-Matches)  
     + [Tools und Utilities](Real-RoboCup-Matches#Tools)  
-    + [Deploying the code](Real-RoboCup-Matches#Deploying-the-code)  
-    + [Checklist 1: vor dem Match](Real-RoboCup-Matches#Checklist-before-the-match)  
-    + [Halbzeit Pause](Real-RoboCup-Matches#during-the-break)  
-    + [Checklist 2: nach dem Match](Real-RoboCup-Matches#after-the-match)  
-    + [Analyse der Log-Dateien](Real-RoboCup-Matches#Saving-and-analysing-the-logs)  
+    + [Deploying the code](Real-RoboCup-Matches#Deploying-the-code)
+  8.1 Checklisten
+    + [Vor einem Turnier - die Packliste](Real-RoboCup-Matches#vor-einem-turnier)  
+    + [Vor einem Match](Real-RoboCup-Matches#vor-einem-match)  
+    + [In der Halbzeit-Pause](Real-RoboCup-Matches#in-der-halbzeitpause)  
+    + [Nach einem Match](Real-RoboCup-Matches#nach-einem-match)  
+    + [Analyse der Log-Dateien](Real-RoboCup-Matches#logs-herunterladen-speichern-und-analysieren)  
 
 9. [Frühere Projekte der R-ZWEI KICKERS](Previous-Projects)
     + [R2K Objekterkennung](Previous-Projects#R2K-Objekterkennung)
