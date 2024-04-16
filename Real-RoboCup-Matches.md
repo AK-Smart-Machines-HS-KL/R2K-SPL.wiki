@@ -1,4 +1,3 @@
-# Real RoboCup Matches
 In realen RoboCup-Matches müssen Dinge auch über den Simulator hinaus funktionieren und vor allem ist die idealisierte Simulator-Welt immer noch nur ein Modell der Realität. Und wie allgemein bekannt ist
 
 > Was schief gehen kann, wird eventuell schief gehen.
@@ -7,29 +6,30 @@ In realen RoboCup-Matches müssen Dinge auch über den Simulator hinaus funktion
 
 Deswegen kommt hier nun eine Übersicht der gängigen Tools und Strategien, mit denen man den Turnieralltag meistern kann.
 
-## Tools
+# Tools und Utilities
 
-### Bush
+## Bush
 Die "**B**Human **U**ser **SH**ell", kurz "bush" ist ein Software-Tool, welches mit dem Simulator des *BHuman Code Release 2021* ausgeliefert wurde, auf welchem unsere Codebasis aufbaut.
 
 Mit diesem Tool lassen sich Bots in verschiedene Codebasen deployen, Logs auslesen, die Bots remote neu starten und vieles mehr.
 
 *TODO: Funktionen der Bush kurz beschreiben*
 
-### SSH
+## SSH
 Zwar ist das eine in die **Bush** integrierte Funktion, aber es kommt vor, dass es Verbindungsprobleme mit der Bush gibt (z.B. nachdem man einen Bot aus einer anderen Codebase deployed hat und manchmal abhängig vom Betriebssystem). Wenn dies vorkommt, kann man immer noch über SSH mit dem Bot verbinden, wenn man weiß wie: Mit `ssh nao@192.168.<teamNr>.<botNr>` kann man sich aus einem LAN-Netz mit einem Bot verbinden, mit `ssh nao@10.0.<teamNr>.<botNr>` bekommt man das auch aus dem WLAN-Netz hin. So kann man im Zweifelsfall auch Logs lesen (z.B. nach einem Absturz) ohne sie explizit herunterladen zu müssen.
 
-### Logs
+## Logs
 Mit der **Bush** heruntergeladene Logs findet man im Repository unter `Config/Logs/<DatumDesDownloads>/<BotName>`. Es wird empfohlen Logs einzeln herunterzuladen, da es bei multiplen Downloads oft lang dauert bis einzelne Logs da sind, im Turnier aber häufig nur vereinzelt Spielsituationen direkt replayed werden wollen.
 
-### GameController - die schnelle Installation
+## GameController
+### Die schnelle Installation
 
 B-Human verwaltet unter [GameController3/releases](https://github.com/RoboCup-SPL/GameController3/releases) binare Distributionen für Windows und Linux.
 
 - **Für Windows**: ZIP-file herunterladen, in passendem neuen Ordner entpacken, GameController.bat starten &rarr; fertig.
 - **Für Linux**: *to be tested*
 
-### GameController - selbst kompilieren
+### Selbst kompilieren
 
 Die Anleitung umfasst mehrere Tools, die installiert werden müssen. Details im File `Readme.md` im [GameController Repository](https://github.com/RoboCup-SPL/GameController3)
 
@@ -65,74 +65,132 @@ Um ihn zu starten:
 cargo run
 ```
 
-## Die Roboter deployen/verbinden
-Zu diesem Zweck gibt es multiple Netzwerk-Setups:
+# Roboter deployen/verbinden
 
-**1. Schnelle Tests (ohne GameController)**
-Es wird idR ein WLAN-Netzwerk verwendet, welches wir mit einem eigenen Router aufspannen. In diesem Netzwerk existieren dann nur die Bots und eventuell der GameController. Hier sind die Randdaten für dieses Test-Netzwerk
-- SSID:`zwoogle4` (wird demnächst umbenannt in `SPL_X`)
-- Passwort: *Captain oder Professor fragen.* Wir machen das PW nicht öffentlich, weil sonst das Risiko besteht das Leute unser Testnetzwerk mit mehr Traffic blockieren.
-- WLAN-Adressen der Bots 10.0.50.x (wobei x die Nummer des Bots [derzeit ein Wert zwischen 1 und 12] ist und 50 unsere Teamnr. ist)
+Zu diesem Zweck gibt es multiple Setups. Der Übersicht wegen hier aber zunächst einige öfter wiederkehrende Daten:
+- ***Netzwerkadressen der Roboter:***
+    - Im WiFi: 10.0.50.1 bis 10.0.50.12 (werden demnächst aber mehr)
+    - Im LAN: 192.168.50.1 bis 192.168.50.12
+- ***WiFi-Netzwerk eines Developer-PCs***:
+    - statisch/manuell anstelle von automatisch/DHCP
+    - IPv4-Adresse: 10.0.50.x, wobei x nicht ein Bot sein darf (1-12) oder einer der im Einsatz befindlichen Minis-PCs (123 & 234)
+    - Subnetzmaske: 255.255.255.0 bzw. Länge 24
+- ***LAN-Netzwerk eines Developer-PCs***:
+    - statisch/manuell anstelle von automatisch/DHCP
+    - IPv4-Adresse: 192.168.50.x, wobei x nicht ein Bot sein darf (1-12) oder einer der im Einsatz befindlichen Minis-PCs (123 & 234)
+    - Subnetzmaske: 255.255.255.0 bzw. Länge 24
+- ***Netzwerk bei Deployment des GameControllers (hier gezeigt als LAN, WiFi analog mit Präfix 10.0...***:
+    - statisch/manuell anstelle von automatisch/DHCP
+    - IPv4-Adresse: 192.168.50.123 oder 192.168.50.234 (es wird nämlich in der Regel einer der Minis-PCs eingesetzt), wenn nicht, dann gilt wie oben, dass es einfach nur keinen Bot überschreiben soll
+    - Subnetzmaske: 255.255.0.0 bzw. Länge 16 (ist die Maske zu groß, kann der GC Nachrichten der Bots nicht zählen und es sieht aus, als wenn die Kommunikation kaputt ist)
 
-*TODO: fertig formatieren*
+## **1. Schnelle Tests (ohne GameController)**
 
-2. Archer c7 spannt zwoogle4
-password Archer ???
-? fire up -> ok
-remote, deployment WLAN
+Für schnelle Tests ohne GameController kommt es auf die Art des Tests an, ob wir ein Netzwerk verwenden. In der Regel wird aber ein WLAN-Netzwerk verwendet, welches wir mit einem eigenen Router aufspannen. In diesem Netzwerk existieren dann nur die Bots und eventuell der GameController. Das Netzwerk ist wie folgt eingerichtet:
+- *SSID*:`zwoogle4` (vom Router Archer c7 aufgespannt, bei Tests in der Schwankhalle verwenden wir `SPL_X`, um Interferenzen zu meiden)
+- *Passwort*: *Captain oder Professor fragen.* Wir machen das PW nicht öffentlich, weil sonst das Risiko besteht das Leute unser Testnetzwerk mit mehr Traffic blockieren.
+- *WLAN-Adressen* der Bots `10.0.50.x` (wobei x die Nummer des Bots [derzeit ein Wert zwischen 1 und 12] und 50 unsere Teamnr. ist)
+- Wenn GameController notwendig, Einrichtung aus Punkt 2 beachten.
 
-3. own Turnier Modus, incl. Logs 
-Archer c7 spannt zwoogle4 UND LAN switch-tree (2+x Netgear switch) 
-Logs 
-LAN 192.168.50.x
-4. real Turnier
-- kein WLAN .50.
 
-WLAN  
-- IP Adresse Roboter   
-- IP Adresse GameController
+## **2. Spielsimulation in der Schwankhalle**
 
-LAN 
-- patch cable Robot - PC direkt, welche Adressen wo konfigurieren  
-    - Unterschiede Ubuntu vs. Windows  
-- LAN via Router router (mit WPR). LAN zum PC, Zugriff auf Bots und GC dabei auch per WLAN möglich 8-) 
+Die Spielsimulation, sei es jetzt gegen Dummies, Invisibles oder ein gegnerisches Team, ist in erster Linie ein Robustheitstest. Die Roboter werden in einem Vollzeitspiel mit GameController genau beobachtet und Fehler notiert, sodass diese später in Logs genau einsehbar sind.
+- Die Roboter sind wie gehabt eingerichtet und werden im Netzwerk `zwoogle4` deployed
+- Für den Rechner, auf dem der *Gamecontroller* läuft, gilt zusätzlich folgende Einrichtung einzuhalten:
+    - Die *Netzwerkadresse* wird nicht automatisch via DHCP gesetzt, sondern *statisch/manuell*
+    - Als *IPv4-Adresse* wird `10.0.x.y` erwartet, wobei wir x in der Regel auf unsere Team-Nr. (=50) setzen, um Probleme in der Bush zu vermeiden und y beliebig sein kann. Die Adresse darf aber natürlich nicht belegt sein, weswegen `10.0.50.1` bis `10.0.50.12` tabu sind.
+    - Als *Länge der Subnetzmaske* wird 16Bit festgelegt, wenn das Betriebssystem nicht nach der Länge, sondern nach der Maske selbst fragt, so ist diese als `255.255.0.0` anzugeben.
+- Als Gegner werden entweder Dummies, ein alter Codestand oder der Code eines anderen Teams deployed.
+
+## **3. Turniermodus simulieren, inkl. Logs**
+
+Mit diesem Aufbau testen wir die Roboter in einem möglichst realitätsnahen Turniersetting, aufgebaut in der Schwankhalle in St. Ingbert. Diese Tests dienen gleichzeitig dem Training unserer Line Assisstants, der Praxis mit dem GameController (vor Allem weil sich dieser periodisch zu ändern scheint) und dem Training unserer Schiedsrichterkandidaten.
+- Router spannt `zwoogle4` und LAN-Netzwerk über zwei Netgear-Switches
+- Rechner, die über LAN mit dem Router kommunizieren müssen den Präfix ihrer IP-Adresse von `10.0...` auf `192.168...` ändern, sonst bleiben die Einstellungen wie oben
+- Nach einem fertigen Spiel werden die Logs für alle Bots über das LAN-Netzwerk gezogen
+- Es ist besser die Logs nacheinander zu ziehen und nicht alle auf einmal, da man so bereits mit der Log-Analyse anfangen kann, wenn die ersten Logs fertig sind anstelle von auf bis zu 10 parallele Downloads zu warten. 
+- ***WICHITG!!! BEIM DOWNLOAD VON LOGS ÜBER DIE BUSH DEN ETHERNET MODUS VERWENDEN!!! WIFI IST LANGSAM!***
+
+## **4. Reale Turniersituation**
+
+Im Grunde ist diese Situation wie Nr. 3, bis auf die Tatsache, dass wir das Netzwerk nicht stellen.
+- Wir verwenden `zwoogle4` zum Testen, da wegen der Art wie `SPL_X` eingerichtet ist, fremde Teams in unser Netzwerk könnten.
+- Die IP-Adressen der Roboter bleiben, wie in der Software vorkonfiguriert (192.168.50.1 - 192.168.50.12 im LAN, bzw. 10.0.50.1 - 10.0.50.12 im WiFi)
+- Es werden multiple GameController gestellt die buchstabierten Feldern zugeordnet sind (z.B. `SPL_A` für Feld A), die zugehörigen Netzwerke sind eingerichtet wie `SPL_X`. Wenn es also mehr als 5 Felder gibt kann man weitere Felder (z.B. Feld F) schnell konfigurieren, indem man `Install/Profiles/SPL_X` kopiert und die Kopie dem Feld entsprechend umbenennt (im Beispiel `SPL_F`). Zuletzt muss man mit einem Texteditor die Datei bearbeiten und die Umbenennung in der ersten Zeile der Textdatei fortführen.
+- Wie beim Training werden nach jedem Spiel Logs gezogen und eine Sicherheitskopie auf einen dafür bereitgestellten Datenträger kopiert (dies ist notwendig, da wir bei mehreren Spielen am Tag nicht immer dazu in der Lage sein werden alle Logs sofort auszuwerten).
 
 ## Deploying the code
 develop or optimize?  
 usage of ASSERT  
 
-## Checklist - **Before the Match**
-TODO: Commit rest of checklists
-no more calibration?  
-read and understand configs  
+# Wichtige Checklisten
 
-where to wake up the bots?  
-what do the LEDs tell us? trouble shooting  
-## Setting Up the robots
-walk-in positions  
-preparing the logs  
+## Vor einem Turnier
 
-## Checklist: during the break
-- During the break the Team Captain asines someone to download the logs from Bush so as to analyse and find out what went wrong with a particular. To download, yoou click on the Symbol Replay Robot, then modus, then download. 
-- The Bots are to be plugged for recharge
+Es gibt einiges, was vor einem Turnier zu erledigen ist, aber essentiell ist immer, dass alles mitkommt, was mitkommen soll. Daher steht hier an erster Stelle nun die ...
+### Packliste
+- 8 Roboter mit Ladegeräten. *Hierbei aufpassen: Neuere Bots (Nr. 11 & 12) haben spezielle Charger!!!* 
+- WLAN-Router mit `zwoogle4`- und `SPL_X`-Netz
+- 12+ Patchkabel (8 Bots ans Netz + 2 Switches an Router + 2 Minis-PCs and Switches oder Router = min. 12 Patch-Kabel)
+- 2 Netgear-Switches (*Stromkabel nicht vergessen!!!*)
+- Win10-Minis PC (a.k.a. `MatchMaker`) mitsamt Stromkabel
+- 2 Monitore (Mehr wäre cool, aber schwierig zu transportieren)
+- 3+ extra Tastaturen und Mäuse (MatchMaker und min. zwei Dev-Stationen)
+- Jerseys (Schwarz 1, Rot 1 bist 5 und Blau 1 bis 5: vorher explizit durchzählen. Es ist wichtig, dass wir alle Nummern haben.)
+- 2 Bälle (während den Matches gibt es Bälle, aber wir brauchen sie für Tests zwischendurch. Am besten Bälle beschriften.)
+- Handwhistle für Tests
+- Duct-Tape zum Abkleben von Kabelbrücken (später leichter aufzuräumen) und zum Befestigen des Team-Banners
+- Team-Banner
+- Diverse Sticker (falls vorhanden)
+- Klebeband (weißes und Doppelseitiges)
+- Schere
+- Stifte und Papier
+- Müllsäcke
+- 2+ Mehrfachsteckdosen
+- Robot-Repair-Kit (1te Hilfe Kasten)
 
-## Checklist: after the match
-tbw.
+## Vor einem Match
 
-## Saving and analysing the logs
+Vor einem Match gilt folgender Ablaufplan:
+- Alle am Spiel teilnehmenden Bots werden vor dem Spiel aufgeladen (bestenfalls auf 100%)
+- Die Jersey-Nummern werden entsprechend dem Deployment in der Bush angezogen (bzw. es wird nach angezogenen Jersey deployed)
+- Für alle Bots im Einsatz ist der Ladestand in der Bush sichtbar (derzeit unter Linux öfter problematisch, Ursache noch unbekannt), wenn nicht wird der Bot mit einem funktionierenden Exemplar ausgetauscht und das fehlerhafte unterzieht sich einem Troubleshooting
+- Es werden eventuell, aber *nie ohne explizite Anweisung* Last-Minute-Kalibrierungen vorgenommen
+- Die Bots werden deployed, vorhergehende Logs werden gelöscht (ein Download sollte bereits vorhanden sein, wenn relevant)
+- Die Bots sind nach erfolgreichem Deployment herunterzufahren
+- Kurz vor dem Aufbau werden die Bots am Spielfeldrand hochgefahren (*ACHTUNG: Vor dem Hochfahren auf den Rücken legen und während dem Hochfahren nicht bewegen, Gyroskope kalibrieren!!!*). Hierbei wird im GC geschaut, ob sie sichtbar sind.
+- Wenn ein Bot nach Hochfahren nicht sichtbar ist (gebt dem GC hier bitte etwa 15 Sekunden, manchmal ist das Netz einfach überfordert), wird er erneut rebootet (Achtung: Nicht zu knapp mit dem Hochfahren anfangen, sonst kann es Zeitprobleme mit einem Reboot geben)
+- Roboter an Startpositionen bringen und
+- Auf Kommando werden die Roboter gestiffed (*Chestbutton KURZ ANTIPPEN, kein langer Druck!!!)
 
+## In der Halbzeitpause
 
+- Alle Roboter werden an Strom angeschlossen
+- Alle Roboter werden außerdem ans Netzwerk angeschlossen
+- Der aktuelle Logwart übernimmt den Download interessanter Logs (diese teilt der Captain oder Lead-Dev mit), andere Logs werden noch nicht angefasst.
+- Captain oder Lead-Dev übernehmen die Anpassung von Roboter-Verhalten via Anpassung von Kalibrierungen in Config-Files (das Arbeiten an Karten sollte vermieden werden, da potentiell code-breaking und das bei Zeitdruck ein unnötiger Stressor ist)
 
-### Saving the logs
+## Nach einem Match
+- Alle Roboter werden an Strom angeschlossen
+- Alle Roboter werden außerdem ans Netzwerk angeschlossen
+- Der aktuelle Logwart übernimmt den Download aller Logs, interessante zuerst (diese teilt der Captain oder Lead-Dev mit), andere Logs werden noch nicht angefasst. Die Logs werden nacheinander und nicht alle auf einmal heruntergeladen, damit die interessanteren während des Downloads bereits analysiert werden können.
 
-- Wenn du Bush geöffnet habe, wählst dein Bot dann auf **Download logs** klicken
+# Logs herunterladen, speichern und analysieren
 
+### Logs herunterladen
+
+- Bei geöffneter Bush, wählst Du einen Bot und klickst dann auf **Download logs** (Buttons unten am Rand)
 ![image1](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/bbfade27-9327-4034-ba98-ded3c3849876)
+- Die Logs werden automatisch in `Config/Logs/<Datum und Uhrzeit des Downloads>/Botname` gespeichert
+- Es ist zwar technisch möglich die Logs parallel herunterzuladen, dann wartet man aber auch parallel auf alle. Sequenzelle Downloads ermöglichen hier interessante Logs zuerst herunterzuladen und die Analyse anzufangen, während andere Downloads im Hintergrund laufen.
 
-
-### Analysing
-Um die kürzlich gespielte Macht zu analysieren:
-- Öffnen Sie Ihre IDE (VS2019) 
-- Kompilieren Sie Ihren Code mit Präferenz unter Develop Mode
-- Gehe zu deiner SimRobot.exe die Scene **ReplayRobot** 
-- Es öffnet sich ein Fenster und du folgst folgendem Pfad C:\mkdir R2K\R2K-SPL\Config\Logs\Datum\\{wähle den Namen des Roboters, den du analysieren möchtest}
+### Analysieren
+Um ein kürzlich gespieltes Match zu analysieren:
+- Öffne Deine IDE (VS2019) 
+- Wenn nötig, kompiliere Deinen Code (präferiert im Develop Mode)
+- Starte den Simulator `SimRobot` und lade darin die Scene **ReplayRobot** 
+- Es öffnet sich ein Such-Fenster in welchem Du folgendem Pfad folgst: `<Pfad zum Repository>\R2KSPL\Config\Logs\<Datum>\<Name des Roboters>
+    - als Datum wählt man dabei die Logs, die mit dem Download zum relevanten Spiel übereinstimmen
+    - als Roboter wählt man den zu analysierenden Bot
+- Wenn keine Logs für einen Bot bei einem bestimmten Spiel vorhanden sind und diese noch nicht vom Bot gelöscht wurden, sofort herunterladen!!!
