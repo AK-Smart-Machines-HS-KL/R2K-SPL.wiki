@@ -153,6 +153,7 @@ Es gibt einiges, was vor einem Turnier zu erledigen ist, aber essentiell ist imm
 ## Vor einem Match
 
 Vor einem Match gilt folgender Ablaufplan:
+- Die Lichtverhältnisse werden mit einem einzelnen Bot vor dem Match getestet und für optimale Erkennung der FieldLines kalibrieren
 - Alle am Spiel teilnehmenden Bots werden vor dem Spiel aufgeladen (bestenfalls auf 100%)
 - Die Jersey-Nummern werden entsprechend dem Deployment in der Bush angezogen (bzw. es wird nach angezogenen Jersey deployed)
 - Für alle Bots im Einsatz ist der Ladestand in der Bush sichtbar (derzeit unter Linux öfter problematisch, Ursache noch unbekannt), wenn nicht wird der Bot mit einem funktionierenden Exemplar ausgetauscht und das fehlerhafte unterzieht sich einem Troubleshooting
