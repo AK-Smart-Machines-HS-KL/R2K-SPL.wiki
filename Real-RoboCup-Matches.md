@@ -137,38 +137,37 @@ Sollten wir in Zukunft 7vs7 spielen, müssen wir überlegen, dass wir mit dieser
 - WLAN-Router für Netzwerk-Konfiguration
 - Patchkabel und Switches in einer Menge abhängig von der Anzahl der auf das Event mitfahrenden Teammitglieder und der spielenden Bots:
 
-|                | Anzahl Teammitglieder | Switches nötig | Patchkabel nötig |
-|----------------|-----------------------|----------------|------------------|
-| 5 Bots spielen |                     3 |              2 |               10 |
-|                |                     4 |              2 |               11 |
-|                |                     5 |              2 |               12 |
-|                |                     6 |              3 |               14 |
-|                |                     7 |              3 |               15 |
-|                |                     8 |              3 |               16 |
-| 7 Bots spielen |                     3 |              2 |               12 |
-|                |                     4 |              3 |               14 |
-|                |                     5 |              3 |               15 |
-|                |                     6 |              3 |               16 |
-|                |                     7 |              4 |               18 |
-|                |                     8 |              4 |               19 |
+|                | Anzahl Teammitglieder | Switches nötig | Patchkabel nötig | Mehrfachsteckdosen nötig |
+|----------------|-----------------------|----------------|------------------|--------------------------|
+| 5 Bots spielen |                     3 |              2 |               10 |                       12 |
+|                |                     4 |              2 |               11 |                       13 |
+|                |                     5 |              2 |               12 |                       14 |
+|                |                     6 |              3 |               14 |                       15 |
+|                |                     7 |              3 |               15 |                       16 |
+|                |                     8 |              3 |               16 |                       18 |
+| 7 Bots spielen |                     3 |              2 |               12 |                       14 |
+|                |                     4 |              3 |               14 |                       15 |
+|                |                     5 |              3 |               15 |                       16 |
+|                |                     6 |              3 |               16 |                       18 |
+|                |                     7 |              4 |               18 |                       19 |
+|                |                     8 |              4 |               19 |                       20 |
 
-
-- 12+ Patchkabel (8 Bots ans Netz + 2 Switches an Router + 2 Minis-PCs and Switches oder Router = min. 12 Patch-Kabel)
-- 2 Netgear-Switches (*Stromkabel nicht vergessen!!!*)
-- Win10-Minis PC (a.k.a. `MatchMaker`) mitsamt Stromkabel
-- 2 Monitore (Mehr wäre cool, aber schwierig zu transportieren)
-- 3+ extra Tastaturen und Mäuse (MatchMaker und min. zwei Dev-Stationen)
-- Jerseys (Schwarz 1, Rot 1 bist 5 und Blau 1 bis 5: vorher explizit durchzählen. Es ist wichtig, dass wir alle Nummern haben.)
-- 2 Bälle (während den Matches gibt es Bälle, aber wir brauchen sie für Tests zwischendurch. Am besten Bälle beschriften.)
-- Handwhistle für Tests
+- **Zu den (Netgear-)Switches und dem Router die Stromkabel nicht vergessen!!!**
+- Deployment-Station(s):
+    - Windows 10 - Minis PC (a.k.a. `MatchMaker`) mit Zubehör (Netzteil, HDMI-Kabel, Monitor, Netzteil zum Monitor)
+    - Ubuntu 20 - Minis PC (a.k.a. `TroubleMaker`) mit Zubehör (Netzteil, DVI- oder DSP-Kabel, Monitor mit DVI- oder DSP-Möglichkeiten, Netzteil zum Monitor)
+- 3+ extra Tastaturen und Mäuse (MatchMaker und min. zwei Dev-Stationen), Batterien für die Funk-Mäuse.
+- Robot-Jerseys (Schwarz 1, Rot 1 bist 5 und Blau 1 bis 6: vorher explizit durchzählen. Es ist wichtig, dass wir alle Nummern haben.)
+- 2 Bälle (während den Matches gibt es Bälle, aber wir brauchen sie für Tests zwischendurch. Am besten die eigenen Bälle beschriften.)
+- 2 Handwhistles für Tests
 - Duct-Tape zum Abkleben von Kabelbrücken (später leichter aufzuräumen) und zum Befestigen des Team-Banners
-- Team-Banner
-- Diverse Sticker (falls vorhanden)
-- Klebeband (weißes und Doppelseitiges)
+- weißes Tape zum Kleben der Roboter Hände
+- doppelseitiges Klebeband für das festmachen der Jerseys, damit die Chest-Buttons sichtbar bleiben
 - Schere
+- Team-Banner
+- Diverse Sticker zum Verteilen (sorgt für gute PR)
 - Stifte und Papier
 - Müllsäcke
-- 2+ Mehrfachsteckdosen
 - Robot-Repair-Kit (1te Hilfe Kasten)
 
 ## Vor einem Match
