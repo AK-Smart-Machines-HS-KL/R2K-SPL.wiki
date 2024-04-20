@@ -169,6 +169,8 @@ Sollten wir in Zukunft 7vs7 spielen, müssen wir überlegen, dass wir mit dieser
 - Stifte und Papier
 - Müllsäcke
 - Robot-Repair-Kit (1te Hilfe Kasten)
+- Kühlbox
+- Tassen und Teller, sowie Besteck
 
 ## Vor einem Match
 
@@ -196,15 +198,20 @@ Vor einem Match gilt folgender Ablaufplan:
 
 ## In der Halbzeitpause
 
-- Alle Roboter werden an Strom angeschlossen
-- Alle Roboter werden außerdem ans Netzwerk angeschlossen
-- Der aktuelle Logwart übernimmt den Download interessanter Logs (diese teilt der Captain oder Lead-Dev mit), andere Logs werden noch nicht angefasst.
-- Captain oder Lead-Dev übernehmen die Anpassung von Roboter-Verhalten via Anpassung von Kalibrierungen in Config-Files (das Arbeiten an Karten sollte vermieden werden, da potentiell code-breaking und das bei Zeitdruck ein unnötiger Stressor ist)
+1. Alle spielenden Roboter werden sofort vom Feld genommen und zur Deployment-Station gebracht.
+2. Die Roboter werden an Strom angeschlossen.
+3. Die Roboter werden außerdem ans Netzwerk angeschlossen.
+4. Interessante Logs werden heruntergeladen (diese teilt der Captain oder Lead-Dev mit) und die für den jeweiligen Bots interessanten Stellen im Schnelldurchlauf analysiert. **Andere Logs werden noch nicht angefasst!!!**
+5. Captain und/oder Lead-Dev übernehmen die Anpassung von Roboter-Verhalten **direkt an der Deployment-Station**, bevorzugt via Anpassung von Kalibrierungen in Config-Files. Das Arbeiten an Behavior-Karten oder anderen tiefer liegenden Code-Segmenten sollte vermieden werden, da bei dem Zeitdruck in der Halbzeitpause eventuell nicht genügend Zeit bleibt, um Dinge zu testen.
 
 ## Nach einem Match
-- Alle Roboter werden an Strom angeschlossen
-- Alle Roboter werden außerdem ans Netzwerk angeschlossen
-- Der aktuelle Logwart übernimmt den Download aller Logs, interessante zuerst (diese teilt der Captain oder Lead-Dev mit), andere Logs werden noch nicht angefasst. Die Logs werden nacheinander und nicht alle auf einmal heruntergeladen, damit die interessanteren während des Downloads bereits analysiert werden können.
+1. Alle spielenden Roboter werden sofort vom Feld genommen und zur Deployment-Station gebracht.
+2. Die Roboter werden an Strom angeschlossen.
+3. Die Roboter werden außerdem ans Netzwerk angeschlossen.
+4. Alle Logs werden heruntergeladen und eine Sicherungskopie wird für die Analyse auf einen externen Datenträger heruntergeladen.
+5. Alle Logs werden mit dem Simulator *getestet* (bei einem "corrupt download"-Fehler wären sie z.B. nicht spielbar) und fehlerhafte Logs bei Bedarf erneut heruntergeladen.
+6. Wenn für alle Bots abspielbare Logs vorhanden sind, werden die Logs von den Bots gelöscht.
+
 
 # Logs herunterladen, speichern und analysieren
 
