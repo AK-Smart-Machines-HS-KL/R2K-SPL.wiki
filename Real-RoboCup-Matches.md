@@ -173,21 +173,26 @@ Sollten wir in Zukunft 7vs7 spielen, müssen wir überlegen, dass wir mit dieser
 ## Vor einem Match
 
 Vor einem Match gilt folgender Ablaufplan:
-1. Alle am Spiel teilnehmenden Roboter werden aufgeladen.
-2. Alle am Spiel teilnehmenden Roboter werden an das LAN-Netzwerk angeschlossen.
-3. Die Roboter werden (wenn noch nicht eingeschaltet) für das Deployment hochgefahren.
-4. In der Deployment-Station werden
-- Die Lichtverhältnisse werden mit einem einzelnen Bot vor dem Match getestet und für optimale Erkennung der FieldLines kalibrieren
-- Alle am Spiel teilnehmenden Bots werden vor dem Spiel aufgeladen (bestenfalls auf 100%)
-- Die Jersey-Nummern werden entsprechend dem Deployment in der Bush angezogen (bzw. es wird nach angezogenen Jersey deployed)
-- Für alle Bots im Einsatz ist der Ladestand in der Bush sichtbar (derzeit unter Linux öfter problematisch, Ursache noch unbekannt), wenn nicht wird der Bot mit einem funktionierenden Exemplar ausgetauscht und das fehlerhafte unterzieht sich einem Troubleshooting
-- Es werden eventuell, aber *nie ohne explizite Anweisung* Last-Minute-Kalibrierungen vorgenommen
-- Die Bots werden deployed, vorhergehende Logs werden gelöscht (ein Download sollte bereits vorhanden sein, wenn relevant)
-- Die Bots sind nach erfolgreichem Deployment herunterzufahren
-- Kurz vor dem Aufbau werden die Bots am Spielfeldrand hochgefahren (*ACHTUNG: Vor dem Hochfahren auf den Rücken legen und während dem Hochfahren nicht bewegen, Gyroskope kalibrieren!!!*). Hierbei wird im GC geschaut, ob sie sichtbar sind.
-- Wenn ein Bot nach Hochfahren nicht sichtbar ist (gebt dem GC hier bitte etwa 15 Sekunden, manchmal ist das Netz einfach überfordert), wird er erneut rebootet (Achtung: Nicht zu knapp mit dem Hochfahren anfangen, sonst kann es Zeitprobleme mit einem Reboot geben)
-- Roboter an Startpositionen bringen und
-- Auf Kommando werden die Roboter gestiffed (*Chestbutton KURZ ANTIPPEN, kein langer Druck!!!)
+
+1. Der Team-Captain verhandelt beim nächsten gegnerischen Team mit welchen Jersey-Farben gespielt wird.
+2. Ein Roboter (nicht unbedingt einer der mitspielt) wird zum Testen aufs Feld gebracht und performt folgende Tests:
+  - Field-Line Kalibrierung: Für die aktuellen Lichtverhältnisse werden die Kamera-Kontrast-Werte so kalibriert, dass der Bot die Linien besser erkennt.
+  - ... (weitere sinnvolle Kalibrierungen)
+3. Den Bots werden die Jerseys (bei Bedarf) in den entsprechenden Farben und entsprechend ihrer Reihenfolge beim Deployment angezogen.
+4. Je nach Gegner und evtl. strategischen Ideen werden kleine Änderungen am Code vorgenommen (in der Regel nur Konfigurationen).
+5. In der Deployment-Station wird der aktuellste Codestand **im `Release`-Modus** gebaut und eine Bush hochgefahren.
+6. Alle am Spiel teilnehmenden Roboter werden aufgeladen.
+7. Alle am Spiel teilnehmenden Roboter werden an das LAN-Netzwerk angeschlossen.
+8. Die Roboter werden (wenn noch nicht eingeschaltet) für das Deployment hochgefahren.
+9. Wenn noch Logs vom vorherigen Match oder von Tests offen sind, sollten diese von den Bots gelöscht werden. (Wenn Logs für spätere Analyse relevant waren, sollten sie zu diesem Zeitpunkt bereits kopiert worden sein, daher immer selbstbewusst löschen!)
+10. Für alle Bots im Einsatz sollte der Ladestand in der Bush sichtbar sein (derzeit unter Linux und besonders nach dem Flashen öfter mal problematisch, Ursache noch unbekannt). Wenn nicht, wird der Bot mit einem funktionierenden Exemplar ausgetauscht und der fehlerhafte Bot unterzieht sich einem Troubleshooting (oft reicht es den Bot über Ethernet neu zu deployen).
+11. In der Deployment-Station wird der aktuelle Codestand über die Bush auf die Roboter kopiert.
+12. Die Bots sind nach erfolgreichem Deployment herunterzufahren
+13. Alle Bots werden im ausgeschalteten Zustand an den Spielfeldrand gebracht, dort auf den Rücken gelegt und so hochgefahren (**ACHTUNG: Die Bots sollten beim Hochfahren nicht bewegt werden, weil das die Kalibrierung der internen Gyroskope stören kann und die Bots dann schlechter das Gleichgewicht halten!**)
+14. Im GameController wird nachgesehen, ob alle Feldspieler sichtbar sind. Ist dies für einen Spieler nicht der Fall, so ist dieser nach einer Grace Period von 15 Sekunden, in denen er noch sichtbar werden könnte, zu rebooten. Ist der Roboter wiederholt nicht sichtbar, sollte er unverzüglich an die Deployment-Station gebracht und neu deployed werden. Zur Sicherheit sollte ein weiterer Bot auf die selbe Position deployed werden. Ist nach dem Redeployment der Roboter immer noch nicht sichtbar, ist er durch den als Sicherheit deployten Bot zu ersetzen (= ersteren herunterfahren, Jersey umziehen, zweiteren hochfahren ... IN DER REIHENFOLGE!!!)
+**Achtung: Nicht zu knapp mit dem Hochfahren anfangen, sonst kann es Zeitprobleme mit einem Reboot geben)**
+15. Roboter an Startpositionen bringen
+16. Auf Kommando werden die Roboter gestiffed (**Chestbutton KURZ ANTIPPEN, kein langer Druck!!!**) Ab hier sind sie auf sich allein gestellt.
 
 ## In der Halbzeitpause
 
