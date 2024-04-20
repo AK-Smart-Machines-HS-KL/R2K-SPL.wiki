@@ -7,7 +7,7 @@
   * [Bush](#bush)
   * [SSH](#ssh)
   * [Logs](#logs)
-  * [GameController](#game-controller)
+  * [GameController](#gamecontroller)
   </details>
 
 
