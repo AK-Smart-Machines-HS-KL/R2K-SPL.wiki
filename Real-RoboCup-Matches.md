@@ -56,6 +56,23 @@ Zwar ist das eine in die **Bush** integrierte Funktion, aber es kommt vor, dass 
 ## Logs
 Mit der **Bush** heruntergeladene Logs findet man im Repository unter `Config/Logs/<DatumDesDownloads>/<BotName>`. Es wird empfohlen Logs einzeln herunterzuladen, da es bei multiplen Downloads oft lang dauert bis einzelne Logs da sind, im Turnier aber häufig nur vereinzelt Spielsituationen direkt replayed werden wollen.
 
+### Logs herunterladen
+
+- Bei geöffneter Bush, wählst Du einen Bot und klickst dann auf **Download logs** (Buttons unten am Rand)
+![image1](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/bbfade27-9327-4034-ba98-ded3c3849876)
+- Die Logs werden automatisch in `Config/Logs/<Datum und Uhrzeit des Downloads>/Botname` gespeichert
+- Es ist zwar technisch möglich die Logs parallel herunterzuladen, dann wartet man aber auch parallel auf alle. Sequenzelle Downloads ermöglichen hier interessante Logs zuerst herunterzuladen und die Analyse anzufangen, während andere Downloads im Hintergrund laufen.
+
+### Analysieren
+Um ein kürzlich gespieltes Match zu analysieren:
+- Öffne Deine IDE (VS2019) 
+- Wenn nötig, kompiliere Deinen Code (präferiert im Develop Mode)
+- Starte den Simulator `SimRobot` und lade darin die Scene **ReplayRobot** 
+- Es öffnet sich ein Such-Fenster in welchem Du folgendem Pfad folgst: `<Pfad zum Repository>\R2KSPL\Config\Logs\<Datum>\<Name des Roboters>
+    - als Datum wählt man dabei die Logs, die mit dem Download zum relevanten Spiel übereinstimmen
+    - als Roboter wählt man den zu analysierenden Bot
+- Wenn keine Logs für einen Bot bei einem bestimmten Spiel vorhanden sind und diese noch nicht vom Bot gelöscht wurden, sofort herunterladen!!!
+
 ## GameController
 ### Die schnelle Installation
 
@@ -102,6 +119,8 @@ cargo run
 
 # Roboter deployen/verbinden
 
+## Netzwerk-Setup
+
 Zu diesem Zweck gibt es multiple Setups. Der Übersicht wegen hier aber zunächst einige öfter wiederkehrende Daten:
 - ***Netzwerkadressen der Roboter:***
     - Im WiFi: 10.0.50.1 bis 10.0.50.12 (werden demnächst aber mehr)
@@ -119,7 +138,9 @@ Zu diesem Zweck gibt es multiple Setups. Der Übersicht wegen hier aber zunächs
     - IPv4-Adresse: 192.168.50.123 oder 192.168.50.234 (es wird nämlich in der Regel einer der Minis-PCs eingesetzt), wenn nicht, dann gilt wie oben, dass es einfach nur keinen Bot überschreiben soll
     - Subnetzmaske: 255.255.0.0 bzw. Länge 16 (ist die Maske zu groß, kann der GC Nachrichten der Bots nicht zählen und es sieht aus, als wenn die Kommunikation kaputt ist)
 
-## **1. Schnelle Tests (ohne GameController)**
+## Deployment-Modi
+
+### **1. Schnelle Tests (ohne GameController)**
 
 Für schnelle Tests ohne GameController kommt es auf die Art des Tests an, ob wir ein Netzwerk verwenden. In der Regel wird aber ein WLAN-Netzwerk verwendet, welches wir mit einem eigenen Router aufspannen. In diesem Netzwerk existieren dann nur die Bots und eventuell der GameController. Das Netzwerk ist wie folgt eingerichtet:
 - *SSID*:`zwoogle4` (vom Router Archer c7 aufgespannt, bei Tests in der Schwankhalle verwenden wir `SPL_X`, um Interferenzen zu meiden)
@@ -128,7 +149,7 @@ Für schnelle Tests ohne GameController kommt es auf die Art des Tests an, ob wi
 - Wenn GameController notwendig, Einrichtung aus Punkt 2 beachten.
 
 
-## **2. Spielsimulation in der Schwankhalle**
+### **2. Spielsimulation in der Schwankhalle**
 
 Die Spielsimulation, sei es jetzt gegen Dummies, Invisibles oder ein gegnerisches Team, ist in erster Linie ein Robustheitstest. Die Roboter werden in einem Vollzeitspiel mit GameController genau beobachtet und Fehler notiert, sodass diese später in Logs genau einsehbar sind.
 - Die Roboter sind wie gehabt eingerichtet und werden im Netzwerk `zwoogle4` deployed
@@ -138,7 +159,7 @@ Die Spielsimulation, sei es jetzt gegen Dummies, Invisibles oder ein gegnerische
     - Als *Länge der Subnetzmaske* wird 16Bit festgelegt, wenn das Betriebssystem nicht nach der Länge, sondern nach der Maske selbst fragt, so ist diese als `255.255.0.0` anzugeben.
 - Als Gegner werden entweder Dummies, ein alter Codestand oder der Code eines anderen Teams deployed.
 
-## **3. Turniermodus simulieren, inkl. Logs**
+### **3. Turniermodus simulieren, inkl. Logs**
 
 Mit diesem Aufbau testen wir die Roboter in einem möglichst realitätsnahen Turniersetting, aufgebaut in der Schwankhalle in St. Ingbert. Diese Tests dienen gleichzeitig dem Training unserer Line Assisstants, der Praxis mit dem GameController (vor Allem weil sich dieser periodisch zu ändern scheint) und dem Training unserer Schiedsrichterkandidaten.
 - Router spannt `zwoogle4` und LAN-Netzwerk über zwei Netgear-Switches
@@ -147,7 +168,7 @@ Mit diesem Aufbau testen wir die Roboter in einem möglichst realitätsnahen Tur
 - Es ist besser die Logs nacheinander zu ziehen und nicht alle auf einmal, da man so bereits mit der Log-Analyse anfangen kann, wenn die ersten Logs fertig sind anstelle von auf bis zu 10 parallele Downloads zu warten. 
 - ***WICHITG!!! BEIM DOWNLOAD VON LOGS ÜBER DIE BUSH DEN ETHERNET MODUS VERWENDEN!!! WIFI IST LANGSAM!***
 
-## **4. Reale Turniersituation**
+### **4. Reale Turniersituation**
 
 Im Grunde ist diese Situation wie Nr. 3, bis auf die Tatsache, dass wir das Netzwerk nicht stellen.
 - Wir verwenden `zwoogle4` zum Testen, da wegen der Art wie `SPL_X` eingerichtet ist, fremde Teams in unser Netzwerk könnten.
@@ -155,7 +176,7 @@ Im Grunde ist diese Situation wie Nr. 3, bis auf die Tatsache, dass wir das Netz
 - Es werden multiple GameController gestellt die buchstabierten Feldern zugeordnet sind (z.B. `SPL_A` für Feld A), die zugehörigen Netzwerke sind eingerichtet wie `SPL_X`. Wenn es also mehr als 5 Felder gibt kann man weitere Felder (z.B. Feld F) schnell konfigurieren, indem man `Install/Profiles/SPL_X` kopiert und die Kopie dem Feld entsprechend umbenennt (im Beispiel `SPL_F`). Zuletzt muss man mit einem Texteditor die Datei bearbeiten und die Umbenennung in der ersten Zeile der Textdatei fortführen.
 - Wie beim Training werden nach jedem Spiel Logs gezogen und eine Sicherheitskopie auf einen dafür bereitgestellten Datenträger kopiert (dies ist notwendig, da wir bei mehreren Spielen am Tag nicht immer dazu in der Lage sein werden alle Logs sofort auszuwerten).
 
-## Deploying the code
+### Deploying the code
 develop or optimize?  
 usage of ASSERT  
 
@@ -246,23 +267,3 @@ Vor einem Match gilt folgender Ablaufplan:
 4. Alle Logs werden heruntergeladen und eine Sicherungskopie wird für die Analyse auf einen externen Datenträger heruntergeladen.
 5. Alle Logs werden mit dem Simulator *getestet* (bei einem "corrupt download"-Fehler wären sie z.B. nicht spielbar) und fehlerhafte Logs bei Bedarf erneut heruntergeladen.
 6. Wenn für alle Bots abspielbare Logs vorhanden sind, werden die Logs von den Bots gelöscht.
-
-
-# Logs herunterladen, speichern und analysieren
-
-### Logs herunterladen
-
-- Bei geöffneter Bush, wählst Du einen Bot und klickst dann auf **Download logs** (Buttons unten am Rand)
-![image1](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/bbfade27-9327-4034-ba98-ded3c3849876)
-- Die Logs werden automatisch in `Config/Logs/<Datum und Uhrzeit des Downloads>/Botname` gespeichert
-- Es ist zwar technisch möglich die Logs parallel herunterzuladen, dann wartet man aber auch parallel auf alle. Sequenzelle Downloads ermöglichen hier interessante Logs zuerst herunterzuladen und die Analyse anzufangen, während andere Downloads im Hintergrund laufen.
-
-### Analysieren
-Um ein kürzlich gespieltes Match zu analysieren:
-- Öffne Deine IDE (VS2019) 
-- Wenn nötig, kompiliere Deinen Code (präferiert im Develop Mode)
-- Starte den Simulator `SimRobot` und lade darin die Scene **ReplayRobot** 
-- Es öffnet sich ein Such-Fenster in welchem Du folgendem Pfad folgst: `<Pfad zum Repository>\R2KSPL\Config\Logs\<Datum>\<Name des Roboters>
-    - als Datum wählt man dabei die Logs, die mit dem Download zum relevanten Spiel übereinstimmen
-    - als Roboter wählt man den zu analysierenden Bot
-- Wenn keine Logs für einen Bot bei einem bestimmten Spiel vorhanden sind und diese noch nicht vom Bot gelöscht wurden, sofort herunterladen!!!
