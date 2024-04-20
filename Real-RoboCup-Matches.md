@@ -173,6 +173,10 @@ Sollten wir in Zukunft 7vs7 spielen, müssen wir überlegen, dass wir mit dieser
 ## Vor einem Match
 
 Vor einem Match gilt folgender Ablaufplan:
+1. Alle am Spiel teilnehmenden Roboter werden aufgeladen.
+2. Alle am Spiel teilnehmenden Roboter werden an das LAN-Netzwerk angeschlossen.
+3. Die Roboter werden (wenn noch nicht eingeschaltet) für das Deployment hochgefahren.
+4. In der Deployment-Station werden
 - Die Lichtverhältnisse werden mit einem einzelnen Bot vor dem Match getestet und für optimale Erkennung der FieldLines kalibrieren
 - Alle am Spiel teilnehmenden Bots werden vor dem Spiel aufgeladen (bestenfalls auf 100%)
 - Die Jersey-Nummern werden entsprechend dem Deployment in der Bush angezogen (bzw. es wird nach angezogenen Jersey deployed)
