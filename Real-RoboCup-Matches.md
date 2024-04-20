@@ -130,8 +130,29 @@ usage of ASSERT
 
 Es gibt einiges, was vor einem Turnier zu erledigen ist, aber essentiell ist immer, dass alles mitkommt, was mitkommen soll. Daher steht hier an erster Stelle nun die ...
 ### Packliste
-- 8 Roboter mit Ladegeräten. *Hierbei aufpassen: Neuere Bots (Nr. 11 & 12) haben spezielle Charger!!!* 
-- WLAN-Router mit `zwoogle4`- und `SPL_X`-Netz
+- Roboter: Wir spielen 5vs5, daher MÜSSEN 5 Roboter mit, jedoch sollten wir 2-3 Spares (insgesamt 7-8 Bots) zum Austauschen mitnehmen.
+> *Erfahrung zeigt, dass im Laufe eines Turniers bis zu 30-40% Roboter ein Issue haben könnten, wegen dem wir sie vorübergehend nicht spielen lassen möchten. Daher empfiehlt sich bis zu 50% extra Roboter mitzunehmen, wenn möglich.*
+Sollten wir in Zukunft 7vs7 spielen, müssen wir überlegen, dass wir mit dieser Regel auch 10-11 Bots insgesamt auf Reisen schicken müssen.
+- **Ladegeräte!!! Es sollten immer genug Ladegeräte mitkommen. Bestenfalls wird etabliert, dass anstelle einer Kabelkiste jeder Bot mit seinem eigenen Ladegerät verstaut wird. *Hierbei aufpassen: Neuere Bots (im Moment Nr. 11 & 12) haben spezielle Charger!!!* 
+- WLAN-Router für Netzwerk-Konfiguration
+- Patchkabel und Switches in einer Menge abhängig von der Anzahl der auf das Event mitfahrenden Teammitglieder und der spielenden Bots:
+
+|                | Anzahl Teammitglieder | Switches nötig | Patchkabel nötig |
+|----------------|-----------------------|----------------|------------------|
+| 5 Bots spielen |                     3 |              2 |               10 |
+|                |                     4 |              2 |               11 |
+|                |                     5 |              2 |               12 |
+|                |                     6 |              3 |               14 |
+|                |                     7 |              3 |               15 |
+|                |                     8 |              3 |               16 |
+| 7 Bots spielen |                     3 |              2 |               12 |
+|                |                     4 |              3 |               14 |
+|                |                     5 |              3 |               15 |
+|                |                     6 |              3 |               16 |
+|                |                     7 |              4 |               18 |
+|                |                     8 |              4 |               19 |
+
+
 - 12+ Patchkabel (8 Bots ans Netz + 2 Switches an Router + 2 Minis-PCs and Switches oder Router = min. 12 Patch-Kabel)
 - 2 Netgear-Switches (*Stromkabel nicht vergessen!!!*)
 - Win10-Minis PC (a.k.a. `MatchMaker`) mitsamt Stromkabel
