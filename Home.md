@@ -42,15 +42,6 @@ Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der 
 
 ![20230706_162839](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/136337224/3aa685ca-ce2c-492b-847b-e1837c221fae)
 
-Adrian Müller (Prof. Informatik): Scientific Lead, Hybride KI
-
-Philipp Stopp (abat+): Berater, Schiedsrichter - und Projektleiter für den Transfer der Inhalte auf Industrie 4.0 und KI Projekte
-
-Thomas Jäger (Master Informatik):  Kicks, Taktik, Bilderkennung, Audio 
-
-Wilhelm Simus (AI): Team Captain, Teach-In
-
-Samuel Njike (AI): Teach-In und Hybride KI
 
 
 **2024**
@@ -64,6 +55,8 @@ Philipp Stopp (abat+): Berater, Schiedsrichter - und Projektleiter für den Tran
 Thomas Jäger (Master Informatik):  Kicks, Taktik, Bilderkennung, Audio 
 
 Wilhelm Simus (AI): Team Captain, Teach-In
+
+Samuel Njike (AI): Teach-In und Hybride KI
 
 
 **2023**
