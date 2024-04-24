@@ -1,6 +1,10 @@
 ## Motivation
 
-Um die Fähigkeiten unserer Roboter kontinuierlich zu verbessern, haben wir ein spezielles Paket implementiert. Dieses Paket befindet sich im Verzeichnis "c:\mkdir r2k\r2k-spl\Src\Modules\BehaviorControl\BehaviorControl\TI". Mit diesem Paket können wir die Roboter im SimRobot-Simulator steuern, Spielaktionen ausführen und Daten speichern (Data Mining).
+Die Motivation zur Implementierung einer hybriden KI liegt in der Erkenntnis, dass die direkte Programmierung eines LLM (Lernmodell für maschinelles Lernen) für die Steuerung von Robotern äußerst komplex und zeitaufwendig ist. 
+
+Der Prozess der direkten Programmierung erfordert ein tiefgreifendes Verständnis der Roboterdynamik, der Umgebung, in der sie arbeiten, sowie der spezifischen Aufgaben, die sie ausführen sollen. Darüber hinaus müssen komplexe Algorithmen und Logik entwickelt werden, um den Robotern das richtige Verhalten beizubringen, insbesondere in sich ständig ändernden Umgebungen und unvorhersehbaren Situationen.
+
+"c:\mkdir r2k\r2k-spl\Src\Modules\BehaviorControl\BehaviorControl\TI/<Unterordner>, bspw /TIPlayBackCard_". Mit diesem Paket können wir die Roboter im SimRobot-Simulator steuern, Spielaktionen ausführen und Daten speichern (Data Mining).
 
 Das Paket bietet folgende Funktionalitäten:
 
@@ -49,6 +53,8 @@ Diese Playbacks verwenden immer einen Prefix, der vor dem Aufzeichnen vom mensch
 Eine mögliche Ordnerstruktur wäre z.B.:
 
 ```
+- Teachin
+
 Recording     // general purpose
  - worldmodel.0001.csv
  - playback.0001.csv
@@ -61,8 +67,16 @@ Sparse       // z.Bsp. Überzahlspiel -> mehr direkte Fernschüsse etc.
  - worldmodel.0001.csv
  - playback.0001.csv
 
+...
+
 ```
 
+
+Jeder Unterordner innerhalb des Verzeichnisses "TeachIn" entspricht einem bestimmten Szenario oder einer bestimmten Klasse von Aufnahmen. Die Namen der Unterordner dienen als mnemonische Präfixe, die vom Bediener während der Aufnahme festgelegt werden, z. B. "Recording", "Standards" usw.
+
+In jedem Unterordner befinden sich sowohl die Worldmodel- als auch die Playback-Dateien. Die Worldmodel-Dateien enthalten Informationen über den Zustand des Simulators (z. B. Ballposition, Bot-Position, Positionen des Teams / Gegners usw.), während die Playback-Dateien die Aktionen oder Bewegungen enthalten, die ausgeführt werden sollen.
+
+Die Implementierung stellt sicher, dass alle Worldmodel-Dateien und ihre entsprechenden Playback-Dateien geladen werden, indem sie durch die Unterordner innerhalb des "TeachIn"-Verzeichnisses iteriert. Diese Dateien werden automatisch eingelesen und geladen, ohne dass manuell Code geschrieben werden muss, um sie zu identifizieren oder zu laden.
 Die Dateien folgen alle dem gleichen Format: _worldmodel.XXXX.csv_ und _playback.XXXX.csv_
 
 Die Playbacks werden beim Laden auf Fehler überprüft (z.B. falsches Format, nonexistente Skills, etc.). Zu jedem WorldModel gehört immer eine Playback Datei.
@@ -72,6 +86,9 @@ Nach dem Ladevorgang werden WorldModels ohne Playbacks aus der Liste entfernt.
 Für mehr Informationen 
 * in _TIPlaybackProvider.h/.cpp"_ file i/o,
 * in _TIRecordingProvider.h/.cpp  start/stop recording, buffering, ...
+
+
+Aber wenn eine Datei feherhaft ist 
 
 ## Der Conroller und die Bindings
 
