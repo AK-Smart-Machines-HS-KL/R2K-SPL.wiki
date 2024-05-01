@@ -137,6 +137,11 @@ x evaluierung ob 20 spuren trigger point andere Aufnahmen drin
 - Die zusätzlichen Datenreihen könnten Kontextinformationen liefern, die für die Interpretation des Trigger-Punkts wichtig sind. Zum Beispiel könnten Informationen über die Bewegung des Roboters, die Position anderer Objekte im Spielfeld usw. hilfreich sein, um den Trigger-Punkt besser zu verstehen und angemessen darauf zu reagieren.
 - Die 21 Zeil( trigger Point) wird auch genutzt, um zu überprüfen, ob die trigger point sich im der andere Datensatz finden. 
 
+## Wo sind die Triggerpunkte unserer gespeicherten Dateien?
+
+Im unter gegebenen Abbildung, wird die Punkte von 0 bis 3 nummeriert. Diese Nummer entspricht die Triggerpunkte von je Worldmodel 
+
+![triggerpoints](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/967f2b41-ccf3-473b-823a-2e91f5f5fb14)
 
 
 
