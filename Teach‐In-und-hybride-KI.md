@@ -4,7 +4,7 @@ Die Motivation zur Implementierung einer hybriden KI liegt in der Erkenntnis, da
 
 Der Prozess der direkten Programmierung erfordert ein tiefgreifendes Verständnis der Roboterdynamik, der Umgebung, in der sie arbeiten, sowie der spezifischen Aufgaben, die sie ausführen sollen. Darüber hinaus müssen komplexe Algorithmen und Logik entwickelt werden, um den Robotern das richtige Verhalten beizubringen, insbesondere in sich ständig ändernden Umgebungen und unvorhersehbaren Situationen.
 
-"c:\mkdir r2k\r2k-spl\Src\Modules\BehaviorControl\BehaviorControl\TI/<Unterordner>, bspw /TIPlayBackCard_". Mit diesem Paket können wir die Roboter im SimRobot-Simulator steuern, Spielaktionen ausführen und Daten speichern (Data Mining).
+"_c:\mkdir r2k\r2k-spl\Src\Modules\BehaviorControl\BehaviorControl\TI/<Unterordner>, bspw /TIPlayBackCard_". Mit diesem Paket können wir die Roboter im SimRobot-Simulator steuern, Spielaktionen ausführen und Daten speichern (Data Mining).
 
 Das Paket bietet folgende Funktionalitäten:
 
@@ -87,10 +87,30 @@ Für mehr Informationen
 * in _TIPlaybackProvider.h/.cpp"_ file i/o,
 * in _TIRecordingProvider.h/.cpp  start/stop recording, buffering, ...
 
+## Was kann man machen, wenn ein Datei Fehlerhaft ist
 
-Aber wenn eine Datei feherhaft ist 
 
-## Der Conroller und die Bindings
+Wenn Sie die CSV-Dateien lokal ändern und dann beim Versuch, sie mit Ihrem Programm zu lesen, auf Probleme stoßen, gibt es dafür mehrere mögliche Gründe:
+
+1. **Dateiformat:** Stellen Sie sicher, dass Sie die CSV-Dateien mit einem Texteditor oder einer Tabellenkalkulationssoftware bearbeiten, die keine Formatierungsprobleme verursacht. Manchmal fügen bestimmte Programme Sonderzeichen oder Formatierungen hinzu, die die CSV-Datei beschädigen können.
+
+2. **Kodierung:** Achten Sie darauf, dass die Kodierung der CSV-Datei konsistent bleibt. Wenn Sie Nicht-ASCII-Zeichen oder Sonderzeichen verwenden, stellen Sie sicher, dass die Dateikodierung mit dem Lesemechanismus Ihres Programms kompatibel ist.
+
+3. **Trennzeichen:** Überprüfen Sie, ob die Änderungen, die Sie an den CSV-Dateien vorgenommen haben, das in der Datei verwendete Trennzeichen verändert haben. CSV-Dateien verwenden in der Regel Kommas (`,`), Tabulatoren (`\t`) oder Semikolons (`;`) als Begrenzungszeichen. Vergewissern Sie sich, dass das Trennzeichen mit dem übereinstimmt, was Ihr Programm erwartet.
+
+4. **Spaltenüberschriften:** Wenn Sie die Spaltenüberschriften oder die Struktur der CSV-Datei geändert haben, stellen Sie sicher, dass Ihr Programm die Datei immer noch korrekt interpretieren kann. Jegliche Änderungen an den Spaltenüberschriften oder der Struktur können zu Analysefehlern führen.
+
+5. **Dateiberechtigungen:** Vergewissern Sie sich, dass Sie über die erforderlichen Berechtigungen zum Ändern der CSV-Dateien verfügen und dass das Programm über ausreichende Berechtigungen zum Lesen der geänderten Dateien verfügt.
+
+6. **Dateibeschädigung:** Wenn Sie trotz der oben genannten Schritte Probleme mit der Dateibeschädigung haben, ist es möglich, dass die Datei während des Änderungsvorgangs beschädigt wurde. Stellen Sie sicher, dass Sie die Datei nach den Änderungen ordnungsgemäß speichern.
+
+7. **Programmlogik:** Überprüfen Sie die Logik Ihres Programms, um sicherzustellen, dass es die geänderten CSV-Dateien korrekt liest. Suchen Sie nach möglichen Fehlern oder Problemen im Code, die das Problem verursachen könnten.
+
+Durch die Überprüfung dieser Aspekte sollten Sie in der Lage sein, das Problem beim Ändern und Lesen der CSV-Dateien in Ihrem Programm zu identifizieren und zu beheben. Wenn Sie weiterhin Probleme haben, kann es hilfreich sein, genauere Details oder Codeschnipsel zur Verfügung zu stellen, um weitere Unterstützung zu erhalten.
+
+Um diese zu vermeiden es ist empfehlenswert Text-Editoren wie **Notepad(Windows)**, **TextEdit(Mac)** und **Visual Studio Code** für die öffnen und Bearbeitung des Datei zu nutzen.   
+
+## Der Controller und die Bindings
 
 ![imageTI](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/cb5331ba-1970-44b6-bd5e-659c2c5c0b15)
 
