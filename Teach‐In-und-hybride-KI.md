@@ -25,20 +25,17 @@ Aufnahme: Sequenz von Aktionen aufnehmen. Auslösen s. u. bindings.
 
 ### TeachIn als Verfahren - Wiedergabe :
 Für unsere Fußball spielenden Roboter spielt sich das Teach-In in etwa wie folgt ab:
-- **Aufnahme**:
-    - im Simulator `SimRobot` wird eine Spielsituation simuliert
-    - zunächst spielen die simulierten Roboter anhand der im Card Stack implementierten Karten vollautomatisch
-    - ein menschlicher Operator kann in entscheidenden Situationen (spätere Trigger-Points) in das Geschehen eingreifen, mit einem Controller die Kontrolle über einen Roboter übernehmen und eine alternative Handlungsweise einspielen
-    - der Roboter wird hierzu mit dem Controller gesteuert und die gespielte Sequenz an Aktionen wird in einem passenden Dateiformat aufgenommen
-- **Binding**:
-    - damit Roboter möglichst genau eine gegebene Spielsituation erkennen können, wird mit jeder Sequenz an Aktionen auch ein Abbild des Roboter-Weltmodells gespeichert, zu dem Zeitpunkt, als das Teach-In getriggert wurde
-    - die aufgenommenen Interventionen werden einer Datenanalyse unterzogen, welche aus den Weltmodellen die relevanten Parameter ermittelt, die nötig sind, damit ein Roboter die gegebene Spielsituation wiedererkennen kann
-    - die so ermittelten Weltbild-Parameterlisten werden als Trigger an geeigneter Stelle festgehalten
-- **Deployment**:
-    - damit Roboter das erlernte Verhalten im Spiel strategisch deployen können, wird in das Kartensystem eine neue Karte eingeführt, die Teach-In-Card
-    - wenn die Teach-In-Card qualifiziert, wird in bekannten Aufzeichnungen nach einer aktuell sinnvollen Strategie gesucht und entsprechendes Handeln eingeleitet
-- **Patching**:
-    - die Datenanalyse ermittelt auf Dauer auch besonders häufig gebrauchte oder besonders erfolgreiche Strategien, welche dann wiederum die Entwicklung voran treiben, weil sie Verhalten identifizieren, welches man mit einer eigenen Karte optimieren kann
+
+ - im Simulator `SimRobot` wird eine Spielsituation simuliert
+ - zunächst spielen die simulierten Roboter anhand der im Card Stack implementierten Karten vollautomatisch
+ - ein menschlicher Operator kann in entscheidenden Situationen (spätere Trigger-Points) in das Geschehen eingreifen, mit einem Controller die Kontrolle über einen Roboter übernehmen und eine alternative Handlungsweise einspielen
+ - der Roboter wird hierzu mit dem Controller gesteuert und die gespielte Sequenz an Aktionen wird in einem passenden Dateiformat aufgenommen
+ - damit Roboter möglichst genau eine gegebene Spielsituation erkennen können, wird mit jeder Sequenz an Aktionen auch ein Abbild des Roboter-Weltmodells gespeichert, zu dem Zeitpunkt, als das Teach-In getriggert wurde
+ - die aufgenommenen Interventionen werden einer Datenanalyse unterzogen, welche aus den Weltmodellen die relevanten Parameter ermittelt, die nötig sind, damit ein Roboter die gegebene Spielsituation wiedererkennen kann
+ - die so ermittelten Weltbild-Parameterlisten werden als **Trigger** an geeigneter Stelle festgehalten
+ - damit Roboter das erlernte Verhalten im Spiel strategisch deployen können, wird in das Kartensystem eine neue Karte eingeführt, die Teach-In-Card
+ - wenn die Teach-In-Card qualifiziert, wird in bekannten Aufzeichnungen nach einer aktuell sinnvollen Strategie gesucht und entsprechendes Handeln eingeleitet
+ - die Datenanalyse ermittelt auf Dauer auch besonders häufig gebrauchte oder besonders erfolgreiche Strategien, welche dann wiederum die Entwicklung voran treiben, weil sie Verhalten identifizieren, welches man mit einer eigenen Karte optimieren kann
 
 ## Der Teach-In Recordings
 
@@ -98,13 +95,7 @@ Wenn Sie die CSV-Dateien lokal ändern und dann beim Versuch, sie mit Ihrem Prog
 
 3. **Trennzeichen:** Überprüfen Sie, ob die Änderungen, die Sie an den CSV-Dateien vorgenommen haben, das in der Datei verwendete Trennzeichen verändert haben. CSV-Dateien verwenden in der Regel Kommas (`,`), Tabulatoren (`\t`) oder Semikolons (`;`) als Begrenzungszeichen. Vergewissern Sie sich, dass das Trennzeichen mit dem übereinstimmt, was Ihr Programm erwartet.
 
-4. **Spaltenüberschriften:** Wenn Sie die Spaltenüberschriften oder die Struktur der CSV-Datei geändert haben, stellen Sie sicher, dass Ihr Programm die Datei immer noch korrekt interpretieren kann. Jegliche Änderungen an den Spaltenüberschriften oder der Struktur können zu Analysefehlern führen.
-
-5. **Dateiberechtigungen:** Vergewissern Sie sich, dass Sie über die erforderlichen Berechtigungen zum Ändern der CSV-Dateien verfügen und dass das Programm über ausreichende Berechtigungen zum Lesen der geänderten Dateien verfügt.
-
-6. **Dateibeschädigung:** Wenn Sie trotz der oben genannten Schritte Probleme mit der Dateibeschädigung haben, ist es möglich, dass die Datei während des Änderungsvorgangs beschädigt wurde. Stellen Sie sicher, dass Sie die Datei nach den Änderungen ordnungsgemäß speichern.
-
-7. **Programmlogik:** Überprüfen Sie die Logik Ihres Programms, um sicherzustellen, dass es die geänderten CSV-Dateien korrekt liest. Suchen Sie nach möglichen Fehlern oder Problemen im Code, die das Problem verursachen könnten.
+4. **Dateiberechtigungen:** Vergewissern Sie sich, dass Sie über die erforderlichen Berechtigungen zum Ändern der CSV-Dateien verfügen und dass das Programm über ausreichende Berechtigungen zum Lesen der geänderten Dateien verfügt.
 
 Durch die Überprüfung dieser Aspekte sollten Sie in der Lage sein, das Problem beim Ändern und Lesen der CSV-Dateien in Ihrem Programm zu identifizieren und zu beheben. Wenn Sie weiterhin Probleme haben, kann es hilfreich sein, genauere Details oder Codeschnipsel zur Verfügung zu stellen, um weitere Unterstützung zu erhalten.
 
@@ -159,10 +150,20 @@ Im unter gegebenen Abbildung, wird die Punkte von 0 bis 3 nummeriert. Diese Numm
 
 ## Wie benutzt man den Controller für TeachIn?
 
-- Sobald Sie Ihre SimRobot.exe geöffnet haben, stehen Ihnen die folgenden Tasten und ihre Funktionen zur Verfügung
-  - Sobald du auf einen Roboter klickst und sein Name in der Konsole erscheint, klicke auf die **Options Taste** auf deinem Controller, um die Kontrolle über den Roboter zu übernehmen
-  - Taste **Share** zum Starten und Stoppen der Aufnahme
-  - **L1** (nummer 4)zum Speichern der aufgezeichneten Daten
+- Sobald Sie Ihre SimRobot.exe geöffnet haben und das Spiel-Szenario ausgewählt haben (wie im unteren Bild gezeigt, haben wir das OneTeamPerceptOracle-Szenario ausgewählt), stehen Ihnen die folgenden Tasten und Funktionen zur Verfügung
+
+![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/d7c81496-d2a2-45e8-adff-0ba73b5f457a)
+
+
+  - Sobald du auf einen Roboter klickst und sein Name in der Konsole erscheint, klicke auf die **Options Taste** auf deinem Controller, um die Kontrolle über den Roboter zu übernehmen. Wie im unteren Bild gezeigt, haben wir die robot3 gewählt und nachdem wir auf die Options Taste gedruckt haben, schneit eine Nachricht im Console **TIRecording triggered**. Diese sagt uns, dass wir die Control von Robot3 erfolgreich genommen haben.
+
+![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/c65d35c6-2801-404e-98b2-ea57e1be3cff)
+
+  - Taste **Share** zum Starten und Stoppen der Aufnahme. Bei erst Druck auf den Share Taste sieht man eine Nachricht **"Recording Started"** im Consol, die uns sagt, dass Aufnahme startet.
+
+![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/8e8907e1-3d60-4cc2-96cd-ca936fe67413)
+
+  - **L1** (nummer 4)zum Speichern der aufgezeichneten Daten.
   - **Kreisknopf** (nummer 2) zum Auslösen der Fähigkeit **StandAction**
   - **Dreieck** (nummer 1) die **GoalKickAction**
   - **Viereck** (nummer 3) die **goToBallAction**
