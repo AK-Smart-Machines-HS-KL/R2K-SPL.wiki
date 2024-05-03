@@ -116,8 +116,8 @@ Es wird immer .csv Dateien im Ordner finden. Es ist durch den pfad _\mkdir R2K\R
 
 ### Warum 20 Datenreihen vor dem Triggerpunkt in den "Worldmodel"-Dateien?
 
-- DM Training positiv Daten, Evaluierungsdaten (20 Zeilen KEIN Trigger Punkt) Sensitivät / je näher an der 21 Zeile akzebellere false-positive. 
-x evaluierung ob 20 spuren trigger point andere Aufnahmen drin 
+- DM Training positiv Daten, Evaluierungsdaten (20 Zeilen KEIN Trigger Punkt) Sensitivität / je näher an der 21 Zeile akzeptablere false-positive. 
+x Evaluierung ob 20 spuren trigger point andere Aufnahmen drin 
 
 - Diese 21 Datenreihen dient dazu, um die Anfangsbedingungen der Szene ("trigger point") festzulegen, z. B. die Position des Balls, der Roboter, 
   Hindernisse usw. Dies ermöglicht es dem System, eine selektive Ausgangsbedingung für die Ausführung einer bestimmten Playback zu schaffen
