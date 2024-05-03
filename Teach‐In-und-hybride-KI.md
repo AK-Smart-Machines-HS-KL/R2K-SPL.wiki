@@ -114,7 +114,7 @@ Es wird immer .csv Dateien im Ordner finden. Es ist durch den pfad _\mkdir R2K\R
 ![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/bd1f291d-6220-44c3-8bb7-290745a884f0)
 
 
-### "Warum haben die „Wordmodel“ Dateien 20 Datenreihen vor dem Trigger Point in Zeile 21?
+### Warum 20 Datenreihen vor dem Triggerpunkt in den "Worldmodel"-Dateien?
 
 - DM Training positiv Daten, Evaluierungsdaten (20 Zeilen KEIN Trigger Punkt) Sensitivät / je näher an der 21 Zeile akzebellere false-positive. 
 x evaluierung ob 20 spuren trigger point andere Aufnahmen drin 
