@@ -108,6 +108,28 @@ Um diese zu vermeiden es ist empfehlenswert Text-Editoren wie **Notepad(Windows)
 
 
 ## Aufbau der .csv Dateien
+
+Der Datenraum dieses Projekts umfasst eine Vielzahl von Variablen, die verschiedene Aspekte des Spiels und der Umgebung im Roboterfußball beschreiben. Die Datenpunkte werden in einem hochdimensionalen Raum dargestellt und dienen als Eingabe für die Analyse und Klassifizierung von Trigger-Punkten.. Im Folgenden werden die einzelnen Variablen und ihre Bedeutung erläutert:
+
+- **gameState**: Ein numerischer Wert, der den aktuellen Spielzustand angibt.
+- **setPlay**: Eine Kennzahl für die laufende Spielaktion.
+- **timeLeft**: Die verbleibende Spielzeit in Millisekunden.
+- **robotNumber**: Die Identifikationsnummer des Roboters.
+- **robotPose X/Y/R**: Die Position und Orientierung des Roboters im Spielfeld.
+- **distanceToGoal**: Die Entfernung des Roboters zum gegnerischen Tor.
+- **ballIsNear**: Ein binärer Wert, der angibt, ob sich der Ball in der Nähe des Roboters befindet.
+- **ballPosition X/Y**: Die Position des Balls auf dem Spielfeld.
+- **ballDistanceToBot**: Die Entfernung des Balls zum nächsten Roboter.
+- **ballDistanceToGoal**: Die Entfernung des Balls zum gegnerischen Tor.
+- **team1-5 X/Y**: Die Positionen der Spieler im Team.
+- **opponent1-5 X/Y**: Die Positionen der gegnerischen Spieler.
+
+Diese Datenpunkte werden kontinuierlich während des Spielverlaufs aufgezeichnet und bilden die Grundlage für die Analyse und Identifizierung von Trigger-Punkten.
+
+![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/d05eb05e-cd77-46a7-b85a-622fd3f40ff6)
+
+
+
 ### Wieviel .csv Dateien findet man im Ordner?
 Es wird immer .csv Dateien im Ordner finden. Es ist durch den pfad _\mkdir R2K\R2K-SPL\Config\TeachIn\Recording_ zugreifbar und sieht es aus:
 
