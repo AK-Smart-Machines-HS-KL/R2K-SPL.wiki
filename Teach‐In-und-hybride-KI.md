@@ -124,6 +124,26 @@ Der Datenraum dieses Projekts umfasst eine Vielzahl von Variablen, die verschied
 - **team1-5 X/Y**: Die Positionen der Spieler im Team.
 - **opponent1-5 X/Y**: Die Positionen der gegnerischen Spieler.
 
+## Variablen Deskription
+
+| gameState | Value |
+|-----------|-------|
+| initial   | 0     |
+| ready     | 1     |
+| set       | 2     |
+| playing   | 3     |
+| finished  | 4     |
+
+| setPlay             | Value |
+|---------------------|-------|
+| None                | 0     |
+| Goal_kick           | 1     |
+| pushing_free_kick   | 2     |
+| corner_kick         | 3     |
+| kick_in             | 4     |
+| Penalty_kick        | 5     |
+
+
 Diese Datenpunkte werden kontinuierlich während des Spielverlaufs aufgezeichnet und bilden die Grundlage für die Analyse und Identifizierung von Trigger-Punkten.
 
 ![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/d05eb05e-cd77-46a7-b85a-622fd3f40ff6)
