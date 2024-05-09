@@ -126,22 +126,15 @@ Der Datenraum dieses Projekts umfasst eine Vielzahl von Variablen, die verschied
 
 ## Variablen Deskription
 
-| gameState | Value |
-|-----------|-------|
-| initial   | 0     |
-| ready     | 1     |
-| set       | 2     |
-| playing   | 3     |
-| finished  | 4     |
+| gameState | Value |    | setPlay            | Value |
+|-----------|-------|----|--------------------|-------|
+| initial   | 0     |    | None               | 0     |
+| ready     | 1     |    | Goal_kick          | 1     |
+| set       | 2     |    | pushing_free_kick  | 2     |
+| playing   | 3     |    | corner_kick        | 3     |
+| finished  | 4     |    | kick_in            | 4     |
+|           |       |    | Penalty_kick       | 5     |
 
-| setPlay             | Value |
-|---------------------|-------|
-| None                | 0     |
-| Goal_kick           | 1     |
-| pushing_free_kick   | 2     |
-| corner_kick         | 3     |
-| kick_in             | 4     |
-| Penalty_kick        | 5     |
 
 
 Diese Datenpunkte werden kontinuierlich während des Spielverlaufs aufgezeichnet und bilden die Grundlage für die Analyse und Identifizierung von Trigger-Punkten.
