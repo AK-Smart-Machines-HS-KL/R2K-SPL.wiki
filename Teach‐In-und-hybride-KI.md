@@ -141,7 +141,21 @@ Diese Datenpunkte werden kontinuierlich während des Spielverlaufs aufgezeichnet
 
 ![image](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/d05eb05e-cd77-46a7-b85a-622fd3f40ff6)
 
-
+TODO
+  // world model consists off 33 dimensions 
+  // eg     // model.ballDistanceToBot, model.gameState, model.timeLeft
+  // combinations of some dimesions and conditions define selectivity of trigger points
+  // layout
+  // DCT sample:  A timeleft < 10 sec -> B robot.number = 4 or 5 && C ballDistanceToBot <= 100 EQUIV CLASS === trigger 
+  //                 time left >= 10 sec
+  // 
+  // TODO in code
+  // => if (A)
+  //      if(B) 
+  //         id(C) {do it sequence}
+  //     else {
+ //      ASSERT(timeleft >= 10sex)
+         //
 
 ### Wieviel .csv Dateien findet man im Ordner?
 Es wird immer .csv Dateien im Ordner finden. Es ist durch den pfad _\mkdir R2K\R2K-SPL\Config\TeachIn\Recording_ zugreifbar und sieht es aus:
