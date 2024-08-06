@@ -31,7 +31,7 @@ Innerhalb der letzten drei Jahre haben wir an mehreren Events und Workshops der 
 <br/><br/>
 
 
-# Unser Team - Vize Weltmeister SPL, Challenge League 2023
+# Unser Team - Vize Weltmeister SPL, Challenge League 2023, und 2024
 
 <img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/5b3fa6d3-04ee-4b19-adef-801052d71bcc" alt="drawing" width="800" height="500"/>
 
@@ -98,6 +98,10 @@ Jonas Lambing(BBS KL): Cards, Deployment
 # Erfolgreich teilgenommene Events
 
 <img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25354977/10127f6c-d502-4c67-85f1-a114b8231da6" alt="drawing" width="600" height="400"/>
+
+2024 
+
+- Vize-Weltmeister RoboCup SPL - CHALLENGE SHIELD https://spl.robocup.org/results-2024/
 
 2023
 
