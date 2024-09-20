@@ -54,8 +54,8 @@
 ## Unterstützte Betriebssysteme
 - Ubuntu 20.04
 - Ubuntu 22.04 (wenn man den Code über die Konsole mit `NO_CLION=true` baut)
-- Windows 10
-- Windows 11 (vereinzelt kommt es hier leider noch zu Bugs)
+- Windows 10 (bis End of Life im Oktober 2025)
+- Windows 11
 - ~~MacOS~~ (zwar theoretisch unterstützt, wird es derzeit von keinem Team-Mitglied aktiv genutzt)
 
 ## Unterstützte IDE
