@@ -1,0 +1,273 @@
+# Inhalt
+- <details>
+  <summary>
+  Voraussetzungen 
+  </summary>
+
+  * [Unterstützte Betriebssysteme](#unterstützte-betriebssysteme)
+  * [Unterstützte IDE](#unterstützte-ide)
+ </details>
+
+- <details>
+  <summary>
+  Installation unter Windows
+  </summary>
+
+  * [Voraussetzungen / Ressourcen](#voraussetzungen--ressourcen)
+    + [Visual Studio](#visual-studio)
+    + [CMake](#cmake)
+    + [WSL](#wsl)
+    + [Git](#git)
+  * [Die Codebase](#die-codebase)
+    + [Den Simulator bauen](#den-simulator-bauen)
+  </details>
+
+- <details>
+  <summary>
+  Installation unter Ubuntu (Linux)  
+  </summary>
+
+  * [Voraussetzungen / Ressourcen](#voraussetzungen--ressourcen-1)
+    + [Known Issues](#known-issues)
+    + [Visual Studio Code](#visual-studio-code)
+    + [Benötigte Packages und Software installieren](#benötigte-packages-und-software-installieren)
+    + [Git konfigurieren](#git-konfigurieren)
+  * [Die Codebase](#die-codebase-1)
+    + [Den Simulator bauen](#den-simulator-bauen-1)
+  </details>
+
+- <details>
+  <summary>
+  Den NAO flashen  
+  </summary>
+  
+  * [Kindschen Modus](#kindschen)
+  * [RoboCup Spieler](#robocup)
+</details>
+
+
+***
+
+
+# Voraussetzungen
+
+## Unterstützte Betriebssysteme
+- Ubuntu 20.04
+- Ubuntu 22.04 (wenn man den Code über die Konsole mit `NO_CLION=true` baut)
+- Windows 10
+- Windows 11 (vereinzelt kommt es hier leider noch zu Bugs)
+- ~~MacOS~~ (zwar theoretisch unterstützt, wird es derzeit von keinem Team-Mitglied aktiv genutzt)
+
+## Unterstützte IDE
+- Visual Studio Community Edition 2022
+- Visual Studio Community Edition 2019
+- Visual Studio Code
+- ~~CodeLite~~
+- ~~XCode~~
+
+# Installation unter Windows
+
+## Voraussetzungen / Ressourcen
+
+### Visual Studio
+Zunächst installiere Visual Studio Community Edition 2022 in der aktuellsten Version (derzeit 17.11.4).
+
+Hierzu folge einfach dem Link hierunter und klicke den "Herunterladen"-Button oben auf der Seite.
+https://visualstudio.microsoft.com/de/vs/community/
+
+![DownloadVS2022](https://github.com/user-attachments/assets/eb9109d7-be48-4b77-a008-ea8d1ce66d24)
+
+Führe die heruntergeladene Datei `VisualStudioSetup.exe` aus, bis Du den 'Visual Studio Installer' Screen siehst. Wähle den Tab für 'Verfügbare' Versionen von Visual Studio und wähle 'Installieren' für 'Visual Studio 2019 Community'. In einem darauffolgenden Fenster musst Du nun die folgenden Optionen wählen:
+
+- Workload 'Desktop development with C++'
+- Packages: MSVC v143 - VS 2022 C++ x86/x64 buildtools
+- Packages: MSVC v142 - VS 2019 C++ x86/x64 buildtools (für Kompatibilität)
+- Windows 10/11 SDK (neueste)
+- C++-ATL für die neuesten Build-Tools (derzeit v143)
+
+❗ ❗ Die Optionen können je nach Sprache Deines Systems etwas andere Bezeichnungen haben, die aber i.d.R. direkte Übersetzungen sind. ❗ ❗ 
+
+![FeaturesToInstallVSCE22](https://github.com/user-attachments/assets/23fc37fd-e960-471e-be04-2cb7aef90551)
+
+Wähle abschließend 'Installieren' um die Installation von Visual Studio 2019 Community abzuschließen. Wir kommen später zu Visual Studio zurück, sobald alles installiert ist.
+
+### CMake
+Der Simulator und alle dazugehörigen Dateien müssen mit CMake gebaut werden. Bevor wir das Repository aus dem Internet ziehen, müssen wir daher CMake installieren. Folge einfach [diesem Link](https://cmake.org/download/), lade den Installer herunter (in der angegebenen Liste die .msi-Datei) und folge den Installationsanweisungen.
+
+![CMakeInstaller](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/12cdc561-b814-4ae6-8d48-21e9a51cc0ff)
+
+❗ ❗  Bei der Installation möchtest du das Häkchen bei 'CMake zum System-PATH für alle Nutzer hinzufügen' setzen. ❗ ❗ 
+
+![setPATH](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/0eda69c0-62b8-4f34-8be5-ecbf1b131e94)
+
+### WSL
+WSL steht für 'Windows Subsystem for Linux' und befähigt Windows-Nutzer dazu eine Linux-Distribution unter Windows zu installieren. Wir brauchen WSL, um später an der CodeBase zu arbeiten, sowie für den Build-Prozess des Simulators.
+
+Zum Installieren von WSL findest Du hier eine Anleitung:
+- https://docs.microsoft.com/de-de/windows/wsl/setup/environment
+
+Folge diesen Anweisungen bis zum Abschnitt: 'Update and Upgrade Packages'. Dann starte WSL, indem Du `wsl` in der PowerShell oder im cmd-Terminal eingibst. Sobald WSL aktiv ist gib die folgenden Kommandos ein, um die notwendigen Packages und Module zu installieren:
+
+`sudo apt update && sudo apt upgrade`
+
+`sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd`
+
+Sobald alles fertig ist, gib `exit` in die Konsole ein, um WSL wieder zu verlassen. Es wird empfohlen nach der Installation aller notwendigen Komponenten in WSL das System neu zu starten.
+
+### Git
+
+Zu guter letzt benötigen wir Git, um mit Versionskontrolle gemeinsam am Projekt arbeiten zu können. Downloade Git für dein Windows10-System und installiere es über folgenden Link:
+
+- https://git-scm.com/download/win
+
+Um Probleme mit der Zeichensetzung zu vermeiden und zu überprüfen, dass die Installation erfolgreich war, öffne erneut deine Powershell und gib folgende Befehle ein:
+
+`git config --global core.autocrlf input`
+`git config --global core.eol lf`
+
+Wenn diese Befehle ohne weiteren Kommentar durchlaufen, bedeutet dies, dass Git auf deinem System installiert ist und die Konfiguration der Zeichensetzung erfolgreich war.
+
+## Die Codebase
+
+Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Hierzu wählst du zuerst einen Ort aus, wo du das Repository speichern möchtest. Gängig ist ein Ordner `Workspace` oder `Development` im Home-Verzeichnis. 
+
+`cd C:\` ❗ Wichtig! Vergiss nicht den Backslash, sonst wird das Verzeichnis gar nicht erst gewechselt. ❗ 
+
+Richte mit `mkdir R2K` einen Ordner für die Arbeit am Projekt ein, dieser darf wenn Du möchtest auch gerne anders als `R2K` heißen. Ich empfehle diesen Namen aber, weil dieses Setup auch in anderen Teilen dieses Wikis referenziert wird und Du damit im Zweifelsfall das gleiche Setup hast, wie im Wiki.
+
+Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier hinein klonen wir jetzt unser Repository. Führe dazu den folgenden Befehl aus:
+`git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git`
+
+❗ ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ ❗ 
+
+📓 Ein gutes Indiz dafür, dass man es falsch gemacht hat ist, wenn das Repository quasi sofort geklont ist. Wegen der Rekursion sollte es eigentlich einen Moment dauern.
+
+### Den Simulator bauen
+
+Nachdem du das Repository geklont hast, navigiere in der PowerShell zum Ordner `Make/VS2019`:
+`cd R2K-SPL/Make/VS2019`
+Führe dort das folgende Kommando aus:
+`./generate`
+Dieses Kommando führt ein Skript aus, welches die notwendigen Konfigurationen vornimmt, damit das Projekt aus der IDE oder Konsole heraus gebaut werden kann. Wenn es erfolgreich durchgelaufen ist, sollte es in Deiner PowerShell wie im folgenden Bild aussehen.
+
+![generateGood](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/2967dfab-e28e-4be8-8e97-83ec790970fd)
+
+Im nächsten Schritt möchten wir Visual Studio 2019 und darin die Datei `B-Human.sln` öffnen. Man findet diese Datei im Projektordner unter `R2K-SPL/Build/Windows/CMake`. Sobald Du die Datei geladen hast kannst du oben im Fenster in einem Dropdown-Menü die gewünschte Konfiguration (Debug, Develop, Release) laden. Nun hast du mehrere Optionen das Projekt zu bauen:
+
+- Rechtsklick im Solution-Explorer
+- mit dem Tastaturkürzel 'Strg + F5'
+- "Debug -> Start Without Debugging"
+
+Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
+
+![VisualStudioWhereButtons](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/92cdad5d-f28c-4651-8636-029549a8ddef)
+
+# Installation unter Ubuntu (Linux)
+
+## Voraussetzungen / Ressourcen
+
+❗ Achtung: Der Simulator, sowie dazugehörige und dafür benötigte Komponenten und Software werden mit Ubuntu-Versionen neuer als 20.04 zwar funktionieren, es kann aber vereinzelt zu Problemen kommen, zu denen individuell nachgebessert werden muss. ❗ 
+
+### Known Issues
+- VSCode: Installiert man VSCode über das Software-Center oder die Konsole, kann es sein, dass ein neueres Ubuntu Probleme damit hat und einige Funktionen der IDE nicht richtig funktionieren. Es wird empfohlen die `.deb`-Datei von der VSCode-Webseite herunterzuladen und VSCode damit zu installieren.
+- Clang: Es kann vorkommen, dass trotz scheinbar fehlerfreier Installation ein Fehler auftaucht, bei dem der C-Compiler sich darüber beschwert nicht richtig zu funktionieren. Der Fehler liest sich in etwa als `Clang can't build a simple test program`. In der Regel lässt sich dieser Fehler beheben, indem man die Paketliste aus dieser Anleitung nochmal installiert. Ubuntu repariert/aktualisiert dann bei einer Reinstallation alle möglicherweise fehlerhaften und/oder inaktuallen Pakete, was den Fehler bisher immer behoben hat.
+
+### Visual Studio Code
+Zunächst installiere Visual Studio Code. Dies geht normalerweise über das Software-Center oder, wenn man das bevorzugt, über die Konsole. Wie oben erwähnt kann die Version aus dem Paketmanager mit neueren Ubuntu-Versionen aber Probleme machen, weswegen wir empfehlen die `.deb`-Datei auf der Download-Seite von VSCode herunterzuladen: https://code.visualstudio.com/download
+
+### Benötigte Packages und Software installieren
+
+Man kann die benötigten Pakete und Software in Ubuntu einfach in einem Rutsch über die Konsole installieren. Gib die folgenden Kommandos ein, um die notwendigen Packages und Module zu installieren:
+
+`sudo apt update && sudo apt upgrade`
+
+`sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd`
+
+### Git konfigurieren
+
+Um Probleme mit der Zeichensetzung zwischen Betriebssystemen zu vermeiden, gib folgende Befehle in die Konsole ein:
+
+`git config --global core.autocrlf input`
+`git config --global core.eol lf`
+
+## Die Codebase
+
+Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Wechsle hierzu mit dem `cd`-Befehl in das Verzeichnis deiner Wahl, in welches du das Repository klonen willst oder alternativ: Navigiere mit dem installierten File-Explorer zu diesem Ordner und öffne darin eine Konsole.
+
+Richte mit `mkdir R2K` einen Ordner für die Arbeiten am Projekt ein, dieser darf wenn Du möchtest auch gerne anders als `R2K` heißen. Ich empfehle diesen Namen aber, weil dieses Setup auch in anderen Teilen dieses Wikis referenziert wird und Du damit im Zweifelsfall das gleiche Setup hast, wie im Wiki.
+
+Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier hinein klonen wir jetzt unser Repository. Führe dazu den folgenden Befehl aus:
+`git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git`
+
+❗ ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ ❗ 
+
+📓 Ein gutes Indiz dafür, dass man es falsch gemacht hat ist, wenn das Repository quasi sofort geklont ist. Wegen der Rekursion sollte es eigentlich einen Moment dauern.
+
+### Den Simulator bauen
+
+Nachdem du das Repository geklont hast, öffne es mit VSCode. In VSCode öffne nun eine integrierte Konsole (im Menü `Ansicht>Konsole` oder über das Kürzel `Strg + Shift + ~`) und führe dort das folgende Kommando aus:
+`Make/VSCode/generate`
+
+Dies kopiert die Einstellungen von Make/VSCode/default_settings in den _.vscode_ ordner. Diese Settings sind nur ein Anfang. Konfiguriere dein VSCode so, wie du es gerne hast!
+
+Um empfehlenswerte Extentions zu installieren, navigiere zum Extentions Tab, gebe in die Suchleiste `@recommended` ein und drücke auf das Cloud Icon.
+
+📓 Notiz: Es ist möglich, dass die Workspace Settings nicht direkt von VSCode gesehen werden. Im diesem Fall muss VSCode neu gestartet werden.
+
+![recommended_extensions](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/2eb295f2-8e57-445c-9034-58c4da4dea01)
+
+Mit diesen Extensions ist das Arbeiten an diesem Projekt erleichtert:
+
+* CSV Dateien können als Preview geöffnet werden (r-click > open as preview)
+* Git Blame wird am Ende jeder Zeile angezeigt
+* mit /\*\* ENTER können Doxygen Comment Blocks generiert werden
+* Auf der unteren Taskleiste gibt es Build und Run Buttons für den Simulator
+
+![Buttons](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/13a96ccd-a3eb-49f3-bc2b-904901087c15)
+
+Der Code kann nun mit diesen Buttons gebaut werden, die Konfiguration (ob Debug, Develop oder Release) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
+
+Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
+
+
+# Den NAO flashen
+
+## Vom Fußball- in den Kindchen-Modus
+
+Als Kindchen-Modus bezeichnen wir intern den vom Hersteller gestellten Modus mit dem NAOQi Betriebssystem, welches standardmäßig in Schul-Settings eingesetzt wird. Zu Einsätzen außerhalb des RoboCup (z.B. in der Lehre) kann man einem NAO das Default-Image wieder aufspielen. 
+
+### Vorbereitung
+
+Zur Vorbereitung sollte man 4 Dinge bereit halten:
+
+1. Den NAO Flasher (Download [hier](https://www.aldebaran.com/en/support/nao-6/downloads-softwares))
+2. Ein Image-File mit dem [Betriebssystem NAOQi](https://www.robotlab.com/hubfs/2.8.7.4_20210820_094013.opn) vom Hersteller
+3. Einen unformatierten USB-Stick
+4. Einen (bestenfalls) voll aufgeladenen NAO
+
+### Flashen
+
+Das Flashen selbst ist dank des Flasher-Programms ziemlich einfach:
+
+1. Kopiere das Betriebssystem auf den USB-Stick
+- Starte den Flasher im Admin-Modus (Rechtsklick + "Als Administrator ausführen" oder mit "sudo" unter Linux)
+- Suche in der Dateisuche nach der OPN-Datei mit dem Betriebssystem-Image und wähle sie an
+- Wähle aus dem Dropdown-Menü den vorbereiteten USB-Stick
+- Starte den Prozess mit dem Button `Write`
+- Das Konsolenfenster informiert dich über den Prozess und sagt dir, wann du den USB-Stick entfernen darfst
+
+2. Flashe den NAO mit dem USB Stick
+- Sorge dafür, dass der NAO ausgeschaltet ist
+- Stecke den USB-Stick in die vorgesehene Aussparung am Hinterkopf des NAO
+- Drücke für etwa 6 Sekunden auf den Chest-Button, bis dieser blau aufleuchtet
+- Wenn der Chestbutton beim Loslassen nicht weiter blau flimmert, fahre den Roboter herunter und versuche es erneut
+- Sobald der Chestbutton blau flimmert ist der Flashing-Prozess eingeleitet, lass dem Roboter etwas Zeit um diesen Prozess abzuschließen
+- Wenn der Roboter fertig ist, spielt er einen Startup-Sound ab
+
+### Quelle
+
+Als Quelle für diesen Teil der Anleitung dient diese [Anleitung von RobotLab](https://www.robotlab.com/hubfs/NAO%20V6%202.8.7%20Guide.pdf?hsCtaTracking=22aaeced-52b8-4bdc-8e1a-869a379ad39e%7Cdf690622-6b7f-4607-8531-15a4862cf0ae). Wir haben Sie hier nochmal verlinkt, für den Fall, dass es bei Robotlab auf der Seite Änderungen gibt und unsere Links nicht mehr aktuell sind. Sollte der Link zu dieser Anleitung auch ins Leere führen, bitte meldet euch bei uns.
+
+## Vom Kindchen zum RoboCup-Spieler
+
+Gleich, wie in der Anleitung von RobotLab, wird auch das RoboCup-Betriebssystem auf die NAOs geflasht. Hierzu wird eine spezielle ```.opn```-Datei benötigt, die öffentlich nicht zugänglich gemacht werden soll. Bei Bedarf kann man das Team über [E-Mail](mailto:rzwei.kickers@hs-kl.de) oder im [Discord](https://discord.gg/pSPruthy6T) nach Zugang fragen.
