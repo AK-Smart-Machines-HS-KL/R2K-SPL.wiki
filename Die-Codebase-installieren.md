@@ -129,14 +129,35 @@ Wenn diese Befehle ohne weiteren Kommentar durchlaufen, bedeutet dies, dass Git 
 
 ## Die Codebase
 
-Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Hierzu wählst du zuerst einen Ort aus, wo du das Repository speichern möchtest. Gängig ist ein Ordner `Workspace` oder `Development` im Home-Verzeichnis. 
+Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Hierzu wählst du zuerst einen Ort aus, wo du das Repository speichern möchtest. Gängig ist ein Ordner `Workspace` oder `Development` im Home-Verzeichnis.
 
-`cd C:\` ❗ Wichtig! Vergiss nicht den Backslash, sonst wird das Verzeichnis gar nicht erst gewechselt. ❗ 
+### Einrichten des Speicherorts in der Konsole
+Wenn du mit der Konsole noch wenig vertraut bist und den Speicherort lieber von Hand anlegen willst, überspringe diesen Schritt
 
-Richte mit `mkdir R2K` einen Ordner für die Arbeit am Projekt ein, dieser darf wenn Du möchtest auch gerne anders als `R2K` heißen. Ich empfehle diesen Namen aber, weil dieses Setup auch in anderen Teilen dieses Wikis referenziert wird und Du damit im Zweifelsfall das gleiche Setup hast, wie im Wiki.
+Für dieses Tutorial gehen wir davon aus, dass wir einen Ordner `Development` im Home-Verzeichnis anlegen wollen, also müssen wir in einer Konsole unserer Wahl (empfohlen: Powershell) erst da hin navigieren. Das geht mit dem Shortcut `cd ~` (die Tilde bringt einen immer zu HOME)
 
-Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier hinein klonen wir jetzt unser Repository. Führe dazu den folgenden Befehl aus:
-`git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git`
+Hier erstellen wir nun ein neues Verzeichnis namens Development mit `mkdir Development`
+
+Zuletzt müssen wir in dieses Verzeichnis wechseln mit `cd Development`.
+
+### Einrichten des Speicherorts ohne Konsole
+Wenn du deinen Speicherort schon mit Konsole eingerichtet hast, überspringe diesen Schritt.
+
+Für dieses Tutorial gehen wir davon aus, dass wir einen Ordner `Development` im Home-Verzeichnis anlegen wollen, also müssen wir erst da hin navigieren:
+- Öffne den Dateiexplorer und suche links in der Leiste nach `Dieser PC`
+- Aus dieser Ansicht heraus kannst du dann die Festplatte anwählen, auf der dein Betriebssystem installiert ist (i.d.R. C)
+- Hier navigierst du dann in den Ordner Benutzer (wenn dein Betriebssystem in einer anderen Sprache eingerichtet wurde, ist dieser Ordnername evtl übersetzt)
+- Zuletzt öffnest du den Ordner mit deinem Benutzernamen und du befindest dich im Home-Verzeichnis
+
+Einmal im Home-Verzeichnis angekommen, kannst du mit `Rechtsklick > Neuer Ordner` ein neues Verzeichnis anlegen, welches du dann in Development umbenennst und öffnest.
+
+Spätestens ab hier brauchen wir aber die Konsole. Bestenfalls hast du eine Konsolen-App, wie `Terminal` installiert, dann kannst du einfach in den noch leeren Ordner rechtsklicken und aus dem Dropdown-Menü `In Terminal öffnen` auswählen.
+
+Ansonsten öffne die Powershell (Start>Powershell) und gib ein `cd ~` um ins Home-Verzeichnis zu wechseln.
+Nutze von hier aus den `cd`-Befehl, um zu deinem Verzeichnis zu gelangen. Im Beispielfall `cd Development`
+
+### Das Repository klonen
+Mit `git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git` klonst du nun das Repository in deinen lokalen Ordner
 
 ❗ ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ ❗ 
 
@@ -144,19 +165,24 @@ Mit `cd R2K` kannst du nun in dein neu angelegtes Verzeichnis wechseln und hier 
 
 ### Den Simulator bauen
 
-Nachdem du das Repository geklont hast, navigiere in der PowerShell zum Ordner `Make/VS2019`:
-`cd R2K-SPL/Make/VS2019`
+Nachdem du das Repository geklont hast, navigiere in der PowerShell zum Ordner `Make/VS2022`:
+`cd R2K-SPL/Make/VS2022`
 Führe dort das folgende Kommando aus:
 `./generate`
-Dieses Kommando führt ein Skript aus, welches die notwendigen Konfigurationen vornimmt, damit das Projekt aus der IDE oder Konsole heraus gebaut werden kann. Wenn es erfolgreich durchgelaufen ist, sollte es in Deiner PowerShell wie im folgenden Bild aussehen.
+Dieses Kommando führt ein Skript aus, welches die notwendigen Konfigurationen vornimmt, damit das Projekt aus der IDE oder Konsole heraus gebaut werden kann. Wenn es erfolgreich durchgelaufen ist, sollte es in Deiner PowerShell wie im folgenden Bild aussehen. Wichtig ist zu bemerken, dass vier verschiedene Build-Targets (im Bild rot unterstrichen) erfolgreich gebaut wurden. Wenn mit einem dieser Targets etwas nicht stimmt, könnte später der Simulator evtl nicht funktionieren.
 
-![generateGood](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/2967dfab-e28e-4be8-8e97-83ec790970fd)
+![GoodGenerate](https://github.com/user-attachments/assets/da8c5ea0-fcc7-4ccc-a201-2ad69a6bd6fd)
 
-Im nächsten Schritt möchten wir Visual Studio 2019 und darin die Datei `B-Human.sln` öffnen. Man findet diese Datei im Projektordner unter `R2K-SPL/Build/Windows/CMake`. Sobald Du die Datei geladen hast kannst du oben im Fenster in einem Dropdown-Menü die gewünschte Konfiguration (Debug, Develop, Release) laden. Nun hast du mehrere Optionen das Projekt zu bauen:
+Im nächsten Schritt möchten wir Visual Studio 2022 und darin die Datei `B-Human.sln` öffnen. Man findet diese Datei im Projektordner unter `R2K-SPL/Build/Windows/CMake`. Sobald Du die Datei geladen hast kannst du oben im Fenster in einem Dropdown-Menü die gewünschte Konfiguration (Debug, Develop, Release) laden:
+- `Debug` braucht am längsten zu Laden und liefert die langsamste Simulation, dafür bekommt man ALLES an Debug-Information ausgewertet
+- `Release` ist die schnellste Option und schaltet sämtliche Sammlung von Debugging-Information ab, sodass man die Rechenleistung für die reine Simulation verwenden kann.
+- `Develop` ist ein Zwischending, welches die wichtigsten Debug-Infos sammelt, aber dennoch Abstriche macht, um performant zu bleiben. In der Regel verwenden wir für die Entwicklung die Einstellung `Develop`.
 
-- Rechtsklick im Solution-Explorer
-- mit dem Tastaturkürzel 'Strg + F5'
-- "Debug -> Start Without Debugging"
+Nun hast du mehrere Optionen das Projekt zu bauen:
+- Rechtsklick im Solution-Explorer und dann `Erstellen`/`Neu erstellen` anwählen (dies ist vor allem dann sinnvoll, wenn man bestimmte Teile des Projekts bauen will, nicht aber das gesamte Projekt neu bauen muss.
+- mit dem Tastaturkürzel 'Strg + F5' (baut die aktuell eingestellte Konfiguration, ähnlich dem Play-Button)
+- "Debuggen -> Ohne Debuggen Starten" aus den Dropdown-Menüs in der oberen Zeile
+- Der grüne Play-Button am oberen Ende
 
 Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
 
