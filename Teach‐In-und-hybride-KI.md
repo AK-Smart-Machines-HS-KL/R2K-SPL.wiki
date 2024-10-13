@@ -1,8 +1,11 @@
 ## Motivation
 
-Die Motivation zur Implementierung einer hybriden KI liegt in der Erkenntnis, dass die direkte Programmierung eines LLM (Lernmodell für maschinelles Lernen) für die Steuerung von Robotern äußerst komplex und zeitaufwendig ist. 
-
-Der Prozess der direkten Programmierung erfordert ein tiefgreifendes Verständnis der Roboterdynamik, der Umgebung, in der sie arbeiten, sowie der spezifischen Aufgaben, die sie ausführen sollen. Darüber hinaus müssen komplexe Algorithmen und Logik entwickelt werden, um den Robotern das richtige Verhalten beizubringen, insbesondere in sich ständig ändernden Umgebungen und unvorhersehbaren Situationen.
+Regel-basiertes Programmieren der Roboter stößt schnell an die Grenzen der Nachvollziehbarkeit und der vielen Seiteneffekte in einer dynamischen Umgebung mit multiplen Agenten. Simulation stoßen schnell an die Grenzen der exponentiellen Komplexität. Die KICKERS verfolgen daher einen hybriden Ansatz, mit klassischen wenn-dann Regeln für offensichtliche, eindeutige Situationen ("Roboter mit dem Ball am Fuß, allein vor dem Torwart") und fall-back Regeln ("gehe auf deine Standard-Positionen"). Für den mittleren Bereich ermöglicht unser TeachIn System
+* den Eingriff des Experten in ein laufendes Spiel (im Simulator)
+* Steuerung individueller Bots mit einem Controller, Aufrufen von spezifischen Skills ("gehe nach vorne über rechts")
+* Abspeichern des WorldModells und der PlaybackSpur
+* Mit einer offline Mining Analyse wird die Signatur der manuellen Eingriffs-Momente ("trigger points") global auf maximale Sensitivität errechnet
+* In spätere Spielen werden die Trigger Punkte kontinuierlich evaluiert und die PlayBack Spuren dementsprechend gestartet.
 
 "_c:\mkdir r2k\r2k-spl\Src\Modules\BehaviorControl\BehaviorControl\TI/<Unterordner>, bspw /TIPlayBackCard_". Mit diesem Paket können wir die Roboter im SimRobot-Simulator steuern, Spielaktionen ausführen und Daten speichern (Data Mining).
 
@@ -12,7 +15,7 @@ Steuerung der Roboter: Durch den integrierten Controller können wir die Roboter
 
 Ausführung von Spielaktionen: Das Paket ermöglicht es uns, vordefinierte Spielaktionen auszuführen. Diese Aktionen können beispielsweise Bewegungen, Interaktionen mit Objekten oder taktische Manöver umfassen.
 
-Daten speichern (Data Mining): Während die Roboter im Simulator agieren, werden verschiedene Daten generiert. Das Paket ermöglicht es uns, diese Daten zu erfassen, zu speichern und zu analysieren. Auf diese Weise können wir Erkenntnisse über das Verhalten der Roboter gewinnen und Verbesserungsmöglichkeiten identifizieren.
+Daten speichern (Data Mining): Während die Roboter im Simulator agieren, werden verschiedene Daten generiert. Das offline Paket in (KNIME)  ermöglicht es uns, diese Daten zu erfassen, zu speichern und zu analysieren. Auf diese Weise können wir Erkenntnisse über das Verhalten der Roboter gewinnen und Verbesserungsmöglichkeiten identifizieren.
 
 Durch die Implementierung dieses Pakets streben wir eine kontinuierliche Verbesserung der Leistung unserer Roboter im SimRobot-Simulator an. Dies unterstützt uns dabei, innovative Lösungen zu entwickeln und unsere Wettbewerbsfähigkeit zu stärken.
 
@@ -103,7 +106,10 @@ Um diese zu vermeiden es ist empfehlenswert Text-Editoren wie **Notepad(Windows)
 
 ## Der Controller und die Bindings
 
-![imageTI](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/87072073/cb5331ba-1970-44b6-bd5e-659c2c5c0b15)
+* actionCallbacks[Keys::Circle] = standAction;  RIGHT
+* actionCallbacks[Keys::Triangle] = goalKickAction; TOP
+* actionCallbacks[Keys::Square] = goToBallAction; LEFT
+* actionCallbacks[Keys::Cross] = goToPointAction; //WalkToPoint
 
 
 
