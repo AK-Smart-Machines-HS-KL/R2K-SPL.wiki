@@ -5,11 +5,11 @@
 + [Über die RZWEI-KICKERS](Home#Über-die-RZWEI-KICKERS)
 + [Wie ihr mitmachen könnt!](Home#Unser-Discord-Server)
 
-### 2. [Installation der Software](Installation-der-Software)  
-+ [Voraussetzungen](Installation-der-Software#Voraussetzungen)  
-+ [Installation unter Windows](Installation-der-Software#Installation-unter-Windows)  
-+ [Installation unter Ubuntu](Installation-der-Software#Installation-unter-Ubuntu-Linux) 
-+ [Den NAO flashen](Installation-der-Software#Den-NAO-flashen) 
+### 2. [Installation der Software](Die-Codebase-installieren)  
++ [Voraussetzungen](Die-Codebase-installieren#Voraussetzungen)  
++ [Installation unter Windows](Die-Codebase-installieren#Installation-unter-Windows)  
++ [Installation unter Ubuntu](Die-Codebase-installieren#Installation-unter-Ubuntu-Linux) 
++ [Den NAO flashen](Die-Codebase-installieren#Den-NAO-flashen) 
 
 ### 2a. [Einrichten von SSH-Keys](SSH-Keys)
 
