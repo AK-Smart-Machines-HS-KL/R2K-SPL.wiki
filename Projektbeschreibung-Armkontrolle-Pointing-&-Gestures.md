@@ -39,7 +39,9 @@ Komplexe Projekte sollten immer abstrahiert werden. Daher war der erste Schritt 
 freie Sicht auf das gegnerische Tor.
 
 Um die Bewegungen der Roboter zu verstehen ist es essenziell das Koordinatensystem des Naos zu verstehen. Dies lässt sich einfach mit 1_Robot.ros2 und verschiedenen Konsolenbefehlen veranschaulichen.
-Der Befehl „help“ gibt eine gute Übersicht und Beschreibung der möglichen Befehle in der Konsole.
+Der Befehl **`help`** gibt eine gute Übersicht und Beschreibung der möglichen Befehle in der Konsole.
+
+
 
 In der Skills.h befinden sich drei passende Skills für dieses Projekt.
 -	**`PointAt`** 		welcher Arm benutzt werden soll muss angegeben werden.
