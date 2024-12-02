@@ -1,4 +1,4 @@
-# Projektbeschreibung: Armkontrolle Pointing & Gestures
+# (WIP) Projektbeschreibung: Armkontrolle Pointing & Gestures
 
 **Datum:** 02.12.24  
 **Autor:** jobr1005@stud.hs-kl.de  
