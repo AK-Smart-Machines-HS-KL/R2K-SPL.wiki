@@ -1,10 +1,13 @@
 # (WIP) Codedokumentation: Armkontrolle Pointing & Gestures
 
-**Datum:** 02.12.24  
+**Datum:** 07.12.24  
 **Autor:** jobr1005@stud.hs-kl.de  
-**Version:** V8  
+**Version:** V9  
 
 ---
+<table>
+  <tr>
+    <td>
 
 ## Einleitung
 
@@ -14,10 +17,18 @@ Der Hintergrund für die Umsetzung dieser Funktionen sind unter anderem zukünft
 
 Es ist denkbar die Zeigebewegung in vielen verschiedenen Szenarien zu nutzen, unter anderem zur:
 
-- **`Validierung von Positionen:`** Überprüfung, ob die Ready- oder Default-Position korrekt eingenommen wurde. (z. B. Roboter zeigen auf ein bestimmtes Merkmal im Feld)  
-- **`Objekterkennung:`** Unterstützung bei der Erkennung von Objekten wie Bällen und deren Positionierung im Raum.   
-- **`Kalibrierung der Kamera:`** Optimierung der Kameraeinstellungen anhand der gezeigten Positionen.  
-- **`Teamkommunikation:`** Ermöglichung einer nonverbalen Kommunikation zwischen Robotern, z. B. durch das Zeigen auf gemeinsame Ziele.
+- **`Validierung von Positionen:`** Überprüfung, ob die Ready- oder Default-Position korrekt eingenommen wurde. (z.B. Roboter zeigen auf ein bestimmtes Merkmal im Feld)  
+- **`Objekterkennung:`** Unterstützung bei der Erkennung von Objekten wie Bällen und deren Positionierung im Raum. (z.B. direkte sichtbare Rückmeldung an Operator)   
+- **`Kalibrierung der Kamera:`** Optimierung der Kameraeinstellungen anhand der gezeigten Positionen. (z.B. zum Testen bei geänderten Licht oder Feld Bedingungen)  
+- **`Teamkommunikation:`** Ermöglichung einer nonverbalen Kommunikation zwischen Robotern. (z.B. durch das Zeigen auf gemeinsame Ziele)
+    </td>
+    <td>
+<img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Pointing.png" alt="Pointing.png" 
+style="width: 200px;">
+    </td>
+  </tr>
+</table>
+
 
 ---
 
@@ -84,6 +95,7 @@ Hier die bereits umgesetzen Szenarien:
 - Die PointingCard wird aktiviert, wenn eine Pfeife erkannt wird und folgende weitere Bedingungen erfüllt sind.
 Die Zeit seit der letzten Pfeifenerkennung liegt unterhalb eines definierten Timeouts.
 Die Zuverlässigkeit des letzten Pfeifensignals übersteigt einen vorgegebenen Schwellenwert.
+Die Cooldown Zeit abgelaufen ist.
 
     ```cpp
     bool whistleDetected =
@@ -96,7 +108,8 @@ Die Zuverlässigkeit des letzten Pfeifensignals übersteigt einen vorgegebenen S
            timeSinceLastStart > maxRuntime + cooldown);
     ```
 
-- Die Karte wird aktiviert, wenn der Roboter in einer offensiven Rolle agiert und ein eigener Freistoß ausgeführt wird.  
+- Die Karte wird aktiviert, wenn der Roboter in einer offensiven Rolle agiert und ein eigener Freistoß ausgeführt wird.
+Außerdem kann die Karte erst nach Ablauf eines definierten Cooldowns erneut aktiviert werden.  
     
     ```cpp
     //alternative
