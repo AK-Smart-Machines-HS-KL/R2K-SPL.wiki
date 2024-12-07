@@ -14,13 +14,6 @@
 Das Ziel dieses Studienprojekts ist die Entwicklung einer Funktionalität, die es den Nao-Robotern ermöglicht, mit ihren Armen in bestimmte Richtungen oder auf spezifische Objekte zu zeigen.
 
 Der Hintergrund für die Umsetzung dieser Funktionen sind unter anderem zukünftige Überlegungen der Anwendung für das In-Field-Debugging aber auch als potentieller zusätzlicher Kommunikationskanal zwischen den Robotern.  
-
-Es ist denkbar die Zeigebewegung in vielen verschiedenen Szenarien zu nutzen, unter anderem zur:
-
-- **`Validierung von Positionen:`** Überprüfung, ob die Ready- oder Default-Position korrekt eingenommen wurde. (z.B. Roboter zeigen auf ein bestimmtes Merkmal im Feld)  
-- **`Objekterkennung:`** Unterstützung bei der Erkennung von Objekten wie Bällen und deren Positionierung im Raum. (z.B. direkte sichtbare Rückmeldung an Operator)   
-- **`Kalibrierung der Kamera:`** Optimierung der Kameraeinstellungen anhand der gezeigten Positionen. (z.B. zum Testen bei geänderten Licht oder Feld Bedingungen)  
-- **`Teamkommunikation:`** Ermöglichung einer nonverbalen Kommunikation zwischen Robotern. (z.B. durch das Zeigen auf gemeinsame Ziele)
     </td>
     <td>
 <img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Pointing.png" alt="Pointing.png" 
@@ -28,6 +21,13 @@ style="width: 200px;">
     </td>
   </tr>
 </table>
+
+Es ist denkbar die Zeigebewegung in vielen verschiedenen Szenarien zu nutzen, unter anderem zur:
+
+- **`Validierung von Positionen:`** Überprüfung, ob die Ready- oder Default-Position korrekt eingenommen wurde. (z.B. Roboter zeigen auf ein bestimmtes Merkmal im Feld)  
+- **`Objekterkennung:`** Unterstützung bei der Erkennung von Objekten wie Bällen und deren Positionierung im Raum. (z.B. direkte sichtbare Rückmeldung an Operator)   
+- **`Kalibrierung der Kamera:`** Optimierung der Kameraeinstellungen anhand der gezeigten Positionen. (z.B. zum Testen bei geänderten Licht oder Feld Bedingungen)  
+- **`Teamkommunikation:`** Ermöglichung einer nonverbalen Kommunikation zwischen Robotern. (z.B. durch das Zeigen auf gemeinsame Ziele)
 
 
 ---
