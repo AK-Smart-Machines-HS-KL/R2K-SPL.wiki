@@ -173,6 +173,22 @@ Dieses Kommando führt ein Skript aus, welches die notwendigen Konfigurationen v
 
 ![GoodGenerate](https://github.com/user-attachments/assets/da8c5ea0-fcc7-4ccc-a201-2ad69a6bd6fd)
 
+❗ ❗Achtung: Nach aktuellem Stand funktioniert das `generate`-Skript nicht auf allen Maschinen und es gibt einen `CMake Error: Unable to (re)create the private pkgRedirects directory`. Wenn ihr auf diesen Error stoßen solltet, müssen die Befehle aus dem Skript manuell ausgeführt werden. Wir arbeiten daran die Ursache für diesen Bug zu finden und zu beheben.❗ ❗
+
+#### Projekt manuell generieren
+Wenn das `generate`-Skript funktioniert hat, könnt ihr diesen Unterpunkt überspringen.
+
+Um manuell das Generier-Skript auszuführen, müssen die folgenden Befehle nacheinander in der Konsole ausgeführt werden:
+- `cmake.exe -G "Visual Studio 17 2022" -A x64 -S ../Common -B ../../Build/Windows/CMake` um das Windows-Target und die SLN-Datei zu bauen
+- `bash`, um das Terminal in ein Bash-Terminal umzuwandeln
+- `ln -s ../../Build/Windows/CMake/B-Human.sln B-Human.sln`, um die SLN-Datei im aktuellen Ordner zu linken (Dies ist nur notwendig, wenn keine SLN-Datei im Ordner vorhanden ist. Wenn man es trotz vorhandener Datei tut passiert aber auch nichts schlimmes, es gibt nur eine weitere Fehlermeldung.
+- `cmake -DCMAKE_BUILD_TYPE=Debug -DBUILD_NAO=ON -G Ninja -S ../Common -B ../../Build/Linux/CMake/Debug`
+- `cmake -DCMAKE_BUILD_TYPE=Develop -DBUILD_NAO=ON -G Ninja -S ../Common -B ../../Build/Linux/CMake/Develop`
+- `cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_NAO=ON -G Ninja -S ../Common -B ../../Build/Linux/CMake/Release`
+
+Die letzten drei Befehle generieren die Targets für die jeweiligen Build-Modi. Wenn diese Befehle durchgelaufen sind, ist das Ganze äquivalent dazu, dass `generate`-Skript ausgeführt zu haben.
+
+#### Den Code bauen
 Im nächsten Schritt möchten wir Visual Studio 2022 und darin die Datei `B-Human.sln` öffnen. Man findet diese Datei im Projektordner unter `R2K-SPL/Build/Windows/CMake`. Sobald Du die Datei geladen hast kannst du oben im Fenster in einem Dropdown-Menü die gewünschte Konfiguration (Debug, Develop, Release) laden:
 - `Debug` braucht am längsten zu Laden und liefert die langsamste Simulation, dafür bekommt man ALLES an Debug-Information ausgewertet
 - `Release` ist die schnellste Option und schaltet sämtliche Sammlung von Debugging-Information ab, sodass man die Rechenleistung für die reine Simulation verwenden kann.
