@@ -6,7 +6,9 @@ Die Naos lassen sich auf zwei Arten anwenden - in echt, als autonome Roboter auf
 
 Um auf dem PC ein Spiel zu starten müssen 2. und 3. gebaut werden. Es genügt 3. zu bauen, beim ersten Mal wird 2. automatisch mit kompiliert. Der Simulator wird von VisualStudio übrigens automatisch  - nach dem Kompilieren - gestartet. Alternativ lässt er sich starten mit 
 
-<project directory>\Build\Windows\SimRobot\Develop\SimRobot.exe
+`<project directory>\Build\Windows\SimRobot\Develop\SimRobot.exe`
+
+Eine Verknüpfung zu dieser Executable findet sich auf den Rechnern im Labor oft auch auf dem Desktop als `SimRobot - Develop` und kann mit einem Doppelklick schnell gestartet werden.
 
 ![SimRobot](https://wiki.b-human.de/coderelease2021/images/at-a-glance/sim-robot.png)
 
