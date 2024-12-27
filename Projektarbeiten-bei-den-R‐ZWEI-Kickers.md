@@ -2,7 +2,7 @@ Im Rahmen der Lehre an der Hochschule finden auch regelmäßig Projektarbeiten v
 
 ## Winter 2024/2025
 
-### 1. CPS - Corners, Passes and Standards
+### [1. CPS - Corners, Passes and Standards](Projekt-CPS-2025)
 Das Verhalten der Roboter in einigen Standard-Fällen (z.B. Eckball) ist noch recht primitiv. Oft wird nicht strategisch gespielt und an vielen Stellen einfach in Richtung Tor drauf gehauen. In den letzten Jahren war dies noch kein großartiges Problem, jedoch wird dies mit neuen Regeln im RoboCup(z.B. Indirect-Kick-Rule) zunehmend regelwidrig. Wenn das Team in der Lage sein möchte auch beim Champions Cup mitzuspielen, sollte wir diese Lücke in der Umsetzung von Regeln und Strategien überbrücken.
 
 Das Studierendenprojekt mit der Kennung 2025-01-CPS soll genau dies versuchen: Es wird zunächst das aktuelle Spiel der R-ZWEI Kickers Roboter untersucht und das Regelwerk studiert. Im Nachgang sollen mithilfe des Skills- und Cards-Systems Add-Ons für die Verhaltenssteuerung entwickelt werden, die es den Robotern erlauben regelkonformer, sowie strategisch sinnvoller zu agieren.
