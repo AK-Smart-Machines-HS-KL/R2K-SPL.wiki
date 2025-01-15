@@ -1,8 +1,8 @@
 # (WIP) Codedokumentation: Armkontrolle Pointing & Gestures
 
-**Datum:** 07.12.24  
+**Datum:** 15.01.25  
 **Autor:** jobr1005@stud.hs-kl.de  
-**Version:** V9  
+**Version:** V10  
 
 ---
 <table>
@@ -24,6 +24,7 @@ style="width: 200px;">
 
 Es ist denkbar die Zeigebewegung in vielen verschiedenen Szenarien zu nutzen, unter anderem zur:
 
+- **`Anzeigen der Passrichtung:`** Ermöglicht die Erkennung der angestrebten Passrichtung sowie die Erfolgskontrolle des Passes. 
 - **`Validierung von Positionen:`** Überprüfung, ob die Ready- oder Default-Position korrekt eingenommen wurde. (z.B. Roboter zeigen auf ein bestimmtes Merkmal im Feld)  
 - **`Objekterkennung:`** Unterstützung bei der Erkennung von Objekten wie Bällen und deren Positionierung im Raum. (z.B. direkte sichtbare Rückmeldung an Operator)   
 - **`Kalibrierung der Kamera:`** Optimierung der Kameraeinstellungen anhand der gezeigten Positionen. (z.B. zum Testen bei geänderten Licht oder Feld Bedingungen)  
