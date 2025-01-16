@@ -2,6 +2,19 @@ Im Rahmen der Lehre an der Hochschule finden auch regelmäßig Projektarbeiten v
 
 ## Winter 2024/2025
 
+### [A. Armkontrolle - Pointing & Gestures](Codedokumentation-Armkontrolle-Pointing-&-Gestures)
+Im Roboterfußball ist das Steuern / Bewegen der Arme in der Regel Nebensache. Immerhin zählt im Fußball Handspiel bereits als Fehler. Dennoch sind die Arme wichtig, z.B. zum Stabilisieren der Roboter während oder zur Verhinderung eines Sturzes. Mit einem Ansprechen der Motorik in diesem Bereich soll Studierenden ein Einstieg in die Aktuatorik eines Roboters gegeben werden.
+
+Ziel dieses Projekts ist die Roboter anhand von Gestikulation mit ihren Armen in bestimmte Richtungen oder auf bestimmte Objekte deuten zu lassen. Solche Gesten können später für In-Field Debugging, aber auch als zusätzlicher Kommunikationskanal zwischen den Robotern genutzt werden.
+
+In der bestehenden Codebasis existieren bereits Basis-Skills für Armbewegungen, welche die R-ZWEI-Kickers bisher weitestgehend unberührt gelassen haben. Auf diesen Skills aufbauend soll eine Routine entwickelt werden, welche den Robotern ermöglicht zu gestikulieren. Als erste Geste soll hierzu der Roboter in eine vorgegebene Richtung in seiner Umgebung zeigen. Eine mögliche Testroutine für diese Funktionalität wäre, wenn Roboter auf dem Spielfeld in der Einlaufphase kurz in Richtung des Balls zeigen.
+
+### [B. Whistle Triangulation](Codedokumentation-Whistle-Triangulation)
+
+Eine der Herausforderungen beim RoboCup ist die Ortung des Schiedsrichterpfiffs, insbesondere wenn mehrere Spielfelder nebeneinander liegen. Falsch positive Erkennungen von Pfiffen aus parallel laufenden Spielen können das eigene Spiel negativ beeinflussen. Die Roboter erkennen z.B. einen Pfiff und verhalten sich entsprechend, unterbrechen dabei aber eventuell kritische Spielzuge. 
+
+Das Hauptziel dieses Projekts ist die Entwicklung eines Moduls zur Lokalisation von Audioquellen, insbesondere Schiedsrichterpfiffen, für die Nao-Roboter. Quellen, die zu weit entfernt sind, können ausgeschlossen werden, um so False Positives zu minimieren. Dies wird den Robotern ermöglichen, schnell und genau auf den Schiedsrichterpfiff zu reagieren. Dadurch werden Störungen von benachbarten Spielfeldern minimiert, wodurch die Chancen auf einen erfolgreichen Turnierverlauf steigen.
+
 ### [1. CPS - Corners, Passes and Standards](Projekt-CPS-2025)
 Das Verhalten der Roboter in einigen Standard-Fällen (z.B. Eckball) ist noch recht primitiv. Oft wird nicht strategisch gespielt und an vielen Stellen einfach in Richtung Tor drauf gehauen. In den letzten Jahren war dies noch kein großartiges Problem, jedoch wird dies mit neuen Regeln im RoboCup(z.B. Indirect-Kick-Rule) zunehmend regelwidrig. Wenn das Team in der Lage sein möchte auch beim Champions Cup mitzuspielen, sollte wir diese Lücke in der Umsetzung von Regeln und Strategien überbrücken.
 
