@@ -35,9 +35,9 @@ Es ist denkbar die Zeigebewegung in vielen verschiedenen Szenarien zu nutzen, un
 
 ## Wichtige Grundlagen
 
-Ein fundiertes Verständnis der Skills und Kartensystems sowie der B-Human spezifischen Makros ist essenziell für die erfolgreiche Umsetzung von Projekten. Durch die korrekte Anwendung dieser Konzepte können viele potenzielle Fehler vermieden werden, welche aber schwer zu identifizieren sind, aber einfach zu beheben wären.
+Ein fundiertes Verständnis der [Skills](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) und des [Kartensystems](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#612-cards) sowie der B-Human spezifischen [Makros](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#usefull-macros-functions-and-defines) ist essenziell für die erfolgreiche Umsetzung von Projekten. Durch die korrekte Anwendung dieser Konzepte können viele potenzielle Fehler vermieden werden, welche aber schwer zu identifizieren sind, aber einfach zu beheben wären.
 
-Im ersten Schritt zur Umsetzung eines Projektes sollte immer sein, sich vorhandenes anzusehen. Gute Anlaufstellen sind hierfür das Wiki bzw. die entsprechenden Code Releases. Weitere nützliche Anlaufstellen ist die [**`Skills.h`**](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) für bereits vorhandene Fähigkeiten und die verschiedenen Cards der Verhaltenssteuerung.
+Im ersten Schritt zur Umsetzung eines Projektes sollte immer sein, sich vorhandenes anzusehen. Gute Anlaufstellen sind hierfür das Wiki bzw. die entsprechenden Code Releases. Weitere nützliche Anlaufstellen ist die **`Skills.h`** für bereits vorhandene Fähigkeiten und die verschiedenen Cards der Verhaltenssteuerung.
 
 Skills können als die ausführbaren Bausteine für spezifische Verhaltensaufgaben betrachtet werden. Cards als Steuerelemente, die entscheiden, wann bestimmte Aktionen oder Skills aktiviert werden sollen basierend auf bestimmten Bedingungen.
 
@@ -47,7 +47,7 @@ Skills können als die ausführbaren Bausteine für spezifische Verhaltensaufgab
 ## Technische Umsetzung
 
 Komplexe Projekte sollten immer abstrahiert werden. Daher war der erste Schritt des Projektes eine neue Spielszene zu erstellen und den Nao auf einen festen Punkt zeigen zu lassen.
-1_Robot.ros2 beinhaltet nur einem Spieler. Dieser steht direkt vor dem Ball und hat
+**`1_Robot.ros2`** beinhaltet nur einem Spieler. Dieser steht direkt vor dem Ball und hat
 freie Sicht auf das gegnerische Tor.
 
 Um die Bewegungen der Roboter zu verstehen ist es essenziell das Koordinatensystem des Naos zu verstehen. Dies lässt sich einfach mit 1_Robot.ros2 und verschiedenen Konsolenbefehlen veranschaulichen.
