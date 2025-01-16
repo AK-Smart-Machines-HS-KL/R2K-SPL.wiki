@@ -37,7 +37,7 @@ Es ist denkbar die Zeigebewegung in vielen verschiedenen Szenarien zu nutzen, un
 
 Ein fundiertes Verständnis der [Skills](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) und des [Kartensystems](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#612-cards) sowie der B-Human spezifischen [Makros](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#usefull-macros-functions-and-defines) ist essenziell für die erfolgreiche Umsetzung von Projekten. Durch die korrekte Anwendung dieser Konzepte können viele potenzielle Fehler vermieden werden, welche aber schwer zu identifizieren sind, aber einfach zu beheben wären.
 
-Im ersten Schritt zur Umsetzung eines Projektes sollte immer sein, sich vorhandenes anzusehen. Gute Anlaufstellen sind hierfür das Wiki bzw. die entsprechenden Code Releases. Weitere nützliche Anlaufstellen ist die **`Skills.h`** für bereits vorhandene Fähigkeiten und die verschiedenen Cards der Verhaltenssteuerung.
+Im ersten Schritt zur Umsetzung eines Projektes sollte immer sein, sich vorhandenes anzusehen. Gute Anlaufstellen sind hierfür das [Wiki](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki) bzw. die entsprechenden [Code Releases](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/CodeRelease2021.pdf). Weitere nützliche Anlaufstellen ist die [Skills.h](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Representations/BehaviorControl/Skills.h) für bereits vorhandene Fähigkeiten und die verschiedenen Cards der Verhaltenssteuerung.
 
 Skills können als die ausführbaren Bausteine für spezifische Verhaltensaufgaben betrachtet werden. Cards als Steuerelemente, die entscheiden, wann bestimmte Aktionen oder Skills aktiviert werden sollen basierend auf bestimmten Bedingungen.
 
@@ -50,7 +50,7 @@ Komplexe Projekte sollten immer abstrahiert werden. Daher war der erste Schritt 
 **`1_Robot.ros2`** beinhaltet nur einem Spieler. Dieser steht direkt vor dem Ball und hat
 freie Sicht auf das gegnerische Tor.
 
-Um die Bewegungen der Roboter zu verstehen ist es essenziell das Koordinatensystem des Naos zu verstehen. Dies lässt sich einfach mit 1_Robot.ros2 und verschiedenen Konsolenbefehlen veranschaulichen.
+Um die Bewegungen der Roboter zu verstehen ist es essenziell das Koordinatensystem des Naos zu verstehen. Dies lässt sich einfach mit **`1_Robot.ros2`** und verschiedenen Konsolenbefehlen veranschaulichen.
 Der Befehl **`help`** gibt eine gute Übersicht und Beschreibung der möglichen Befehle in der Konsole.
 
 ![mvb](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Koordinatensystem.png)
@@ -83,13 +83,13 @@ Um zu entscheiden, ob auf den Ball oder eine feste Koordinate gezeigt werden sol
 
 Der **`PointAtWithArm`** Skill ermöglicht es den Naos, auf bestimmte Koordinaten zu zeigen. Allerdings stoßen die Roboter dabei auf physikalische Einschränkungen. Ähnlich wie beim Menschen haben die Gelenke der Roboter eine begrenzten Bewegungsradius. Wenn die Zielkoordinaten außerhalb dieses Bereichs liegen, ist es daher nicht möglich, direkt auf den Punkt zu zeigen.
 
-Zur Lösung dieses Problems, wurde das Konzept **`Konzept Zeigebereich.cpp`** entwickelt. Zum besseren Verständnis dieser Logik in dieser Datei nachsehen. Bei dem sich der Roboter nur dann zum Zielpunkt hin dreht, falls sich dieser außerhalb des erreichbaren Bereichs befindet. Um Zeit und Ressourcen zu sparen, erfolgt diese Bewegung jedoch nur dann, wenn sie tatsächlich notwendig ist.
+Zur Lösung dieses Problems, wurde das Konzept [Konzept Zeigebereich.cpp](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Konzept%20Zeigebereich.cpp) entwickelt. Zum besseren Verständnis dieser Logik in dieser Datei nachsehen. Bei dem sich der Roboter nur dann zum Zielpunkt hin dreht, falls sich dieser außerhalb des erreichbaren Bereichs befindet. Um Zeit und Ressourcen zu sparen, erfolgt diese Bewegung jedoch nur dann, wenn sie tatsächlich notwendig ist.
 
 ---
 
 ## Das Kartensystem der Naos
 
-Das Kartensystem der Naos bietet eine flexible Grundlage, um die entwickelte Zeigefunktion in verschiedensten Szenarien einzusetzen. Durch Anpassung der **`preconditions`** kann die PointingCard leicht erweitert und in neue Kontexte integriert werden.
+Das [Kartensystem](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Code-Development-Behavior#Programming-my-first-card) der Naos bietet eine flexible Grundlage, um die entwickelte Zeigefunktion in verschiedensten Szenarien einzusetzen. Durch Anpassung der **`preconditions`** kann die [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) leicht erweitert und in neue Kontexte integriert werden.
 
 Hier die bereits umgesetzen Szenarien: 
 
