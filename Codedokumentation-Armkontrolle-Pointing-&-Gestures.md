@@ -1,8 +1,8 @@
 # (WIP) Codedokumentation: Armkontrolle Pointing & Gestures
 
-**Datum:** 15.01.25  
+**Datum:** 16.01.25  
 **Autor:** jobr1005@stud.hs-kl.de  
-**Version:** V10  
+**Version:** V11  
 
 ---
 <table>
@@ -37,7 +37,7 @@ Es ist denkbar die Zeigebewegung in vielen verschiedenen Szenarien zu nutzen, un
 
 Ein fundiertes Verständnis der Skills und Kartensystems sowie der B-Human spezifischen Makros ist essenziell für die erfolgreiche Umsetzung von Projekten. Durch die korrekte Anwendung dieser Konzepte können viele potenzielle Fehler vermieden werden, welche aber schwer zu identifizieren sind, aber einfach zu beheben wären.
 
-Im ersten Schritt zur Umsetzung eines Projektes sollte immer sein, sich vorhandenes anzusehen. Gute Anlaufstellen sind hierfür das Wiki bzw. die entsprechenden Code Releases. Weitere nützliche Anlaufstellen ist die Skills.h für bereits vorhandene Fähigkeiten und die verschiedenen Cards der Verhaltenssteuerung.
+Im ersten Schritt zur Umsetzung eines Projektes sollte immer sein, sich vorhandenes anzusehen. Gute Anlaufstellen sind hierfür das Wiki bzw. die entsprechenden Code Releases. Weitere nützliche Anlaufstellen ist die [**`Skills.h`**](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) für bereits vorhandene Fähigkeiten und die verschiedenen Cards der Verhaltenssteuerung.
 
 Skills können als die ausführbaren Bausteine für spezifische Verhaltensaufgaben betrachtet werden. Cards als Steuerelemente, die entscheiden, wann bestimmte Aktionen oder Skills aktiviert werden sollen basierend auf bestimmten Bedingungen.
 
