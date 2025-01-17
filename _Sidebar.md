@@ -56,6 +56,15 @@
     + [Nach einem Match](Real-RoboCup-Matches#nach-einem-match)  
 + [Analyse der Log-Dateien](Real-RoboCup-Matches#logs-herunterladen-speichern-und-analysieren)
 
-### 9. [Frühere Projekte der R-ZWEI KICKERS](Previous-Projects)
+### Projekte der R-ZWEI Kickers
+#### 9.1 [Aktuelle Projekte](Projektarbeiten-bei-den-R‐ZWEI-Kickers)
++ [A. Armkontrolle - Pointing & Gestures](Codedokumentation-Armkontrolle-Pointing-&-Gestures)
++ [B. Whistle Triangulation](Codedokumentation-Whistle-Triangulation)
++ [1. CPS - Corners, Passes and Standards](Projekt-CPS-2025)
++ [2. WIO - Whistle Identification Optimization](Projekt-WIO-2025)
++ [3. IRB - Intercept Rolling Ball (Technical Challenge 2025)](Projekt-IRB-2025)
++ [4. ABC - Audio Beep Communication](Projekt-ABC-2025)
++ [5. SYN - Selfmade YOLO-Net](Projekt-SYN-2025)
+#### 9.2 [Frühere Projekte](Previous-Projects)
 + [R2K Objekterkennung](Previous-Projects#R2K-Objekterkennung)
 + [PlayersDeeptector (B-Human Code)](Previous-Projects#PlayersDeeptector)
