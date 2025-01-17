@@ -1,6 +1,6 @@
 # DISCLAIMER
 
-Die hier aufgeführten Projekte sind aus einer Zeit, als die R-ZWEI Kickers noch einen eigenen Gitlab-Server betrieben haben. Die erwähnten Repositories existieren zwar noch lokal auf besagtem Server, sind aber noch nicht (vollständig) an andere Orte umgezogen. Entsprechend könnte es auf dieser Seite tote Links geben. Dies wird nach der aktuellen Prüfungsphase behoben. (Wilhelm Simus - 18.01.2025)
+Die hier aufgeführten Projekte sind aus einer Zeit, als die R-ZWEI Kickers noch einen eigenen Gitlab-Server betrieben haben. Die erwähnten Repositories existieren zwar noch lokal auf besagtem Server, der Server selbst ist aber mittlerweile offline. Die Projekte sind aber noch nicht (vollständig) an andere Orte umgezogen. Entsprechend könnte es auf dieser Seite tote Links geben. Dies wird nach der aktuellen Prüfungsphase behoben. (Wilhelm Simus - 18.01.2025)
 
 # Table of Contents
 1. [R2K Objekterkennung](#r2k-objekterkennung)
