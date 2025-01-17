@@ -1,6 +1,7 @@
 # Willkommen bei den RZWEI KICKERS!
 
-<img src="https://github.com/Petrify/r2k-spl/assets/25354977/070860fc-7d6b-4e09-a93a-4e1605b034f8" alt="drawing"  width=33% height=33%>
+<img src="https://github.com/user-attachments/assets/0921c623-6b9e-4473-af30-f361a6a91e64" alt="logo"  width=33% height=33%>
+
 
 Wir sind ein Team der Hochschule Kaiserslautern und nehmen regelmäßig an RoboCup SPL Events teil. 
 
