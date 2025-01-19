@@ -21,13 +21,10 @@ Wie bei jeder akademischen Prüfung werden keine Plagiate akzeptiert. Die Bearbe
 Dieses Projekt wird unter der GNU-Lizenz veröffentlicht.
 
 ## Kontaktinformationen
-Der Hauptverantwortliche für das Proj
-![Draw_io_Whistle_Recognizer_Process png](https://github.com/user-attachments/assets/33bd1934-cc9c-4eb0-b250-a3694255cb9e)
-![Draw_io_Whistle_Recognizer_Process png](https://github.com/user-attachments/assets/d7f315d7-389e-4b35-8875-49715e2a4668)
-ekt ist Dimitri Feuerstein. Kontakt: E-Mail: dipa1001@stud.hs-kl.de, Alternative E-Mail: dpaprnc@gmail.com.
+Der Hauptverantwortliche für das Projekt ist Dimitri Feuerstein. Kontakt: E-Mail: dipa1001@stud.hs-kl.de, Alternative E-Mail: dpaprnc@gmail.com.
 
 ## Zukünftige Entwicklungen
 Zukünftige Entwicklungen umfassen die Verwendung von Passfiltern und Hanning-Fenstern sowie die Implementierung eines neuronalen Netzwerks mit drei Schichten.
 
-## Dokumentation
-Die Dokumentation umfasst Erklärungsseiten zur Fast Fourier Transformation (FFT), zu Passfiltern und zur Hanning-Window-Funktion.
+## Diagramm zum ersten Teilschritt
+![Draw_io_Whistle_Recognizer_Process png](https://github.com/user-attachments/assets/33bd1934-cc9c-4eb0-b250-a3694255cb9e)
