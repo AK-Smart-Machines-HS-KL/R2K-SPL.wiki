@@ -28,3 +28,10 @@ Zukünftige Entwicklungen umfassen die Verwendung von Passfiltern und Hanning-Fe
 
 ## Diagramm zum ersten Teilschritt
 ![Draw_io_Whistle_Recognizer_Process png](https://github.com/user-attachments/assets/33bd1934-cc9c-4eb0-b250-a3694255cb9e)
+
+## Dokumentierter Fortschritt
+
+Generierte aufnahmen im Ready State:
+ 
+![Screenshot 2025-01-20 182436](https://github.com/user-attachments/assets/35cb7be9-e47e-43b1-91f2-6189be4fe2f5)
+
