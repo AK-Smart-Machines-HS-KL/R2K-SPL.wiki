@@ -39,5 +39,5 @@ Generierte aufnahmen im Ready State:
 ## Derzeitige Blocker
 - [x] ~~Ausführung von: dr module:WhistleRecognizer:record~~
 - [x] ~~Code Compelierung~~
-- [ ] nutzen des STREAMABLE Makros zum Schreiben des Spectrums von der "TrueWhistle"
-- [ ] folgt aus dem Punkt darüber. NAO ERROR LOG: '11:50:45 /mnt/c/Development/R2K-SPL/Src/Platform/File.cpp:54: VERIFY(!eof()) failed'
+- [x] ~~nutzen des STREAMABLE Makros zum Schreiben des Spectrums von der "TrueWhistle"~~
+- [x] ~~folgt aus dem Punkt darüber. NAO ERROR LOG: '11:50:45 /mnt/c/Development/R2K-SPL/Src/Platform/File.cpp:54: VERIFY(!eof()) failed'~~
