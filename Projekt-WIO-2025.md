@@ -86,7 +86,7 @@ Wenn der Nao im Entwicklungsmodus bereitgestellt wurde, kann gleichzeitig der Si
 ![Screenshot 2025-01-25 151736](https://github.com/user-attachments/assets/e82ef80b-2e30-443e-b542-1fd1f23eb7c7)
 ![Screenshot 2025-01-25 151748](https://github.com/user-attachments/assets/2107dd95-f273-486c-bf41-057d8b2a82d8)
 
-Die Whistle Detection läuft auf ihrem eigenen Thread, das heißt, wenn die Eingangsvoraussetzungen – Spielstatus ist SET oder PLAYING – erfüllt sind, sollten, falls der Code funktioniert, die Pfeifen erkannt werden.
+Die Whistle Detection läuft auf ihrem eigenen Thread, das heißt, wenn die Eingangsvoraussetzungen – Spielstatus ist SET oder PLAYING – erfüllt sind, sollten, -falls der Code funktioniert- die Pfeifen erkannt werden.
 
 ## Derzeitige Blocker / Probleme
 - [x] ~~Ausführung von: dr module:WhistleRecognizer:record~~
