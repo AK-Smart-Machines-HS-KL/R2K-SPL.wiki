@@ -75,7 +75,7 @@ if (theGameInfo.state == STATE_PLAYING)
 }
 ```
 
-## Derzeitige Blocker
+## Derzeitige Blocker / Probleme
 - [x] ~~Ausführung von: dr module:WhistleRecognizer:record~~
 - [x] ~~Code Compelierung~~ // Lösung hier war, die Error Ausgaben von VisualStudioCode zu ignorieren und nur die Errors in der Konsole von oben nach unten zu beseitigen.
 - [x] ~~nutzen des STREAMABLE Makros zum Schreiben des Spectrums von der "TrueWhistle"~~
