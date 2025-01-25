@@ -76,6 +76,13 @@ if (theGameInfo.state == STATE_PLAYING)
   ANNOTATION("WhistleRecognizer", closestWhistle << " with difference off " << minDiff);
 }
 ```
+## Testen
+
+Das Testen des Codes ist am einfachsten mit einem funktionierenden Game Controller. Beim Starten ist zu beachten, dass auf einer Seite das R2K-Team gewählt wird und als Verbindungsmodus WLAN ausgewählt wird. Die Verbindung kann vorher im Bus mit der Einstellung "Wifi" getestet werden. Es wird empfohlen, den Bot im Bus auf den mittleren Platz #3 zu setzen.
+
+Wenn der Nao im Entwicklungsmodus bereitgestellt wurde, kann gleichzeitig der Simulator gestartet werden, um die gewünschten Konsolenausgaben zu sehen. Beim Starten der `GameController.exe` mit den oben genannten Einstellungen sollte ein Roboter einen "grünen" Punkt anzeigen. Nun klickt man auf den großen "Ready"-Knopf und gleich danach auf "Set", um zu vermeiden, dass sich der Nao bewegt. Ab hier kann die Whistle Detection getestet werden.
+
+Die Whistle Detection läuft auf ihrem eigenen Thread, das heißt, wenn die Eingangsvoraussetzungen – Spielstatus ist SET oder PLAYING – erfüllt sind, sollten, falls der Code funktioniert, die Pfeifen erkannt werden.
 
 ## Derzeitige Blocker / Probleme
 - [x] ~~Ausführung von: dr module:WhistleRecognizer:record~~
