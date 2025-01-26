@@ -15,3 +15,11 @@ Stadessen fürht dieses Projekt den Kick durch indem der Roboter in den Ball rei
 Dafür brauchen wir zwei Werte:
 1. Eine Distanz die der Ball unterschreiten muss damit der Roboter reagiert, diese ist abhängig von der Distanz zu der Lauf-Linie des Balls und dessen Gescwindigkeit
 2. Einen Punkt den der Roboter anläuft um den Ball ab zu fangen, dieser liegt hinter dem Ball damit der Roboter richtig in den Ball reinläuft  
+
+
+## Funktionalitäten
+
+Methode calcAngletoGoal kopiert aus GoalieLongShotCard, berechnet den Winkel zum Tor in die sich der Roboter dann dreht. </br>
+Methode calcDistanceToBall berechnet die Distanz zum Ball. </br>
+Methode calcMinDistance berechnet die min Distanz die der Ball unterschreiten muss damit der Roboter reagiert. </br>
+Methode calcInterceptPoint berechnet den Punkt den der Robeter anlaufen muss um in den Ball reinzulaufen </br>
