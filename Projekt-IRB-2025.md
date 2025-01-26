@@ -19,7 +19,7 @@ Dafür brauchen wir zwei Werte:
 
 ## Funktionalitäten
 
-Methode calcAngletoGoal kopiert aus GoalieLongShotCard, berechnet den Winkel zum Tor in die sich der Roboter dann dreht. </br> </br>
-Methode calcDistanceToBall berechnet die Distanz zum Ball. </br> </br>
-Methode calcMinDistance berechnet die min Distanz die der Ball unterschreiten muss damit der Roboter reagiert. </br> </br>
-Methode calcInterceptPoint berechnet den Punkt den der Robeter anlaufen muss um in den Ball reinzulaufen </br></br>
+Methode calcAngletoGoal kopiert aus GoalieLongShotCard, berechnet den Winkel zum Tor in die sich der Roboter dann dreht.</br>
+Methode calcDistanceToBall berechnet die Distanz zum Ball.</br>
+Methode calcMinDistance berechnet die min Distanz die der Ball unterschreiten muss damit der Roboter reagiert.</br>
+Methode calcInterceptPoint berechnet den Punkt den der Robeter anlaufen muss um in den Ball reinzulaufen</br>
