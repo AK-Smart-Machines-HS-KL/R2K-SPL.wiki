@@ -40,7 +40,7 @@ Der Projektveranwortliche:
 ## Zukünftige Entwicklung
 
 Momentan funktioniert der Test mit echten Robotern nicht. </br>
-Sie gehen nicht auf den Ball zu sondern machen nur ein Paar Schritte Rückwärtz. 
+Sie gehen nicht auf den Ball zu sondern machen nur ein Paar Schritte Rückwärtz (Stand 27.01). </br>
 
 ## Dokumentierter Forschritt
 
