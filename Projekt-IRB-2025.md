@@ -38,3 +38,6 @@ Der Projektveranwortliche:
 - E-mail: defu1001@stud.hs-kl.de
 
 ## Dokumentierter Forschritt
+
+Video vom Simulator im Fast Mode Stand 20.01:
+https://github.com/user-attachments/assets/181b7934-d7ec-4c50-9456-327d57931a3f
