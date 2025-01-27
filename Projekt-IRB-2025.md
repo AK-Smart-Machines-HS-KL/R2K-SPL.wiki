@@ -37,6 +37,11 @@ Der Projektveranwortliche:
 - Name: Dennis Fuhrmann
 - E-mail: defu1001@stud.hs-kl.de
 
+## Zukünftige Entwicklung
+
+Momentan funktioniert der Test mit echten Robotern nicht. </br>
+Sie gehen nicht auf den Ball zu sondern machen nur ein Paar Schritte Rückwärtz. 
+
 ## Dokumentierter Forschritt
 
 Video vom Simulator im Fast Mode Stand 20.01: </br>
