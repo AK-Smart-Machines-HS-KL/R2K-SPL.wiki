@@ -36,3 +36,7 @@ interceptFactor wird von calcInterceptPoint genutzt, verändere diesen Wert um d
 Der Projektveranwortliche:
 - Name: Dennis Fuhrmann
 - E-mail: defu1001@stud.hs-kl.de
+
+## Dokumentierter Forschritt
+
+[Video zum Verhalten im Fast mode](2025-01-20 21-41-55.mp4)
