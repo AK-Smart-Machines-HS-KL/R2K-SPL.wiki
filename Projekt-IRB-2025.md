@@ -9,7 +9,7 @@ Ein Shuss eines Rollenden Balls auf das Tor
 
 ## Ansatz
 
-Da durch vorherrige Tests scih herausgestellt hat das die momentanen Kick Skill GoToBallAndKick und WalkToBallAndKick zu langsam für diese Challenge sind und deswegen kein direkter Kick SKill genutzt werden kann. </br> 
+Da durch vorherrige Tests scih herausgestellt hat das die momentanen Kick Skill GoToBallAndKick und WalkToBallAndKick zu langsam für diese Challenge sind und deswegen kein direkter Kick Skill genutzt werden kann. </br> 
 Stadessen fürht dieses Projekt den Kick durch indem der Roboter in den Ball rein läuft und damit den Ball ins Tor "schiebt". </br>
 
 Dafür brauchen wir zwei Werte:
@@ -25,4 +25,14 @@ Methode calcDistanceToBall berechnet die Distanz zum Ball.</br>
 
 Methode calcMinDistance berechnet die min Distanz die der Ball unterschreiten muss damit der Roboter reagiert.</br>
 
+minDistanceFactor wird von calcMinDistance genutzt, erhöere ihn um den Roboter früher reagieren zu lassen</br>
+
 Methode calcInterceptPoint berechnet den Punkt den der Robeter anlaufen muss um in den Ball reinzulaufen.</br>
+
+interceptFactor wird von calcInterceptPoint genutzt, verändere diesen Wert um den Interceptpoint zu verändern (höhrer Wert späterer InterceptPoint) </br>
+
+## Kontaktinformationen
+
+Der Projektveranwortliche:
+- Name: Dennis Fuhrmann
+- E-mail: defu1001@stud.hs-kl.de
