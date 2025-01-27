@@ -39,5 +39,11 @@ Der Projektveranwortliche:
 
 ## Dokumentierter Forschritt
 
-Video vom Simulator im Fast Mode Stand 20.01:
-https://github.com/user-attachments/assets/181b7934-d7ec-4c50-9456-327d57931a3f
+Video vom Simulator im Fast Mode Stand 20.01: </br>
+
+https://github.com/user-attachments/assets/43259bc9-b121-4996-844f-e535d9ac79ae
+
+Video vom Simulator im Normal Mode Stand 27.01: </br>
+
+https://github.com/user-attachments/assets/e13b2b6b-7c94-4a9b-9496-029e52637252
+
