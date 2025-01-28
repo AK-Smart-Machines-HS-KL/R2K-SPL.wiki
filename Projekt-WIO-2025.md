@@ -32,21 +32,17 @@ Der Hauptverantwortliche für das Projekt ist Dimitri Feuerstein. Kontakt: E-Mai
 ### Hanning-Fensterfunktionen
 Hanning-Fensterfunktionen sind eine wichtige Technik in der Signalverarbeitung, die dazu beitragen kann, die Anzahl falsch positiver Erkennungen bei der Identifikation spezifischer Geräusche zu reduzieren.
 
-Ein Hanning-Fenster ist eine spezielle Fensterfunktion, die verwendet wird, um die spektrale Leckage (spectral leakage) zu minimieren. Spektrale Leckage tritt auf, wenn die Frequenzkomponenten eines Signals aufgrund der endlichen Länge des Fensters in benachbarte Frequenzbänder "auslaufen". Dies kann zu falsch positiven Erkennungen führen, da Frequenzen, die nicht im ursprünglichen Signal vorhanden sind, fälschlicherweise als vorhanden erkannt werden.
+Ein Hanning-Fenster ist eine spezielle Fensterfunktion, die verwendet wird, um die spektrale Leckage (spectral leakage) zu minimieren. Spektrale Leckage tritt auf, wenn die Frequenzkomponenten eines Signals aufgrund der endlichen Länge des Fensters in benachbarte Frequenzbänder "auslaufen". Dies kann zu falsch positiven Erkennungen führen, da Frequenzen, die nicht im ursprünglichen Signal vorhanden sind, fälschlicherweise als vorhanden erkannt werden.[Link](https://en.wikipedia.org/wiki/Window_function#Hann_and_Hamming_windows)
 
 ### Passfilter
 
-#### Warum Passfilter verwenden?
-
 Passfilter sind eine grundlegende Technik in der Signalverarbeitung, die dazu dient, bestimmte Frequenzbereiche eines Signals zu isolieren oder zu unterdrücken. In der Whistle Detection können Passfilter verwendet werden, um die relevanten Frequenzbereiche des Pfeifsignals zu isolieren und störende Frequenzen zu unterdrücken. Dies hilft, das Signal-Rausch-Verhältnis (SNR) zu verbessern und die Erkennung des Pfeifsignals zu erleichtern.
 
-Passfilter arbeiten, indem sie das Eingangssignal durch eine mathematische Funktion leiten, die bestimmte Frequenzen durchlässt und andere unterdrückt. Ein Bandpassfilter ist nützlich für die Whistle Detection, da es nur die Frequenzen durchlässt, die typischerweise von einem Pfeifsignal erzeugt werden, und alle anderen Frequenzen unterdrückt.
+Passfilter arbeiten, indem sie das Eingangssignal durch eine mathematische Funktion leiten, die bestimmte Frequenzen durchlässt und andere unterdrückt. Ein Bandpassfilter ist nützlich für die Whistle Detection, da es nur die Frequenzen durchlässt, die typischerweise von einem Pfeifsignal erzeugt werden, und alle anderen Frequenzen unterdrückt. [Link](https://en.wikipedia.org/wiki/Band-pass_filter)
 
 ### Neuronale Netzwerke
 
-#### Warum neuronale Netzwerke verwenden?
-
-Neuronale Netzwerke sind eine leistungsstarke Technik zur Mustererkennung, die in der Lage ist, komplexe Muster in Daten zu erkennen und zu klassifizieren. In der Whistle Detection können neuronale Netzwerke verwendet werden, um die Merkmale des Pfeifsignals zu lernen und zu erkennen, selbst in Anwesenheit von Störgeräuschen und Überlagerungen. Dies kann die Genauigkeit der Erkennung erheblich verbessern und die Anzahl der false positives reduzieren. Die Schwierigkeit liegt hier jedoch in der Erzeugung eines guten Trainings Datensatzes.
+Neuronale Netzwerke sind eine leistungsstarke Technik zur Mustererkennung, die in der Lage ist, komplexe Muster in Daten zu erkennen und zu klassifizieren. In der Whistle Detection können neuronale Netzwerke verwendet werden, um die Merkmale des Pfeifsignals zu lernen und zu erkennen, selbst in Anwesenheit von Störgeräuschen und Überlagerungen. Dies kann die Genauigkeit der Erkennung erheblich verbessern und die Anzahl der false positives reduzieren. Die Schwierigkeit liegt hier jedoch in der Erzeugung eines guten Trainings Datensatzes. [Link](https://www.tensorflow.org/tutorials/quickstart/beginner)
 
 ## Dokumentierter Fortschritt
 
