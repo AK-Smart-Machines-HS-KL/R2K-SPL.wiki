@@ -27,7 +27,7 @@ Die Hauptfunktionen des Projekts umfassen die Funktionen der FFTW3 Library sowie
 ## Kontaktinformationen
 Der Hauptverantwortliche für das Projekt ist Dimitri Feuerstein. Kontakt: E-Mail: dipa1001@stud.hs-kl.de.
 
-## Zukünftige Entwicklungen 
+## Mögliche zukünftige Entwicklungen 
 
 ### Hanning-Fensterfunktionen
 Hanning-Fensterfunktionen sind eine wichtige Technik in der Signalverarbeitung, die dazu beitragen kann, die Anzahl falsch positiver Erkennungen bei der Identifikation spezifischer Geräusche zu reduzieren.
