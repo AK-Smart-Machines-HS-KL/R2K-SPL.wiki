@@ -43,8 +43,10 @@ Zukünftige Entwicklungen umfassen die Verwendung von Passfiltern und Hanning-Fe
 ### Code Snippets
 
 ```cpp
-//Codesnippet die in WhistleRecognizer.h hinzugefügt wurden um die detektierten Pfeifen zu Speichern und die Globale Variable für "unsere" Pfreife
-//Weil wir nicht wissen welche Pfeife "unsere ist müssen wir vor dem Spielbeginn alle Pfeifen aufnehmen. Von jeder bestSignature Pfeife wird der Name als string und die Zeit als int gespeicher in einem vector gespeichert.
+//Codesnippet die in WhistleRecognizer.h hinzugefügt wurden um die detektierten Pfeifen zu Speichern und 
+die Globale Variable für "unsere" Pfreife
+//Weil wir nicht wissen welche Pfeife "unsere ist müssen wir vor dem Spielbeginn alle Pfeifen aufnehmen. 
+Von jeder bestSignature Pfeife wird der Name als string und die Zeit als int gespeicher in einem vector gespeichert.
 
 std::vector<std::pair<std::string, int>> whistleTimes; /**< Stores whistle names and their detection times. */
 std::string closestWhistle; /**< Stores the whistle closest to STATE_PLAYING time. */
@@ -52,11 +54,12 @@ std::string closestWhistle; /**< Stores the whistle closest to STATE_PLAYING tim
 //If-Statement für die Berechnung der "closestWhistle" (string)
 if (theGameInfo.state == STATE_PLAYING)
 {
-  // Finde die Pfeife die am die kleine Zeit zwischen der zeit von STATE_PLAYING -15 Sekunden und den gespeicherten Pfeifen aufzeigt
+  // Finde die Pfeife die am die kleine Zeit zwischen der zeit von STATE_PLAYING -15 Sekunden und 
+  den gespeicherten Pfeifen aufzeigt
   int playingTime = theFrameInfo.time;
   int minDiff = std::numeric_limits<int>::max();
-  // Für jede vorher gespeicherte bestSignature wird nun geprüft welcher absolute Zeitunterschied der kleinste ist, diese wird als closestWhistle 
-     gespeichert
+  // Für jede vorher gespeicherte bestSignature wird nun geprüft welcher absolute 
+  Zeitunterschied der kleinste ist, diese wird als closestWhistle gespeichert
   for (const auto& whistleTime : whistleTimes)
   {
     int diff = std::abs(whistleTime.second - playingTime);
