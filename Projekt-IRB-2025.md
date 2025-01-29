@@ -41,6 +41,7 @@ Der Projektveranwortliche:
 
 Momentan funktioniert der Test mit echten Robotern nicht. </br>
 Sie gehen nicht auf den Ball zu sondern machen nur ein Paar Schritte Rückwärtz (Stand 27.01). </br>
+Es muss noch überprüft werden wie sehr das momentan Programmierte tatsächlich mit dem Regelwerk der Challenge übereinstimmt. </br>
 
 ## Dokumentierter Forschritt
 
