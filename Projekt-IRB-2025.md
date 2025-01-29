@@ -128,7 +128,7 @@ then ´gc cornerKickForFirstTeam´
 die CornerKickCard wurde so modifizeirt das der Ball for die Füße des Roboters form Tor gespielt werden sollte  
 
 ### Real-Live Test
-Deploy den Roboter auf der Nummer 3 in Release (für schnellere Reaktionen) und Platziere ihn vor dem Mittelkreis (damit er besser seine Ödometrie anpassen kann) </br>
+Deploy den Roboter auf der Nummer 3 in Release Mode (für schnellere Reaktionen) und Platziere ihn vor dem Mittelkreis (damit er besser seine Ödometrie anpassen kann) </br>
 Warte bis der Roboter sicher steht und Plaziere den Ball sichtbar für ihn Rechts oder Links schräg (er schaut sich nach ihm langsam um). </br>
 Nachdem er ihn gefunden hat, rolle den Ball dem Roboter vor die Füße. </br>
 -> eine Markierung machen wo der Ball hingerollt werden soll und am besten auch wo der Roboter optimalerweise auch den Intercept macht. </br>
