@@ -80,18 +80,17 @@ Der Projektveranwortliche:
 - Name: Dennis Fuhrmann
 - E-mail: defu1001@stud.hs-kl.de
 
-Zukünftige Entwicklung
+## Zukünftige Entwicklung
 
-Momentan funktioniert der Test mit echten Robotern nicht.
-
-    Sie gehen nicht auf den Ball zu sondern machen nur ein Paar Schritte Rückwärtz (Stand 27.01).
-    -> Stand 29.01 x und y-Werte mussten invertiert werden beim echten Roboter
-    Es muss noch überprüft werden wie sehr das momentan Programmierte tatsächlich mit dem Regelwerk der Challenge übereinstimmt.
-    Eine Card für die suche nach dem Ball. Aus dem Regelwerk liest es sich heraus das die Rampe einen Tag immer an der gleichen Stelle steht
-    -> Der Suchwinkel kann stark reduziert werden.
-    Bei dem Real-Live Test wird der Roboter von Penelized zu unPenlized gewechselt, dies updatet seine Position an den Rand des Spielfeldes. Dies stört sehr bei vorführungen bei denen der Roboter an bestimmten stellen Plaziert wird.
-    -> Schalte dies durch z.Bsp duch eine Testing Flag aus.
-    Real-Live laufen die Roboter nicht auf maximaler Geschwindigkeit um die gelenke zu schonen, dies ist allerdings für die wenigen Schrtitte die wir hier machen nicht Relevant. -> Default Geschwindigkeit anpassen auf wenn möglich 100%.
+Momentan funktioniert der Test mit echten Robotern nicht. </br>
+- ~~Sie gehen nicht auf den Ball zu sondern machen nur ein Paar Schritte Rückwärtz (Stand 27.01). </br>~~ -> Stand 29.01 x und y-Werte mussten invertiert werden beim echten Roboter
+- Es muss noch überprüft werden wie sehr das momentan Programmierte tatsächlich mit dem Regelwerk der Challenge übereinstimmt. </br>
+- Eine Card für die suche nach dem Ball. Aus dem Regelwerk liest es sich heraus das die Rampe einen Tag immer an der gleichen Stelle steht </br>
+  -> Der Suchwinkel kann stark reduziert werden. </br>
+- Bei dem Real-Live Test wird der Roboter von Penelized zu unPenlized gewechselt, dies updatet seine Position an den Rand des Spielfeldes. Dies stört sehr bei vorführungen bei denen der Roboter an bestimmten stellen Plaziert wird. </br>
+  -> Schalte dies durch z.Bsp duch eine Testing Flag aus. </br>
+- Real-Live laufen die Roboter nicht auf maximaler Geschwindigkeit um die gelenke zu schonen, dies ist allerdings für die wenigen Schrtitte die wir hier machen nicht Relevant.
+  -> Default Geschwindigkeit anpassen auf wenn möglich 100%.
 
 ## Dokumentierter Forschritt
 
