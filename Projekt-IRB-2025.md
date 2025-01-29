@@ -105,8 +105,6 @@ https://github.com/user-attachments/assets/e13b2b6b-7c94-4a9b-9496-029e52637252
 Videos aus dem Feldtest Stand 29.01:
 
 
-
-
 https://github.com/user-attachments/assets/c21c4225-807b-42c4-83b5-e52f1ef872ec
 
 
@@ -115,3 +113,23 @@ https://github.com/user-attachments/assets/e8de8c33-9848-424c-bbe2-e5bb06a3cf0d
 
 https://github.com/user-attachments/assets/8e3c0286-4033-4ac3-b017-8374896d450c
 
+## Testing
+### Simulator:
+Öffne im Simulator die Scene `IRBChallangeFast.ros2`  oder `IRBCHallangeNormal.ros2` </br>
+diese führt den nötigen setup automatisch durch </br>
+
+Alternativ:
+using OneTeamFast.ros2 ignoriere einfach ddie Dummies  
+First `gc playing` (ansonsten wird der CornerKick nicht ausgefürht)  
+then ´mvb -4300 2900 0´  
+then bewege robot 4 näher an den Ball damit er Diesen rechtzeigit erreicht   
+then wähle robot 5 und benutze den Befehl ´mv -3550 0 300´  
+then ´gc cornerKickForFirstTeam´  
+die CornerKickCard wurde so modifizeirt das der Ball for die Füße des Roboters form Tor gespielt werden sollte  
+
+### Real-Live Test
+Deploy den Roboter auf der Nummer 3 in Release (für schnellere Reaktionen) und Platziere ihn vor dem Mittelkreis (damit er besser seine Ödometrie anpassen kann) </br>
+Warte bis der Roboter sicher steht und Plaziere den Ball sichtbar für ihn Rechts oder Links schräg (er schaut sich nach ihm langsam um). </br>
+Nachdem er ihn gefunden hat, rolle den Ball dem Roboter vor die Füße. </br>
+-> eine Markierung machen wo der Ball hingerollt werden soll und am besten auch wo der Roboter optimalerweise auch den Intercept macht. </br>
+Jetzt sollte der Roboter den Ball abfangen. </br>
