@@ -82,7 +82,7 @@ Der Projektveranwortliche:
 
 ## Zukünftige Entwicklung
 
-Momentan funktioniert der Test mit echten Robotern nicht. </br>
+ ~~Momentan funktioniert der Test mit echten Robotern nicht.~~ </br>
 - ~~Sie gehen nicht auf den Ball zu sondern machen nur ein Paar Schritte Rückwärtz (Stand 27.01). </br>~~ -> Stand 29.01 x und y-Werte mussten invertiert werden beim echten Roboter
 - Es muss noch überprüft werden wie sehr das momentan Programmierte tatsächlich mit dem Regelwerk der Challenge übereinstimmt. </br>
 - Eine Card für die suche nach dem Ball. Aus dem Regelwerk liest es sich heraus das die Rampe einen Tag immer an der gleichen Stelle steht </br>
@@ -101,4 +101,17 @@ https://github.com/user-attachments/assets/43259bc9-b121-4996-844f-e535d9ac79ae
 Video vom Simulator im Normal Mode Stand 27.01: </br>
 
 https://github.com/user-attachments/assets/e13b2b6b-7c94-4a9b-9496-029e52637252
+
+Videos aus dem Feldtest Stand 29.01:
+
+
+
+
+https://github.com/user-attachments/assets/c21c4225-807b-42c4-83b5-e52f1ef872ec
+
+
+https://github.com/user-attachments/assets/e8de8c33-9848-424c-bbe2-e5bb06a3cf0d
+
+
+https://github.com/user-attachments/assets/8e3c0286-4033-4ac3-b017-8374896d450c
 
