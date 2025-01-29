@@ -5,7 +5,7 @@ Die Technical Challenge [Intercept a Rolling Ball](https://spl.robocup.org/downl
 
 ## Projektziel
 
-Ein Shuss eines Rollenden Balls auf das Tor
+Ein Shuss eines Rollenden Balls auf das Tor entsprechend der Spezifikation der Rolling Ball Challenge gefunden in dem Regelwerk [Hier](https://spl.robocup.org/downloads/)
 
 ## Ansatz
 
