@@ -23,13 +23,56 @@ Methode calcAngletoGoal kopiert aus GoalieLongShotCard, berechnet den Winkel zum
 
 Methode calcDistanceToBall berechnet die Distanz zum Ball.</br>
 
-Methode calcMinDistance berechnet die min Distanz die der Ball unterschreiten muss damit der Roboter reagiert.</br>
+    //Altenativ TimetoReachBall benutzen (konnte nicht herausfinden wie)  
+    float calcDistanceToBall() const
+    {
+      Vector2f temp1 = theFieldBall.recentBallPositionRelative();
+      float temp2 = temp1.x() * temp1.x();
+      float temp3 = temp1.y() * temp1.y();
+      return std::sqrt(temp2 + temp3);
+    }
 
 minDistanceFactor wird von calcMinDistance genutzt, erhöere ihn um den Roboter früher reagieren zu lassen</br>
 
-Methode calcInterceptPoint berechnet den Punkt den der Robeter anlaufen muss um in den Ball reinzulaufen.</br>
+Methode calcMinDistance berechnet die min Distanz die der Ball unterschreiten muss damit der Roboter reagiert.</br>
+
+    
+
+    float calcMinDistance() const
+    {
+      Vector2f temp1 = theBallModel.estimate.velocity;
+      float temp2 = temp1.x() * temp1.x();
+      float temp3 = temp1.y() * temp1.y();
+      float result = std::sqrt(temp2 + temp3);
+      float distance = 0.f;
+        if (result >= 1) {
+          distance = Geometry::getDistanceToLine(Geometry::Line(theFieldBall.recentBallPositionRelative(), temp1), Vector2f::Zero());
+        }
+      return (result + distance) * minDistanceFactor;
+    }
+
 
 interceptFactor wird von calcInterceptPoint genutzt, verändere diesen Wert um den Interceptpoint zu verändern (höhrer Wert späterer InterceptPoint) </br>
+
+Methode calcInterceptPoint berechnet den Punkt den der Robeter anlaufen muss um in den Ball reinzulaufen.</br>
+
+
+    //relative InterceptPoint wird berechnet durch propagateBallPosition und einem Festen Offset für einen besseren Schritt in den Ball
+    Vector2f calcInterceptPoint() const
+    {
+      Vector2f temp = BallPhysics::propagateBallPosition(theFieldBall.recentBallPositionOnField(), theBallModel.estimate.velocity, interceptFactor, theBallSpecification.friction);
+      Vector2f result = Vector2f::Zero();
+      if (temp.x() > 0)
+      {
+        result = Vector2f(temp.x() + 100.f, temp.y() + 100.f);
+      }
+      else {
+        result = Vector2f(temp.x() - 100.f, temp.y() - 50.f);
+      }
+      return result;
+    }
+
+
 
 ## Kontaktinformationen
 
