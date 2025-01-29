@@ -133,3 +133,11 @@ Warte bis der Roboter sicher steht und Plaziere den Ball sichtbar für ihn Recht
 Nachdem er ihn gefunden hat, rolle den Ball dem Roboter vor die Füße. </br>
 -> eine Markierung machen wo der Ball hingerollt werden soll und am besten auch wo der Roboter optimalerweise auch den Intercept macht. </br>
 Jetzt sollte der Roboter den Ball abfangen. </br>
+
+
+
+
+## Relevante Klassen
+- [ChallangeCard.cpp](Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/ChallangeCard.cpp)
+- [FieldBall.h](Src/Representations/BehaviorControl/FieldBall.h)
+- [BallModel.h](Src/Representations/Modeling/BallModel.h)
