@@ -54,13 +54,17 @@ Neuronale Netzwerke sind eine leistungsstarke Technik zur Mustererkennung, die i
 
 ![Screenshot 2025-01-24 210717](https://github.com/user-attachments/assets/48b15614-cc81-466c-a625-e5363f1a3868)
 
+Youtube Links für Whistletests:
+https://www.youtube.com/watch?v=Q3EYBVUgcXo&ab_channel=fox40world
+https://www.youtube.com/watch?v=99E9mi87XgM&ab_channel=WhistlePerformerMr.Kojyoro
+
 ### Code Snippets
 
 ```cpp
 //Codesnippet die in WhistleRecognizer.h hinzugefügt wurden um die detektierten Pfeifen zu Speichern und 
-die Globale Variable für "unsere" Pfreife
+//die Globale Variable für "unsere" Pfreife
 //Weil wir nicht wissen welche Pfeife "unsere ist müssen wir vor dem Spielbeginn alle Pfeifen aufnehmen. 
-Von jeder bestSignature Pfeife wird der Name als string und die Zeit als int gespeicher in einem vector gespeichert.
+//Von jeder bestSignature Pfeife wird der Name als string und die Zeit als int gespeicher in einem vector gespeichert.
 
 std::vector<std::pair<std::string, int>> whistleTimes; /**< Stores whistle names and their detection times. */
 std::string closestWhistle; /**< Stores the whistle closest to STATE_PLAYING time. */
@@ -69,11 +73,11 @@ std::string closestWhistle; /**< Stores the whistle closest to STATE_PLAYING tim
 if (theGameInfo.state == STATE_PLAYING)
 {
   // Finde die Pfeife die am die kleine Zeit zwischen der zeit von STATE_PLAYING -15 Sekunden und 
-  den gespeicherten Pfeifen aufzeigt
+  //den gespeicherten Pfeifen aufzeigt
   int playingTime = theFrameInfo.time;
   int minDiff = std::numeric_limits<int>::max();
   // Für jede vorher gespeicherte bestSignature wird nun geprüft welcher absolute 
-  Zeitunterschied der kleinste ist, diese wird als closestWhistle gespeichert
+  //Zeitunterschied der kleinste ist, diese wird als closestWhistle gespeichert
   for (const auto& whistleTime : whistleTimes)
   {
     int diff = std::abs(whistleTime.second - playingTime);
