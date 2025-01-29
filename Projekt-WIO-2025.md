@@ -17,9 +17,9 @@ Wie erkennen wir "unsere" Pfeife:
 3. Ab dem Zeitpunkt, an dem der GameController offiziell den Spielstatus PLAYING ausruft, wird im Code zurückgerechnet, welche der detektierten Pfeifen die beste absolute Zeitdifferenz aufweist. Die Pfeife mit der geringsten Zeitdifferenz wird als String in `closestWhistle` gespeichert (siehe Diagramm unten).
 
 ## Diagramm zum Ansatz
-Das Diagramm beschreibt zum größten teil den derzeitigen Programfluss der Whistle Detection. Die zu implementierenden Teile sind sind bei "Find best Signature" und die Abzweigung "Game Start" zu sehen.
+Das Diagramm beschreibt zum größten teil den derzeitigen Programfluss der Whistle Detection. Die zu implementierenden Teile sind sind bei "Find Best Correlation" und die Abzweigung "Annotate Closest Whistle" zu sehen.
 
-![Draw_io_Whistle_Recognizer_Process png](https://github.com/user-attachments/assets/33bd1934-cc9c-4eb0-b250-a3694255cb9e)
+![DrawIO_WhistleDiagrammV2](https://github.com/user-attachments/assets/dd4a359d-b475-45d5-956b-9dc6c2ccc2d3)
 
 ## Funktionalitäten
 Die Hauptfunktionen des Projekts umfassen die Funktionen der FFTW3 Library sowie die bereits vorhandene Update- und Correlate-Funktion aus `WhistleRecognizer.cpp` und `.h`. Spezielle Algorithmen, die verwendet werden, sind die Fast Fourier Transformation (FFT) und die Diskrete Fourier Transformation (DFT).
