@@ -46,19 +46,33 @@ Neuronale Netzwerke sind eine leistungsstarke Technik zur Mustererkennung, die i
 
 ## Dokumentierter Fortschritt
 
-### Generierte Aufnahmen im Ready State 20-01-2025:
+### Testaufbau
+Getestet wurde mit zwei unterschiedlichen Pfeifen durch zwei unterschiedliche Videos auf YouTube. Einmal Fox40 Classic und einmal Fox Black.
 
-![Screenshot 2025-01-20 182436](https://github.com/user-attachments/assets/35cb7be9-e47e-43b1-91f2-6189be4fe2f5)
+#### Szenarien
+1. **Abspielen der Pfeifen sounds bevor "Playing" im Gamecontroller gestartet wird:**
+   - Die minimale Zeit im Vergleich zu Szenario 3 ist groß.
+   - Die Pfeife befindet sich je nach Abstand zwischen abgespieltem Pfeifen-Sound und dem Starten des Spiels "Playing" im oberen Teil der erkannten Pfeifen oder in der Mitte.
 
-### Generierte Aufnahmen im Set und Ready State 25-01-2025:
+2. **Abspielen der Pfeifen sounds nachdem "Playing" im Gamecontroller gestartet wird:**
+   - Die ausgegebene Zeit ist größer als im Fall 3.
+   - Die gefundene Pfeife befindet sich immer an erster Stelle.
 
-![Screenshot 2025-01-24 210717](https://github.com/user-attachments/assets/48b15614-cc81-466c-a625-e5363f1a3868)
+3. **Abspielen der Pfeifen sounds fast zeitgleich:**
+   - Die minimale Zeit ist sehr klein.
+   - Die gewählte Pfeife befindet sich immer in den anfänglich erkannten Pfeifen.
+   - Die `closestWhistle` befindet sich in den ersten erkannten Pfeifen.
 
-Youtube Links für Whistletests:
-https://www.youtube.com/watch?v=Q3EYBVUgcXo&ab_channel=fox40world
-https://www.youtube.com/watch?v=99E9mi87XgM&ab_channel=WhistlePerformerMr.Kojyoro
+#### Ergebnisse
+Die beiden Tests zeigen, dass die Pfeifen erkannt werden und die Pfeife mit der minimalsten Zeit zwischen Spielfreigabe des Gamecontrollers -15 Sekunden gewählt wird. Hier wurde beim Testen mit dem zweiten Video festgestellt, das bei der Fox Black auch andere Pfeifen die Fox Blue oder Fox Silver erkannt werden, was auf sehr ähnliches Spektrum oder einen schlechtes Sample hinweisen könnte.
 
-### Code Snippets
+### Teilschritt 2
+Das Ziel in diesem Teilschritt ist, dass nur noch die Pfeifen mit demselben Namen wie die in Teilschritt 1 gefundene `closestWhistle` vom NAO erkannt werden. Alle anderen sollen für die gesamte Zeit, in der der NAO nicht rebootet wird, erhalten bleiben.
+
+#### Ergebnisse
+Ein großer Zeitsprung zwischen den beiden erkannten Pfeifen oberhalb und unterhalb der roten Linie ist zu erkennen. Hier wurde versucht, mit Video 2 (Fox Black) eine Pfeifenerkennung zu generieren. Erst als wieder auf Fox 40 Classic Sounds abgespielt wurde, wurden neue Pfeifen erkannt.
+
+### Code Snippets Teilschritt 1
 
 ```cpp
 //Codesnippet die in WhistleRecognizer.h hinzugefügt wurden um die detektierten Pfeifen zu Speichern und 
@@ -70,11 +84,12 @@ std::vector<std::pair<std::string, int>> whistleTimes; /**< Stores whistle names
 std::string closestWhistle; /**< Stores the whistle closest to STATE_PLAYING time. */
 
 //If-Statement für die Berechnung der "closestWhistle" (string)
-if (theGameInfo.state == STATE_PLAYING)
+//Suche closestWhistle wenn im State Playing und closestWhistle seid dem Start noch nicht gefunden wurde
+if (theGameInfo.state == STATE_PLAYING && closestWhistle.empty())
 {
   // Finde die Pfeife die am die kleine Zeit zwischen der zeit von STATE_PLAYING -15 Sekunden und 
   //den gespeicherten Pfeifen aufzeigt
-  int playingTime = theFrameInfo.time;
+  int playingTime = theFrameInfo.time - 15000; // time were game state playing - 15000 milliseconds = 15 seconds
   int minDiff = std::numeric_limits<int>::max();
   // Für jede vorher gespeicherte bestSignature wird nun geprüft welcher absolute 
   //Zeitunterschied der kleinste ist, diese wird als closestWhistle gespeichert
@@ -91,7 +106,35 @@ if (theGameInfo.state == STATE_PLAYING)
   ANNOTATION("WhistleRecognizer", closestWhistle << " with difference off " << minDiff);
 }
 ```
-## Testen
+### Code Snippets Teilschritt 2
+
+```cpp
+for (auto& signature : signatures)
+{// Nutze die funktion Correlate nur wenn der Name von closestWhistle gleich dem namen der aktuellen Pfeife und closestWhistle nich leer ist
+    if (!closestWhistle.empty() && signature.name != closestWhistle)
+    {
+      continue;
+    }
+    //Wenn der Name mit closestWhistle übereinstimmt suche das beste Sample
+    if (selectedIter == signatures.end() || &signature == &*selectedIter)
+    {
+```
+### Bilder
+#### Bilder Teilschrit 1
+![Screenshot 2025-01-30 181849](https://github.com/user-attachments/assets/61e4742f-5400-459d-96b2-245e2ee5f063)
+![Screenshot 2025-01-30 180049](https://github.com/user-attachments/assets/5f48a547-0961-413e-92d7-935066cad062)
+
+#### Bild Teilschrit 2
+![Screenshot 2025-01-30 185307](https://github.com/user-attachments/assets/2fe2734c-7ab7-42af-9728-a75dc7d0818b)
+
+### Youtube Links für Pfeifen Tests:
+[Video 1](https://www.youtube.com/watch?v=Q3EYBVUgcXo&ab_channel=fox40world)
+[Video 2](https://www.youtube.com/watch?v=99E9mi87XgM&ab_channel=WhistlePerformerMr.Kojyoro)
+
+#### Schlussfolgerung
+Der `WhistleRecognizer`-Modul wurde erfolgreich erweitert, um nur die Pfeifen mit demselben Namen wie die gefundene `closestWhistle` zu erkennen. Die Tests zeigen, dass das Modul korrekt funktioniert und die gewünschten Pfeifen erkennt.
+
+## Testenaufbau
 
 Das Testen des Codes ist am einfachsten mit einem funktionierenden [Game Controller](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Real-RoboCup-Matches#gamecontroller). Beim Starten ist zu beachten, dass auf einer Seite das R2K-Team gewählt wird und als Verbindungsmodus WLAN ausgewählt wird. Die Verbindung kann vorher im Bus mit der Einstellung "Wifi" getestet werden - Einstellungen findet ihr [hier](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Real-RoboCup-Matches#roboter-deployenverbinden). Es wird empfohlen, den Bot im Bus auf den mittleren Platz #3 zu setzen.
 
