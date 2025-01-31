@@ -48,20 +48,17 @@ Neuronale Netzwerke sind eine leistungsstarke Technik zur Mustererkennung, die i
 
 ### Testaufbau
 Getestet wurde mit zwei unterschiedlichen Pfeifen durch zwei unterschiedliche Videos auf YouTube. Einmal Fox40 Classic und einmal Fox Black.
+Bedingt durch den Testablauf und der Zeit die der NAO an ist ergeben sich unterschiedliche Werte für 'mindiff'.
 
-#### Szenarien
-1. **Abspielen der Pfeifen sounds bevor "Playing" im Gamecontroller gestartet wird:**
-   - Die minimale Zeit im Vergleich zu Szenario 3 ist groß.
-   - Die Pfeife befindet sich je nach Abstand zwischen abgespieltem Pfeifen-Sound und dem Starten des Spiels "Playing" im oberen Teil der erkannten Pfeifen oder in der Mitte.
+#### Szenarien bedingt durch Testablauf
+1. **Abspielen der Pfeife bevor "Playing" im Gamecontroller gestartet wird:**
+   - Die ausgegebene 'mindiff' Zeit ist größer als im Fall 3.
 
-2. **Abspielen der Pfeifen sounds nachdem "Playing" im Gamecontroller gestartet wird:**
-   - Die ausgegebene Zeit ist größer als im Fall 3.
-   - Die gefundene Pfeife befindet sich immer an erster Stelle.
+2. **Abspielen der Pfeife nachdem "Playing" im Gamecontroller gestartet wird:**
+   - Die ausgegebene 'mindiff' Zeit ist größer als im Fall 3.
 
-3. **Abspielen der Pfeifen sounds fast zeitgleich:**
-   - Die minimale Zeit ist sehr klein.
-   - Die gewählte Pfeife befindet sich immer in den anfänglich erkannten Pfeifen.
-   - Die `closestWhistle` befindet sich in den ersten erkannten Pfeifen.
+3. **Abspielen der Pfeife zeitgleich mit dem Gamecontroller:**
+   - Die minimale 'mindiff' Zeit ist sehr klein.
 
 #### Ergebnisse
 Die beiden Tests zeigen, dass die Pfeifen erkannt werden und die Pfeife mit der minimalsten Zeit zwischen Spielfreigabe des Gamecontrollers -15 Sekunden gewählt wird. Hier wurde beim Testen mit dem zweiten Video festgestellt, das bei der Fox Black auch andere Pfeifen die Fox Blue oder Fox Silver erkannt werden, was auf sehr ähnliches Spektrum oder einen schlechtes Sample hinweisen könnte.
