@@ -17,9 +17,9 @@ Wie erkennen wir "unsere" Pfeife:
 3. Ab dem Zeitpunkt, an dem der GameController offiziell den Spielstatus PLAYING ausruft, wird im Code zurückgerechnet, welche der detektierten Pfeifen die beste absolute Zeitdifferenz aufweist. Die Pfeife mit der geringsten Zeitdifferenz wird als String in `closestWhistle` gespeichert (siehe Diagramm unten).
 
 ## Diagramm zum Ansatz
-Das Diagramm beschreibt zum größten teil den derzeitigen Programfluss der Whistle Detection. Die zu implementierenden Teile sind sind bei "Find Best Correlation" und die Abzweigung "Annotate Closest Whistle" zu sehen.
+Das Diagramm beschreibt den derzeitigen Programfluss der Whistle Detection. Für die zwei Teilschritte wurden die "grün" markierten Bereiche des Codes im WhistleRecognizer.cpp verändert. Die WhistleRecognizer.h wurde zum Speichern der Besten "Correlations" und der "ClosestWhistle" um den <string,int>Vectoer "WhistleTimes" und den string "closestWhistle" erweitert.
 
-![DrawIO_WhistleDiagrammV2](https://github.com/user-attachments/assets/dd4a359d-b475-45d5-956b-9dc6c2ccc2d3)
+![diagram12 2 2025-15_03_09](https://github.com/user-attachments/assets/cd4a0b9c-43d8-4cd3-aeae-c215b1807311)
 
 ## Funktionalitäten
 Die Hauptfunktionen des Projekts umfassen die Funktionen der FFTW3 Library sowie die bereits vorhandene Update- und Correlate-Funktion aus `WhistleRecognizer.cpp` und `.h`. Spezielle Algorithmen, die verwendet werden, sind die Fast Fourier Transformation (FFT) und die Diskrete Fourier Transformation (DFT).
@@ -70,7 +70,8 @@ std::vector<std::pair<std::string, int>> whistleTimes; /**< Stores whistle names
 std::string closestWhistle; /**< Stores the whistle closest to STATE_PLAYING time. */
 
 //If-Statement für die Berechnung der "closestWhistle" (string)
-//Suche closestWhistle wenn im State Playing und closestWhistle seid dem Start noch nicht gefunden wurde
+//Suche closestWhistle wenn im "STATE_PLAYING" und closestWhistle seid dem Start noch nicht gefunden wurde
+// closestWhistle.empty() = die Whistle wird aktiv gesetzt 
 if (theGameInfo.state == STATE_PLAYING && closestWhistle.empty())
 {
   // Finde die Pfeife die am die kleine Zeit zwischen der zeit von STATE_PLAYING -15 Sekunden und 
