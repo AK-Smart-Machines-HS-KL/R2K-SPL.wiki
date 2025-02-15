@@ -12,6 +12,7 @@ Im Rahmen der Studie zur Erkennung von Schallsignalen durch NAO-Roboter während
 
 Das Ziel dieser Analyse ist es:
 
+
 Die Dämpfung des Audiosignals in Abhängigkeit von der Entfernung zu untersuchen.
 Die Verzögerung der Schallausbreitung zu beobachten.
 Die Ergebnisse mit den Theorien der akustischen Schallausbreitung zu vergleichen.
