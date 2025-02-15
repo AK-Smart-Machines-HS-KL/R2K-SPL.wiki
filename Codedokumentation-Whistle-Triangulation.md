@@ -42,6 +42,6 @@ Messung der Parameter:
 Amplitude des Signals (Intensitätsabnahme mit der Entfernung).
 Mögliche Verzerrungen oder Frequenzveränderungen.
 Mehrfache Wiederholung der Messungen, um einen zuverlässigen Mittelwert zu erhalten
-![](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/issues/48)
+https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/issues/48
 
 
