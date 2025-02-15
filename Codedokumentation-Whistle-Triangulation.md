@@ -26,7 +26,22 @@ Allerdings reicht die reine Entfernungsmessung nicht aus, um die Schallquelle ge
 
 Durch die Kombination dieser beiden Ansätze entsteht ein leistungsfähiges Modul zur akustischen Lokalisierung, das den Robotern ermöglicht, präzise auf akustische Signale in ihrer Spielumgebung zu reagieren.
 
+2. Durchführung der Experimente
+Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige Daten zu sammeln.
 
+2.1 Erforderliches Material:
+Ein Lautsprecher, der einen konstanten Ton erzeugt (z. B. einen Schiedsrichterpfiff bei 1000 Hz).
+Ein Mikrofon in ROBOT NAO, das mit einem Aufnahmesystem verbunden ist.
+Ein kontrollierter Raum (ruhige Umgebung oder standardisiertes Spielfeld).
+Ein Computer oder Mikrocontroller, um die Daten aufzuzeichnen und zu analysieren.
+2.2 Experimentelles Protokoll:
+Platzierung des Lautsprechers an einer festen, bekannten Position.
+Platzierung des Mikrofons in verschiedenen vordefinierten Entfernungen (z. B. 50Cm,100Cm 150CM 2 m, 3 m usw.).
+Erzeugung des Tons (Schiedsrichterpfiff) und Aufzeichnung der Signale in jeder Entfernung.
+Messung der Parameter:
+Amplitude des Signals (Intensitätsabnahme mit der Entfernung).
+Mögliche Verzerrungen oder Frequenzveränderungen.
+Mehrfache Wiederholung der Messungen, um einen zuverlässigen Mittelwert zu erhalten.
 
 
 # Messungen: erster Teil - Amplitude nach Distanz 
