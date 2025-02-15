@@ -41,8 +41,8 @@ Erzeugung des Tons (Schiedsrichterpfiff) und Aufzeichnung der Signale in jeder E
 Messung der Parameter:
 Amplitude des Signals (Intensitätsabnahme mit der Entfernung).
 Mögliche Verzerrungen oder Frequenzveränderungen.
-Mehrfache Wiederholung der Messungen, um einen zuverlässigen Mittelwert zu erhalten****
-
+Mehrfache Wiederholung der Messungen, um einen zuverlässigen Mittelwert zu erhalten
+![](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/pull/47)
 
 # Messungen: erster Teil - Amplitude nach Distanz 
 Test gemacht ... Amplitude bei verschiedenen Distanzen
