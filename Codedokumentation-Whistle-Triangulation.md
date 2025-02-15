@@ -8,6 +8,26 @@ verschiedenen Frequenzen ist es möglich, die Entfernung der Schallquelle zu sch
 
  2. Grundlagen
 
+Im Rahmen der Studie zur Erkennung von Schallsignalen durch NAO-Roboter während der RoboCup German Open 2024 ist es entscheidend zu analysieren, wie der Pfiff des Schiedsrichters in Abhängigkeit von der Entfernung wahrgenommen wird. Der Schall breitet sich in der Luft aus und unterliegt dabei einer Dämpfung sowie einer zeitlichen Verzögerung, die von der Entfernung abhängen.
+
+Das Ziel dieser Analyse ist es:
+
+Die Dämpfung des Audiosignals in Abhängigkeit von der Entfernung zu untersuchen.
+Die Verzögerung der Schallausbreitung zu beobachten.
+Die Ergebnisse mit den Theorien der akustischen Schallausbreitung zu vergleichen.
+Audiosignale wurden von Robotern aufgezeichnet, die in Entfernungen zwischen 50 cm und 500 cm zur Schallquelle platziert wurden. Anschließend wurde deren Signalhüllkurve ermittelt, um die Entwicklung des Signals zu visualisieren.
+
+
+Um eine präzise Lokalisierung der Schallquelle, insbesondere des Schiedsrichterpfiffs, zu gewährleisten, wurde das Projekt in zwei zentrale Phasen unterteilt.
+
+Im ersten Teil liegt der Fokus auf der Bestimmung der Entfernung zwischen dem NAO-Roboter und der Schallquelle. Diese Methode basiert auf der Analyse der Variationen der Schallintensität, die von den Mikrofonen des Roboters erfasst werden, abhängig von der Distanz. Ziel ist es, ein Modell zu entwickeln, das es ermöglicht, die relative Position der Schallquelle zum Roboter abzuschätzen, indem die physikalischen Eigenschaften der Schallausbreitung genutzt werden.
+
+Allerdings reicht die reine Entfernungsmessung nicht aus, um die Schallquelle genau im Raum zu lokalisieren. Daher wird im zweiten Teil ein Triangulationsverfahren mit zwei NAO-Robotern implementiert. Durch die Kombination der von mehreren Robotern erfassten Daten kann nicht nur die Entfernung, sondern auch die exakte Richtung der Schallquelle bestimmt werden. Diese Methode führt zu einer zuverlässigeren Lokalisierung und reduziert Fehler, die durch Schallreflexionen oder Umgebungsgeräusche verursacht werden könnten.
+
+Durch die Kombination dieser beiden Ansätze entsteht ein leistungsfähiges Modul zur akustischen Lokalisierung, das den Robotern ermöglicht, präzise auf akustische Signale in ihrer Spielumgebung zu reagieren.
+
+
+
 
 # Messungen: erster Teil - Amplitude nach Distanz 
 Test gemacht ... Amplitude bei verschiedenen Distanzen
