@@ -44,6 +44,9 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
     ### Analyse der Frequenz des Signals, um mögliche Verzerrungen durch die Entfernung zu erkennen.
   4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern.
 
+https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/pull/47
+https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/issues/48
+
 4. Werkzeuge und Methoden zur Datenanalyse
 4.1. Verwendete Softwaretools
 Zur Verarbeitung und Analyse der Audiosignale wurden verschiedene Tools eingesetzt:
@@ -77,7 +80,6 @@ Die Entwicklung der Amplitude wurde in Abhängigkeit von der Entfernung betracht
 
 
 
-https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/pull/47
-https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/issues/48
+
 
 
