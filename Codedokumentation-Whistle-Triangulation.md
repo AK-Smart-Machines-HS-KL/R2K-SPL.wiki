@@ -62,16 +62,22 @@ Zusätzliche Software:
 
 Audacity: Zur Visualisierung und Überprüfung der aufgezeichneten Audiosignale.
 MATLAB (optional): Zur Modellierung von Filtern und Berechnung der TDOA (Time Difference of Arrival).
+
 4.2. Methoden zur Analyse der Audiosignale
+
 a) Extraktion der Signalhüllkurve
+
 Die Amplitude des Signals wurde durch eine Signalhüllkurve analysiert, die durch Tiefpassfilterung gewonnen wurde.
 Dadurch konnte die Dämpfung der Amplitude mit zunehmender Entfernung besser sichtbar gemacht werden.
+
 b) Spitzenwertdetektion
 Die Hauptspitzen der Signale wurden mit scipy.signal.find_peaks() identifiziert.
 Diese Methode ermöglichte es, den exakten Zeitpunkt der Pfeifenerkennung durch jeden Roboter zu bestimmen.
+
 c) Analyse der Zeitverzögerung (Δt)
 Die Differenz der Ankunftszeiten (Δ𝑡) zwischen BIGMAMA und DIKDIK wurde anhand der erkannten Spitzen berechnet.
 Diese Werte wurden genutzt, um die Position der Schallquelle zu bestimmen.
+
 d) Visualisierung und Vergleich der Signale
 Die Signale wurden überlagert und in Zeit-Amplituden-Diagrammen analysiert, um die Kurven von BIGMAMA und DIKDIK zu vergleichen.
 Die Entwicklung der Amplitude wurde in Abhängigkeit von der Entfernung betrachtet, um die Schalldämpfung gemäß dem quadratischen Abstandsgesetz zu validieren.
@@ -107,6 +113,7 @@ Dies entspricht der Gleichung für die Schallausbreitung:
 wobei 
 v=343m/s die Schallgeschwindigkeit ist.
 Durch das Plotten der Spitzenpositionen in Abhängigkeit von der Entfernung kann experimentell die Schallgeschwindigkeit überprüft werden.
+
 2.3. Frequenzabhängige Dämpfung
 Neben der allgemeinen Amplitude ist zu beobachten, dass höhere Frequenzen stärker gedämpft werden als tiefere Frequenzen.
 Dies liegt an der akustischen Absorption der Luft, die bei hohen Frequenzen stärker wirkt.
@@ -117,7 +124,9 @@ Die Beobachtungen bestätigen mehrere gut bekannte physikalische Phänomene:
 Die Abnahme der Amplitude mit der Entfernung entspricht dem theoretischen Modell.
 Die Zeitverzögerung des Signals ist proportional zur zurückgelegten Strecke der Schallwelle.
 Die Dämpfung der hohen Frequenzen ist deutlich sichtbar und kann die Erkennung des Signals über große Entfernungen erschweren.
-Die Ergebnisse stimmen mit der Theorie der Schallausbreitung in der Luft überein, sodass die Messungen die theoretischen Modelle experimentell bestätigen.
+Die Ergebnisse stimmen mit der Theorie der Schallausbreitung in der Luft überein, 
+sodass die Messungen die theoretischen Modelle experimentell bestätigen.
+
 4. Grenzen und Verbesserungsmöglichkeiten
 Sehr große Entfernungen (450 cm – 500 cm):
 Das Signal wird sehr schwach und ist schwer zu analysieren.
@@ -125,36 +134,47 @@ Reflexionen an den Wänden:
 Diese können die Messungen durch parasitäre Interferenzen beeinflussen.
 Möglichkeit einer detaillierteren Spektralanalyse (FFT):
 Eine Fourier-Transformation (FFT) könnte helfen, die Frequenzabhängigkeit der Dämpfung genauer zu quantifizieren.
+
 ##  Zwischenfazit
 Die Analyse der Grafiken zeigt, dass die Amplitudendämpfung mit der Entfernung dem quadratischen Abstandsgesetz folgt und dass hohe Frequenzen durch die Luft stärker absorbiert werden. Diese Ergebnisse entsprechen den theoretischen Erwartungen und helfen, die Herausforderungen bei der Pfeifenerkennung über große Distanzen besser zu verstehen.
 
 Konkrete Analyse der Ergebnisse
+
  – Zweiter Teil: Anwendung der Triangulationsmethode mit DIKDIK und BIGMAMA
+
 1. Zielsetzung
+
 Das Ziel dieses zweiten Teils ist es, die Triangulationsmethode zu verwenden, um die Position der Schallquelle (Pfeife des Schiedsrichters) mithilfe von zwei Robotern (DIKDIK und BIGMAMA) zu bestimmen.
 Dabei wird die Differenz der Ankunftszeiten (Time Difference of Arrival – TDOA) analysiert, um die Richtung des Signals und damit die Position der Quelle zu berechnen.
 
 2. Beobachtungen aus den Grafiken
+
 2.1. Zeitliche Verschiebung der Signale zwischen BIGMAMA und DIKDIK
+
 In den überlagerten Audiosignalen von BIGMAMA (blau) und DIKDIK (rot) ist eine zeitliche Verschiebung der Spitzen erkennbar.
 Diese Verzögerung zeigt, dass der Schall die beiden Roboter zu unterschiedlichen Zeiten erreicht.
 Je nach Position der Schallquelle tritt das Signal zuerst bei einem Roboter und dann bei dem anderen auf.
+
 2.2. Berechnung der Zeitdifferenz (Δt)
+
 Die Zeitdifferenz Δt zwischen den Spitzenwerten wird aus den Graphen extrahiert.
 Diese Differenz entspricht der Gleichung:
 Δ𝑡=𝑑/𝑣
-​
- 
+
 wobei 
 𝑑 der Abstand zwischen den Robotern ist und
 v=343m/s die Schallgeschwindigkeit ist.
 Durch die Messung von 
 Δt können wir berechnen, aus welcher Richtung das Signal kommt.
+
 2.3. Lokalisierung der Schallquelle durch Triangulation
+
 Mithilfe der bekannten Positionen von BIGMAMA und DIKDIK und der gemessenen Zeitdifferenz kann die Richtung der Schallquelle bestimmt werden.
 Die Schallquelle liegt auf einer Hyperbel, die durch die beiden Roboter bestimmt wird.
 Die tatsächliche Position kann durch die Kreuzung mehrerer solcher Hyperbeln (falls mehr als zwei Roboter beteiligt sind) genauer berechnet werden.
+
 3. Interpretation der Ergebnisse
+
 Die gemessene Zeitverschiebung stimmt mit der Schallgeschwindigkeit überein, was zeigt, dass die Methode zur Positionsbestimmung funktioniert.
 Die Genauigkeit hängt von der Distanz zwischen den Robotern ab:
 Wenn die Roboter zu nah beieinander stehen, ist die Zeitdifferenz sehr klein und schwer messbar.
@@ -162,14 +182,21 @@ Bei zu großer Entfernung können Reflexionen und Interferenzen die Messung stö
 Fehlermöglichkeiten:
 Hintergrundgeräusche können die Signaldetektion beeinflussen.
 Reflexionen an Wänden oder Objekten können falsche Ankunftszeiten erzeugen.
+
 4. Verbesserungsmöglichkeiten für genauere Triangulation
+
 4.1. Erweiterung des Mikrofonnetzwerks
+
 Zusätzliche Roboter oder mehrere Mikrofone pro Roboter können helfen, die Positionsbestimmung zu verbessern.
 Eine Mikrofon-Array-Technik (Beamforming) könnte den Signalempfang gezielter auf die Schallquelle richten.
+
 4.2. Präzisere Detektion der Signalspitzen
+
 Durch adaptive Algorithmen zur Spitzenfindung kann die Genauigkeit der Zeitdifferenzmessung verbessert werden.
 Ein Machine-Learning-Ansatz könnte helfen, das Siffletsignal aus Störgeräuschen zu extrahieren.
+
 4.3. Kombination mit anderen Sensoren
+
 Falls möglich, könnte die Schallortung mit einer optischen Erkennung des Schiedsrichters kombiniert werden (z. B. Kameraerkennung).
 Zwischenfazit
 Die Triangulationsmethode mit BIGMAMA und DIKDIK hat gezeigt, dass die Schallquelle anhand der Zeitdifferenz der Ankunftszeiten bestimmt werden kann.
