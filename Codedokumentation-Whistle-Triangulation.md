@@ -198,12 +198,86 @@ Ein Machine-Learning-Ansatz könnte helfen, das Siffletsignal aus Störgeräusch
 4.3. Kombination mit anderen Sensoren
 
 Falls möglich, könnte die Schallortung mit einer optischen Erkennung des Schiedsrichters kombiniert werden (z. B. Kameraerkennung).
+
 Zwischenfazit
 Die Triangulationsmethode mit BIGMAMA und DIKDIK hat gezeigt, dass die Schallquelle anhand der Zeitdifferenz der Ankunftszeiten bestimmt werden kann.
 Die Ergebnisse stimmen mit der Theorie überein, jedoch gibt es einige Herausforderungen wie Messfehler, Reflexionen und Störgeräusche.
 
+4.4.Konkrete Lösungen zur Verbesserung des Hörvermögens der Roboter und zur Optimierung der Pfeifenerkennung.
+Die vorherige Analyse hat mehrere problem bei der Erfassung des Schiedsrichterpfeifens in Abhängigkeit von der Entfernung aufgezeigt:
 
+ .Abnahme der Signalamplitude mit zunehmender Entfernung.
+ .Dämpfung hoher Frequenzen durch akustische Absorption in der Luft.
+ .Verzögerte Erkennung aufgrund der Schallausbreitung.
+ .Vorhandensein von Hintergrundgeräuschen und Störungen auf große Distanz.
 
+Das Ziel besteht darin, zu finden, damit die Roboter das Pfeifen unabhängig von ihrer Position auf dem Spielfeld schnell und präzise erkennen können. 
 
+4.4.1. Lösungen auf Basis der Hardware-Verbesserung
+4.4.1.1. Einsatz von Richtmikrofonen oder Mikrofonarrays
+Problem: Die aktuellen Mikrofone erfassen Umgebungsgeräusche, was zu störenden Nebengeräuschen führt.
+Lösung:
 
+-Ersetzen der omnidirektionalen Mikrofone durch Richtmikrofone, die Geräusche aus einer bestimmten
+ Richtung (zum Schiedsrichter hin) besser filtern.
+-Implementierung eines Mikrofonarrays:
+   .Mehrere strategisch platzierte Mikrofone pro Roboter ermöglichen die Aufnahme aus verschiedenen Richtungen.
+   .Beamforming-Technologie kann eingesetzt werden, um das Nutzsignal zu verstärken und Störgeräusche zu reduzieren.
+4.4.1.2. Verbesserung der Aufnahmetechnik
+ -Hochsensiblere Audiokapseln verwenden, um auch schwache Signale zuverlässig zu erfassen.
+ -Vorschaltverstärker einsetzen, um das Signal-Rausch-Verhältnis zu verbessern.
+4.4.2. Lösungen auf Basis der Signalverarbeitung
+4.4.2.1. Adaptives Filtern und Rauschunterdrückung
+Problem: Das Pfeifensignal wird von Umgebungsgeräuschen überdeckt.
+Lösung:
+
+Dynamische Bandpassfilter einsetzen, um den relevanten Frequenzbereich des Pfeifens (~4 kHz – 6 kHz) zu isolieren.
+Adaptives Filtern mit Referenzgeräusch zur Unterdrückung von Hintergrundgeräuschen verwenden.
+4.4.2.2. Intelligente Signalverstärkung
+Problem: Auf große Distanz ist das Signal zu schwach, um zuverlässig erkannt zu werden.
+Lösung:
+
+Dynamische Normalisierung und Verstärkung des Signals basierend auf der geschätzten Entfernung.
+Automatische Mikrofonverstärkungsregelung zur Optimierung der Erfassung.
+4.4.2.3. Verbesserung der Spitzenwerterkennung (Peak Detection)
+Problem: Die aktuelle Erkennung basiert auf einem statischen Schwellenwert, was bei großen Entfernungen problematisch ist.
+Lösung:
+
+-Dynamische Spitzenwerterkennung, die sich an Signalveränderungen anpasst.
+-Mustererkennungsalgorithmen (z. B. Korrelation mit einem Pfeifenmuster), um Fehlalarme zu vermeiden.
+
+4.4.3. Lösungen auf Basis der algorithmischen Optimierung
+4.4.3.1. Datenfusion mehrerer Roboter (Optimierte Triangulation)
+Problem: Ein einzelner Roboter erkennt das Signal möglicherweise ungenau.
+Lösung:
+
+Triangulation durch mehrere Roboter verbessern und ihre Signale fusionieren, um die Position der Pfeife schneller zu bestimmen.
+Dies erhöht die Genauigkeit und Zuverlässigkeit der Erkennung.
+4.4.3.2. Einsatz von Künstlicher Intelligenz (Machine Learning)
+Problem: Variationen im Pfeifenton und Umgebungsgeräusche erschweren die Erkennung.
+Lösung:
+
+Trainieren eines neuronalen Netzwerks oder eines Klassifikators (SVM, Random Forest) mit Aufnahmen von Pfeifen, um die Erkennungsleistung zu verbessern.
+Ein vortrainiertes Modell kann lernen, das Pfeifensignal auch unter schwierigen Bedingungen (Stadiongeräusche, Hall-Effekte) zu erkennen.
+
+4.4.4. Lösungen auf Basis der Positionsoptimierung der Roboter
+
+4.4.4.1. Optimale Platzierung der Roboter auf dem Spielfeld
+
+Problem: Einige Roboter sind zu weit entfernt und erfassen das Pfeifensignal schlecht.
+Lösung:
+
+Strategische Zonen definieren, in denen sich die Roboter positionieren sollten, basierend auf der wahrscheinlichen Position des Schiedsrichters.
+Dynamische Anpassung der Roboterformation je nach Qualität des erkannten Audiosignals.
+
+ Zusammenfassung der Verbesserungsvorschläge
+Problem |                           Vorgeschlagene Lösung |                               Verwendete Technologie
+                                                                                       
+Dämpfung des Signals mit 
+zunehmender Entfernung |            Einsatz von Richtmikrofonen und Mikrofonarrays        Beamforming, hochempfindliche Sensoren
+Störgeräusche und Interferenzen     Adaptives Filtern, Rauschunterdrückung                Digitale Filterung, KI
+Verzögerte Erkennung                Fusion der Signale mehrerer Roboter                   Optimierte Triangulation
+Unsichere Pfeifenerkennung          Machine Learning zur Klassifikation der Töne          Neuronale Netze, SVM
+Schlechte Signalaufnahme            Strategische Platzierung der Roboter |                Dynamische Positionierung
+je nach Position  | 
 
