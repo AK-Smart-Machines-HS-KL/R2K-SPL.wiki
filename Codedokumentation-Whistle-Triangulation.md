@@ -76,7 +76,57 @@ d) Visualisierung und Vergleich der Signale
 Die Signale wurden überlagert und in Zeit-Amplituden-Diagrammen analysiert, um die Kurven von BIGMAMA und DIKDIK zu vergleichen.
 Die Entwicklung der Amplitude wurde in Abhängigkeit von der Entfernung betrachtet, um die Schalldämpfung gemäß dem quadratischen Abstandsgesetz zu validieren.
 
+Konkrete Analyse der Ergebnisse –
 
+ Erster Teil: Untersuchung der Schalldämpfung in Abhängigkeit von der Entfernung
+
+1. Zielsetzung
+
+Das Ziel dieses ersten Teils ist es, zu untersuchen, wie sich die Amplitude und Frequenz des Audiosignals in Abhängigkeit von der Entfernung zwischen der Schallquelle (Pfeife) und dem aufnehmenden Roboter verändern.
+
+2. Beobachtungen aus den Grafiken
+
+2.1. Abnahme der Amplitude mit der Entfernung
+In den zuvor gezeigten Grafiken ist deutlich zu erkennen, dass die Signalintensität mit zunehmender Entfernung zwischen der Quelle und dem Roboter abnimmt.
+Diese Dämpfung folgt näherungsweise dem quadratischen Abstandsgesetz:
+
+A=1/d*2 
+wobei 
+
+A die Amplitude und 
+d die Entfernung ist.
+Vergleich zwischen 50 cm und 500 cm:
+Bei 50 cm ist die Amplitude deutlich höher als bei 500 cm.
+Bei größeren Entfernungen nimmt das Grundrauschen zu, was die Signalverarbeitung erschwert.
+
+2.2. Zeitverzögerung der Spitzenwerte in Abhängigkeit von der Entfernung
+In den Grafiken der Audiohüllkurven erscheinen die charakteristischen Spitzen zu unterschiedlichen Zeitpunkten, abhängig von der Entfernung.
+Je weiter der Roboter von der Quelle entfernt ist, desto länger braucht das Signal, um ihn zu erreichen.
+Dies entspricht der Gleichung für die Schallausbreitung:
+Δ𝑡=𝑑/𝑣
+wobei 
+v=343m/s die Schallgeschwindigkeit ist.
+Durch das Plotten der Spitzenpositionen in Abhängigkeit von der Entfernung kann experimentell die Schallgeschwindigkeit überprüft werden.
+2.3. Frequenzabhängige Dämpfung
+Neben der allgemeinen Amplitude ist zu beobachten, dass höhere Frequenzen stärker gedämpft werden als tiefere Frequenzen.
+Dies liegt an der akustischen Absorption der Luft, die bei hohen Frequenzen stärker wirkt.
+Dies kann erklären, warum das Signal mit zunehmender Entfernung gedämpfter klingt und hauptsächlich tieffrequente Komponenten enthält.
+3. Interpretation der Ergebnisse
+Die Beobachtungen bestätigen mehrere gut bekannte physikalische Phänomene:
+
+Die Abnahme der Amplitude mit der Entfernung entspricht dem theoretischen Modell.
+Die Zeitverzögerung des Signals ist proportional zur zurückgelegten Strecke der Schallwelle.
+Die Dämpfung der hohen Frequenzen ist deutlich sichtbar und kann die Erkennung des Signals über große Entfernungen erschweren.
+Die Ergebnisse stimmen mit der Theorie der Schallausbreitung in der Luft überein, sodass die Messungen die theoretischen Modelle experimentell bestätigen.
+4. Grenzen und Verbesserungsmöglichkeiten
+Sehr große Entfernungen (450 cm – 500 cm):
+Das Signal wird sehr schwach und ist schwer zu analysieren.
+Reflexionen an den Wänden:
+Diese können die Messungen durch parasitäre Interferenzen beeinflussen.
+Möglichkeit einer detaillierteren Spektralanalyse (FFT):
+Eine Fourier-Transformation (FFT) könnte helfen, die Frequenzabhängigkeit der Dämpfung genauer zu quantifizieren.
+##  Zwischenfazit
+Die Analyse der Grafiken zeigt, dass die Amplitudendämpfung mit der Entfernung dem quadratischen Abstandsgesetz folgt und dass hohe Frequenzen durch die Luft stärker absorbiert werden. Diese Ergebnisse entsprechen den theoretischen Erwartungen und helfen, die Herausforderungen bei der Pfeifenerkennung über große Distanzen besser zu verstehen.
 
 
 
