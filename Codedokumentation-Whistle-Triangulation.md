@@ -214,7 +214,9 @@ Die vorherige Analyse hat mehrere problem bei der Erfassung des Schiedsrichterpf
 Das Ziel besteht darin, zu finden, damit die Roboter das Pfeifen unabhängig von ihrer Position auf dem Spielfeld schnell und präzise erkennen können. 
 
 4.4.1. Lösungen auf Basis der Hardware-Verbesserung
+
 4.4.1.1. Einsatz von Richtmikrofonen oder Mikrofonarrays
+
 Problem: Die aktuellen Mikrofone erfassen Umgebungsgeräusche, was zu störenden Nebengeräuschen führt.
 Lösung:
 
@@ -223,23 +225,45 @@ Lösung:
 -Implementierung eines Mikrofonarrays:
    .Mehrere strategisch platzierte Mikrofone pro Roboter ermöglichen die Aufnahme aus verschiedenen Richtungen.
    .Beamforming-Technologie kann eingesetzt werden, um das Nutzsignal zu verstärken und Störgeräusche zu reduzieren.
+
+Welche Lösung ist besser für die Roboter NAO?
+Eigenschaft                          | Richtmikrofon                          | Mikrofonarray
+Rauschunterdrückung                  | Gut, aber nur aus einer Richtung       | Sehr gut, da mehrere Richtungen verarbeitet werden
+Flexibilität der Richtungserkennung  | Gering (muss genau ausgerichtet sein)  | Hoch (kann Schallquelle lokalisieren)
+Einsatz bei Hintergrundgeräuschen    | Gut                                    | Sehr gut
+Eignung für Triangulation            | Nicht optimal                          | Optimal
+Komplexität der Verarbeitung         | Gering                                 | Hoch
+Kosten/Aufwand                       | Niedrig                                | Höher
+
+➡ Wenn der Schiedsrichter immer in einer bestimmten Richtung ist (z. B. in einer festen Position), dann reicht ein Richtmikrofon.
+➡ Wenn sich der Schiedsrichter bewegt und die Roboter aus mehreren Winkeln den Schall aufnehmen müssen, dann ist ein Mikrofonarray die bessere Lösung.
+
+
 4.4.1.2. Verbesserung der Aufnahmetechnik
+
  -Hochsensiblere Audiokapseln verwenden, um auch schwache Signale zuverlässig zu erfassen.
  -Vorschaltverstärker einsetzen, um das Signal-Rausch-Verhältnis zu verbessern.
+
 4.4.2. Lösungen auf Basis der Signalverarbeitung
+
 4.4.2.1. Adaptives Filtern und Rauschunterdrückung
+
 Problem: Das Pfeifensignal wird von Umgebungsgeräuschen überdeckt.
 Lösung:
 
 Dynamische Bandpassfilter einsetzen, um den relevanten Frequenzbereich des Pfeifens (~4 kHz – 6 kHz) zu isolieren.
 Adaptives Filtern mit Referenzgeräusch zur Unterdrückung von Hintergrundgeräuschen verwenden.
+
 4.4.2.2. Intelligente Signalverstärkung
+
 Problem: Auf große Distanz ist das Signal zu schwach, um zuverlässig erkannt zu werden.
 Lösung:
 
 Dynamische Normalisierung und Verstärkung des Signals basierend auf der geschätzten Entfernung.
 Automatische Mikrofonverstärkungsregelung zur Optimierung der Erfassung.
+
 4.4.2.3. Verbesserung der Spitzenwerterkennung (Peak Detection)
+
 Problem: Die aktuelle Erkennung basiert auf einem statischen Schwellenwert, was bei großen Entfernungen problematisch ist.
 Lösung:
 
@@ -247,15 +271,77 @@ Lösung:
 -Mustererkennungsalgorithmen (z. B. Korrelation mit einem Pfeifenmuster), um Fehlalarme zu vermeiden.
 
 4.4.3. Lösungen auf Basis der algorithmischen Optimierung
+
 4.4.3.1. Datenfusion mehrerer Roboter (Optimierte Triangulation)
+
 Problem: Ein einzelner Roboter erkennt das Signal möglicherweise ungenau.
 Lösung:
 
 Triangulation durch mehrere Roboter verbessern und ihre Signale fusionieren, um die Position der Pfeife schneller zu bestimmen.
 Dies erhöht die Genauigkeit und Zuverlässigkeit der Erkennung.
+
 4.4.3.2. Einsatz von Künstlicher Intelligenz (Machine Learning)
+
 Problem: Variationen im Pfeifenton und Umgebungsgeräusche erschweren die Erkennung.
 Lösung:
+## . Verbesserung der Signalfilterung
+
+Problem: Der aktuelle Algorithmus könnte zusätzliches Rauschen erfassen, das nicht vom Schiedsrichterpfeifen stammt.
+Lösung:
+Optimierung des Bandpassfilters, um sicherzustellen, dass nur Frequenzen zwischen 4 kHz und 6 kHz erfasst werden.
+Adaptive Filterung verwenden, z. B. Wiener-Filter oder LMS-Filter, um Hintergrundgeräusche in Echtzeit zu reduzieren.
+Signal-Rausch-Verhältnis (SNR) berechnen, um die Qualität des gefilterten Signals zu bewerten.
+
+ ## Mögliche Änderungen in deinem Code:
+
+Passe die Koeffizienten des Bandpassfilters (scipy.signal.butter() oder firwin) an.
+Implementiere einen Wiener-Filter mit scipy.signal.wiener().
+2. Verbesserung der Spitzenwert-Erkennung (Peak Detection)
+Problem: Der Algorithmus erkennt möglicherweise zu viele falsche Signale oder hat einen zu starren Schwellenwert.
+Lösung:
+Normierung des Signals vor der Erkennung, um das Signal unabhängig von der Lautstärke konsistent zu analysieren.
+Korrelation mit einem gespeicherten Pfeifenmuster, um nur echte Pfeifen zu erkennen (scipy.signal.correlate()).
+Adaptive Spitzenwerterkennung mit einem dynamischen Schwellenwert basierend auf dem Umgebungslärm.
+ ## Mögliche Änderungen in deinem Code:
+
+Füge eine Normierung des Signals hinzu (sklearn.preprocessing.normalize).
+Verwende eine Korrelation zur Mustererkennung (scipy.signal.correlate()).
+Passe find_peaks() so an, dass der Schwellenwert dynamisch berechnet wird.
+3. Optimierung der Triangulation mit mehreren Robotern
+Problem: Die Position des Pfeifensignals könnte präziser berechnet werden.
+Lösung:
+Verwendung eines Regressionsalgorithmus, um die Lokalisierung zu optimieren.
+Kalman-Filter implementieren, um verrauschte Zeitdifferenzen zu glätten.
+Interpolation der Ankunftszeiten (TDOA), um Messfehler zu reduzieren.
+## Mögliche Änderungen in deinem Code:
+
+Implementiere einen Kalman-Filter (filterpy.KalmanFilter).
+Nutze lineare Regression für TDOA-Daten (numpy.linalg.lstsq()).
+Überprüfe, ob die Berechnung in Echtzeit optimiert ist.
+
+4. Optimierung der Rechengeschwindigkeit
+
+Problem: Die Signalverarbeitung kann auf einigen Robotern langsam sein.
+Lösung:
+Parallele Verarbeitung mit multiprocessing, um mehrere Signale gleichzeitig zu analysieren.
+Berechnungen mit GPU optimieren, z. B. mit numba.
+Effizientere Algorithmen für FFT und Korrelation verwenden (scipy.fft statt numpy.fft).
+## Mögliche Änderungen in deinem Code:
+
+Füge @jit(nopython=True) von numba zu rechenintensiven Funktionen hinzu.
+Nutze multiprocessing, um mehrere Audiodateien parallel zu verarbeiten.
+
+5. Verbesserung der Pfeifenerkennung mit Machine Learning
+
+Problem: Dein Algorithmus könnte das Pfeifen besser von anderen Geräuschen unterscheiden.
+Lösung:
+Trainieren eines SVM- oder CNN-Modells, um Pfeifensignale von Störgeräuschen zu trennen.
+Erstellung einer Datenbank mit Pfeifenaufnahmen und Anwendung eines RandomForestClassifier.
+Verwendung eines CNN oder LSTM, um Pfeifen auf Spektrogrammen zu analysieren.
+##  Mögliche Änderungen in deinem Code:
+
+Implementiere einen SVM-Klassifikator mit sklearn.SVM.
+Trainiere ein CNN-Modell mit TensorFlow/Keras, um Pfeifenmuster zu erkennen.
 
 Trainieren eines neuronalen Netzwerks oder eines Klassifikators (SVM, Random Forest) mit Aufnahmen von Pfeifen, um die Erkennungsleistung zu verbessern.
 Ein vortrainiertes Modell kann lernen, das Pfeifensignal auch unter schwierigen Bedingungen (Stadiongeräusche, Hall-Effekte) zu erkennen.
