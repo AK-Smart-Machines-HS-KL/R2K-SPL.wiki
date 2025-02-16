@@ -128,6 +128,54 @@ Eine Fourier-Transformation (FFT) könnte helfen, die Frequenzabhängigkeit der 
 ##  Zwischenfazit
 Die Analyse der Grafiken zeigt, dass die Amplitudendämpfung mit der Entfernung dem quadratischen Abstandsgesetz folgt und dass hohe Frequenzen durch die Luft stärker absorbiert werden. Diese Ergebnisse entsprechen den theoretischen Erwartungen und helfen, die Herausforderungen bei der Pfeifenerkennung über große Distanzen besser zu verstehen.
 
+Konkrete Analyse der Ergebnisse
+ – Zweiter Teil: Anwendung der Triangulationsmethode mit DIKDIK und BIGMAMA
+1. Zielsetzung
+Das Ziel dieses zweiten Teils ist es, die Triangulationsmethode zu verwenden, um die Position der Schallquelle (Pfeife des Schiedsrichters) mithilfe von zwei Robotern (DIKDIK und BIGMAMA) zu bestimmen.
+Dabei wird die Differenz der Ankunftszeiten (Time Difference of Arrival – TDOA) analysiert, um die Richtung des Signals und damit die Position der Quelle zu berechnen.
+
+2. Beobachtungen aus den Grafiken
+2.1. Zeitliche Verschiebung der Signale zwischen BIGMAMA und DIKDIK
+In den überlagerten Audiosignalen von BIGMAMA (blau) und DIKDIK (rot) ist eine zeitliche Verschiebung der Spitzen erkennbar.
+Diese Verzögerung zeigt, dass der Schall die beiden Roboter zu unterschiedlichen Zeiten erreicht.
+Je nach Position der Schallquelle tritt das Signal zuerst bei einem Roboter und dann bei dem anderen auf.
+2.2. Berechnung der Zeitdifferenz (Δt)
+Die Zeitdifferenz Δt zwischen den Spitzenwerten wird aus den Graphen extrahiert.
+Diese Differenz entspricht der Gleichung:
+Δ𝑡=𝑑/𝑣
+​
+ 
+wobei 
+𝑑
+d der Abstand zwischen den Robotern ist und
+v=343m/s die Schallgeschwindigkeit ist.
+Durch die Messung von 
+Δt können wir berechnen, aus welcher Richtung das Signal kommt.
+2.3. Lokalisierung der Schallquelle durch Triangulation
+Mithilfe der bekannten Positionen von BIGMAMA und DIKDIK und der gemessenen Zeitdifferenz kann die Richtung der Schallquelle bestimmt werden.
+Die Schallquelle liegt auf einer Hyperbel, die durch die beiden Roboter bestimmt wird.
+Die tatsächliche Position kann durch die Kreuzung mehrerer solcher Hyperbeln (falls mehr als zwei Roboter beteiligt sind) genauer berechnet werden.
+3. Interpretation der Ergebnisse
+Die gemessene Zeitverschiebung stimmt mit der Schallgeschwindigkeit überein, was zeigt, dass die Methode zur Positionsbestimmung funktioniert.
+Die Genauigkeit hängt von der Distanz zwischen den Robotern ab:
+Wenn die Roboter zu nah beieinander stehen, ist die Zeitdifferenz sehr klein und schwer messbar.
+Bei zu großer Entfernung können Reflexionen und Interferenzen die Messung stören.
+Fehlermöglichkeiten:
+Hintergrundgeräusche können die Signaldetektion beeinflussen.
+Reflexionen an Wänden oder Objekten können falsche Ankunftszeiten erzeugen.
+4. Verbesserungsmöglichkeiten für genauere Triangulation
+4.1. Erweiterung des Mikrofonnetzwerks
+Zusätzliche Roboter oder mehrere Mikrofone pro Roboter können helfen, die Positionsbestimmung zu verbessern.
+Eine Mikrofon-Array-Technik (Beamforming) könnte den Signalempfang gezielter auf die Schallquelle richten.
+4.2. Präzisere Detektion der Signalspitzen
+Durch adaptive Algorithmen zur Spitzenfindung kann die Genauigkeit der Zeitdifferenzmessung verbessert werden.
+Ein Machine-Learning-Ansatz könnte helfen, das Siffletsignal aus Störgeräuschen zu extrahieren.
+4.3. Kombination mit anderen Sensoren
+Falls möglich, könnte die Schallortung mit einer optischen Erkennung des Schiedsrichters kombiniert werden (z. B. Kameraerkennung).
+Zwischenfazit
+Die Triangulationsmethode mit BIGMAMA und DIKDIK hat gezeigt, dass die Schallquelle anhand der Zeitdifferenz der Ankunftszeiten bestimmt werden kann.
+Die Ergebnisse stimmen mit der Theorie überein, jedoch gibt es einige Herausforderungen wie Messfehler, Reflexionen und Störgeräusche.
+
 
 
 
