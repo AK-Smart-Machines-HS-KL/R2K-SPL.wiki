@@ -146,8 +146,7 @@ Diese Differenz entspricht der Gleichung:
 ​
  
 wobei 
-𝑑
-d der Abstand zwischen den Robotern ist und
+𝑑 der Abstand zwischen den Robotern ist und
 v=343m/s die Schallgeschwindigkeit ist.
 Durch die Messung von 
 Δt können wir berechnen, aus welcher Richtung das Signal kommt.
