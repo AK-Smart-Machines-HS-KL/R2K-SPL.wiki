@@ -32,17 +32,51 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
 
  3.1 Erforderliches Material:
  #. Ein Lautsprecher, der einen konstanten Ton erzeugt (z. B. einen Schiedsrichterpfiff bei 1000 Hz).
- #. Ein Mikrofon in ROBOT NAO, das mit einem Aufnahmesystem verbunden ist.
- #. Ein kontrollierter#  Raum (ruhige Umgebung oder standardisiertes Spielfeld).
- #. Ein Computer oder Mikrocontroller, um die Daten aufzuzeichnen und zu analysieren.
+ #. Ein NAO-Roboter mit integrierten Mikrofonen.
+ #. Eine kontrollierte Umgebung, um Störungen und Interferenzen zu minimieren.
+ #. Ein Computer, um die von den NAO-Robotern erfassten Daten aufzuzeichnen und zu analysieren.
+
 2.2 Experimentelles Protokoll:
-Platzierung des Lautsprechers an einer festen, bekannten Position.
-Platzierung des Mikrofons in verschiedenen vordefinierten Entfernungen (z. B. 50Cm,100Cm 150CM 2 m, 3 m usw.).
-Erzeugung des Tons (Schiedsrichterpfiff) und Aufzeichnung der Signale in jeder Entfernung.
-Messung der Parameter:
-Amplitude des Signals (Intensitätsabnahme mit der Entfernung).
-Mögliche Verzerrungen oder Frequenzveränderungen.
-Mehrfache Wiederholung der Messungen, um einen zuverlässigen Mittelwert zu erhalten
+  1.Platzierung des NAO-Roboters in verschiedenen vordefinierten Entfernungen zum Lautsprecher (z. B.z. B. 50Cm,100Cm 150CM 2 m, 3 m usw.).
+  2.Erzeugung des Schiedsrichterpfiffs durch den Lautsprecher.
+  3.Aufzeichnung der Audiodaten durch den NAO-Roboter:
+    ### Messung der Amplitude des empfangenen Tons.
+    ### Analyse der Frequenz des Signals, um mögliche Verzerrungen durch die Entfernung zu erkennen.
+  4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern.
+
+4. Werkzeuge und Methoden zur Datenanalyse
+4.1. Verwendete Softwaretools
+Zur Verarbeitung und Analyse der Audiosignale wurden verschiedene Tools eingesetzt:
+
+Python mit folgenden Bibliotheken:
+
+numpy: Für numerische Berechnungen und Datenverarbeitung.
+matplotlib: Zur Visualisierung der Signale in Diagrammen.
+scipy.signal: Zur Signalanalyse (Filterung, Spitzenwertdetektion, Fourier-Transformation).
+librosa: Zur Verarbeitung von Audiodateien und Extraktion von Merkmalen.
+pandas: Zur Organisation der Daten und Durchführung statistischer Analysen.
+Zusätzliche Software:
+
+Audacity: Zur Visualisierung und Überprüfung der aufgezeichneten Audiosignale.
+MATLAB (optional): Zur Modellierung von Filtern und Berechnung der TDOA (Time Difference of Arrival).
+4.2. Methoden zur Analyse der Audiosignale
+a) Extraktion der Signalhüllkurve
+Die Amplitude des Signals wurde durch eine Signalhüllkurve analysiert, die durch Tiefpassfilterung gewonnen wurde.
+Dadurch konnte die Dämpfung der Amplitude mit zunehmender Entfernung besser sichtbar gemacht werden.
+b) Spitzenwertdetektion
+Die Hauptspitzen der Signale wurden mit scipy.signal.find_peaks() identifiziert.
+Diese Methode ermöglichte es, den exakten Zeitpunkt der Pfeifenerkennung durch jeden Roboter zu bestimmen.
+c) Analyse der Zeitverzögerung (Δt)
+Die Differenz der Ankunftszeiten (Δ𝑡) zwischen BIGMAMA und DIKDIK wurde anhand der erkannten Spitzen berechnet.
+Diese Werte wurden genutzt, um die Position der Schallquelle zu bestimmen.
+d) Visualisierung und Vergleich der Signale
+Die Signale wurden überlagert und in Zeit-Amplituden-Diagrammen analysiert, um die Kurven von BIGMAMA und DIKDIK zu vergleichen.
+Die Entwicklung der Amplitude wurde in Abhängigkeit von der Entfernung betrachtet, um die Schalldämpfung gemäß dem quadratischen Abstandsgesetz zu validieren.
+
+
+
+
+
 https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/pull/47
 https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/issues/48
 
