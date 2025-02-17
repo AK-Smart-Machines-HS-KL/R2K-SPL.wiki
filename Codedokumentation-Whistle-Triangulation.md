@@ -44,8 +44,10 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
     ### Analyse der Frequenz des Signals, um mögliche Verzerrungen durch die Entfernung zu erkennen.
   4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern.
 
-https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/pull/47
-https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/issues/48
+
+
+![ROBOTER auf den fussball feld](https://github.com/user-attachments/assets/7d570064-41d1-4980-9a01-58d596d0c3be)
+
 
 4. Werkzeuge und Methoden zur Datenanalyse
 4.1. Verwendete Softwaretools
