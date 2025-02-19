@@ -1,8 +1,8 @@
 # (WIP) Codedokumentation: Armkontrolle Pointing & Gestures
 
-**Datum:** 16.01.25  
+**Datum:** 19.02.25  
 **Autor:** jobr1005@stud.hs-kl.de  
-**Version:** V11  
+**Version:** V12 
 
 ---
 <table>
@@ -133,3 +133,83 @@ Außerdem kann die Karte erst nach Ablauf eines definierten Cooldowns erneut akt
     return isActive && (timeSinceLastStart < maxRuntime || timeSinceLastStart >
     maxRuntime + cooldown);
     ```
+
+---
+
+## In-Field-Kalibrierungsstruktur
+
+Zur Implementierung einer grundlegenden Kalibrierungsstruktur wurde die [PointingCalibrationCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCalibrationCard.cpp) hinzugefügt. Diese Karte eignet sich insbesondere für das Verständnis verschiedener [Skills](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) sowie von Zustandsautomaten. Zudem ermöglicht sie ein besseres Verständnis der SayTasks.
+
+<table>
+  <tr>
+    <td>
+
+## Kopf-Sensortasten
+
+Die Nao-Roboter verfügen über drei Sensortasten auf dem Kopf:
+* **theEnhancedKeyStates.hitStreak[KeyStates::headRear]**
+* **theEnhancedKeyStates.hitStreak[KeyStates::headMiddle]**
+* **theEnhancedKeyStates.hitStreak[KeyStates::headFront]**
+
+Diese Sensortasten ermöglichen eine einfache Interaktion mit den Robotern und können beispielsweise zum Triggern der [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) verwendet werden. Die Tasten sind in **HeadFront**, **HeadMiddle** und **HeadRear** unterteilt.
+
+Wenn eine Berührung erkannt wird, leuchtet der weiße Ring auf und signalisiert diese. Zudem ist es möglich, Mehrfachberührungen auszulesen, beispielsweise:
+
+if (theEnhancedKeyStates.hitStreak[KeyStates::headRear] == 3)
+    </td>
+    <td>
+<img src="https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/HeadButton.png" 
+style="width: 200px;">
+    </td>
+  </tr>
+</table>
+
+## Umsetzung und Ablauf
+
+In der aktuellen Implementierung wird die headRear-Taste genutzt. Es wäre jedoch problemlos möglich, andere Sensortasten zu verwenden oder dem Nao durch zwei verschiedene Tasten den Erfolg bzw. Misserfolg einer Aktion mitzuteilen.
+
+Die Karte basiert auf der Annahme, dass der Nao die geforderten Aktionen korrekt ausführt. Ein mögliches Ziel zukünftiger Projekte könnte darin bestehen, eine eigentliche Kalibrierung zu implementieren. Dies könnte beispielsweise die Erkennung fehlerhafter Zeigepositionen, falscher Standorte oder eine fehlerhafte Ballerkennung umfassen.
+
+## Ablauf der PointingCalibrationCard
+
+Die Karte wird durch eine Berührung der hinteren Sensortaste (headRear) gestartet. Sie umfasst insgesamt drei Zustände (States), die direkt durch mehrmaliges Drücken der Taste gewechselt werden können. Der Nao gibt über SayTasks an, in welchem Zustand er sich befindet. Der Wechsel zum nächsten Zustand ist jederzeit möglich.
+
+1. State 1:
+
+* Der Nao begibt sich in seine Ausgangsposition (DefaultPose) und zeigt auf den Mittelpunkt.
+
+2. State 2:
+
+* Der Nao bewegt sich zum Mittelpunkt und zeigt auf den Ball. Der Ball muss sich im Sichtfeld des Roboters befinden, da er ihn sonst nicht erkennen kann.
+
+* Da der Ball nur innerhalb des Sicht- und Zeigebereichs liegen kann, wurde auf eine zusätzliche Implementierung, wie sie in der [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) existiert, verzichtet.
+
+* Falls der Ball auch außerhalb des Sichtfeldes erkannt werden soll, müsste eine aktive Ballsuche implementiert werden (z. B. durch Drehung um die eigene Achse oder durch Bewegung auf dem Spielfeld).
+
+3. State 3:
+
+* Der Nao bewegt sich zum Ball und zeigt auf den rechten Torpfosten.
+
+* Dabei darf er nicht direkt auf die exakte Ballkoordinate zulaufen, da er den Ball sonst wegkicken würde und ihm hinterherlaufen müsste, wodurch er nie am Ziel ankommen würde.
+
+* Um dies zu vermeiden, wurde eine Schleife implementiert, die den thePointAtSkill-Befehl erst aufruft, wenn der Nao sich in ausreichender Nähe zum Ball befindet.
+
+## Erweiterbarkeit
+
+Es ist möglich, neue oder alternative Zustände (States) zu implementieren. Der Zustandsautomat speichert den aktuellen Zustand, sodass durch eine einfache Berührung der Sensortaste in den nächsten Zustand gewechselt werden kann.
+
+Die Variable isActive ist essenziell, damit der Nao kontinuierlich in der Karte bleibt. Sobald isActive == true gesetzt ist, wird die Karte solange ausgeführt, bis nach der Beendigung aller Zustände isActive auf false gesetzt wird. Dadurch kann die Karte nach jedem Ablauf erneut getriggert werden.
+
+
+## SayTasks und Konsolenausgaben
+
+* Wird ein SayTask in einer Transition gesetzt, erfolgt die Sprachausgabe nur einmal beim Zustandsübergang.
+
+* Wird ein SayTask in der Action-Funktion platziert, wird dieser kontinuierlich in einer Schleife ausgeführt, da die SayTasks in einer LiFo-Datenstruktur gespeichert werden und pro Frame erneut aufgerufen werden.
+
+* Falls eine zusätzliche Konsolenausgabe gewünscht ist, kann dies über OUTPUT_TEXT erfolgen:
+
+```cpp
+SystemCall::say("Calibration card completed");
+OUTPUT_TEXT("Calibration card completed");
+```
