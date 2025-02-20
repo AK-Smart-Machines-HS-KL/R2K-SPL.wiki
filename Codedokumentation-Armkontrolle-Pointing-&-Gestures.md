@@ -1,8 +1,8 @@
 # (WIP) Codedokumentation: Armkontrolle Pointing & Gestures
 
-**Datum:** 19.02.25  
+**Datum:** 20.02.25  
 **Autor:** jobr1005@stud.hs-kl.de  
-**Version:** V12 
+**Version:** V13 
 
 ---
 <table>
@@ -138,7 +138,21 @@ Außerdem kann die Karte erst nach Ablauf eines definierten Cooldowns erneut akt
 
 ## In-Field-Kalibrierungsstruktur
 
-Zur Implementierung einer grundlegenden Kalibrierungsstruktur wurde die [PointingCalibrationCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCalibrationCard.cpp) hinzugefügt. Diese Karte eignet sich insbesondere für das Verständnis verschiedener [Skills](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) sowie von Zustandsautomaten. Zudem ermöglicht sie ein besseres Verständnis der **`SayTasks`**.
+Zur Implementierung einer grundlegenden Kalibrierungsstruktur wurde die [PointingCalibrationCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCalibrationCard.cpp) entwickelt. Diese Karte eignet sich insbesondere zum Untersuchen und Optimieren verschiedener [Skills](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) und erleichtert deren Verständnis. Zusätzlich kann die Karte zur Validierung der Kameraerkennung sowie des Weltmodells eingesetzt werden. Der integrierte Zustandsautomat macht die Karte zudem für eine Vielzahl weiterer Anwendungen nutzbar. Zudem ermöglicht die Karte ein besseres verändniss zur Nutzung der **`SayTasks`**.
+Also wer eine erweiterbare Ablaufsteuerung für einen Nao sucht ist hier genau richtig.
+
+## Technische Umsetzung
+
+In der aktuellen Implementierung wird die hintere Sensortaste **`headRear`** zur Steuerung verwendet. 
+Alternativ wäre es einfach möglich, andere Sensortasten zu nutzen. Aber auch dem Roboter über zwei verschiedene Tasten Rückmeldungen zum Erfolg bzw. Misserfolg einer Aktion zu geben.
+
+Die Kalibrierungskarte basiert auf der Annahme, dass der Nao die vorgegebenen Aufgaben korrekt ausführt. Ein zukünftiges Ziel könnte die Implementierung von Mechanismen zur Fehlererkennung und -behebung sein. Dadurch könnten unter anderem folgende Dinge kalibriert und optimiert werden:
+
+- **`Zeigeposition:`** Minimierung von Abweichungen durch Optimierung der Zielgenauigkeit.
+- **`Standortwahl:`** Verbesserung der Positionsbestimmung für präzisere Orientierung.
+- **`Ball- und Objekterkennung:`** Optimierungen zur korrekten Identifikation des Balls sowie zur zuverlässigen Erkennung von Feldlinien.
+
+Durch eine solche Erweiterung ließe sich das Weltmodell der Naos weiter verbessern und an veränderte Umgebungsbedingungen, wie z. B. unterschiedliche Lichtverhältnisse, anpassen.
 
 <table>
   <tr>
@@ -164,11 +178,11 @@ style="width: 200px;">
   </tr>
 </table>
 
-## Umsetzung und Ablauf
+Da die Sensortasten des Naos im Simulator nicht direkt getestet werden können, besteht die Möglichkeit, die entsprechenden **`if`**-Bedingungen manuell auf **`true`** zu setzen. Auf diese Weise können die jeweiligen Tasks gezielt ausgelöst und im Simulator getestet werden.
 
-In der aktuellen Implementierung wird die **`headRear`**-Taste genutzt. Es wäre jedoch problemlos möglich, andere Sensortasten zu verwenden oder dem Nao durch zwei verschiedene Tasten den Erfolg bzw. Misserfolg einer Aktion mitzuteilen.
+Diese Vorgehensweise erleichtert den Entwicklungsprozess erheblich, da nicht jede Codeänderung unmittelbar auf den physischen Roboter übertragen und getestet werden muss. Stattdessen kann die grundlegende Funktionalität zunächst im Simulator verifiziert und optimiert werden, bevor eine Validierung auf dem realen Nao erfolgt.
 
-Die Karte basiert auf der Annahme, dass der Nao die geforderten Aktionen korrekt ausführt. Ein mögliches Ziel zukünftiger Projekte könnte darin bestehen, die eigentliche Kalibrierung zu implementieren. Dies könnte beispielsweise die Erkennung einer fehlerhaften Zeigeposition, eines falschen Standortes oder einer fehlerhaften Ballerkennung umfassen.
+---
 
 ## Ablauf der PointingCalibrationCard
 
@@ -194,16 +208,22 @@ Die Karte wird durch eine Berührung der hinteren Sensortaste **`headRear`** ges
 
     - Um dies zu vermeiden, wurde eine Schleife implementiert, die den **`thePointAtSkill`** erst aufruft, wenn der Nao sich in ausreichender Nähe zum Ball befindet.
 
+# Video hier einfügen (kommt noch)
+
 
 ## SayTasks und Konsolenausgaben
 
+Die Verwendung von **`SayTask`** ermöglicht es gezielte Sprachausgaben zu tätigen. Dabei ist die Platzierung innerhalb des Codes entscheidend für die Art und weiße der Ausgabe.
+
 * Wird ein **`SayTask`** in einer Transition gesetzt, erfolgt die Sprachausgabe nur einmal beim Zustandsübergang.
 
-* Wird ein **`SayTask`** im Action-Teil platziert, wird dieser kontinuierlich in einer Schleife aufgerufen, da die **`SayTasks`** in einer LiFo-Datenstruktur gespeichert werden und pro Frame einmal aufgerufen werden. Dies kann nicht das Ziel sein, so schnell kann der Nao nicht sprechen. Somit erfolgt die Ausgabe sehr oft bzw. stark verzögert.
+* Wird ein **`SayTask`** hingegen im Action-Teil hinzugefügt, wird dieser kontinuierlich in einer Schleife aufgerufen. Da die **`SayTasks`** in einer Last-in-First-out (LiFo)-Datenstruktur gespeichert sind und pro Frame einmal aufgerufen werden, kann dies zu unerwünschtem Verhalten führen. Da der Nao nicht in der Lage ist, so schnell zu sprechen, führt diese Platzierung entweder zu einer stark verzögerten oder einer übermäßig häufigen Sprachausgabe.
 
-* Falls eine zusätzliche Konsolenausgabe gewünscht ist, kann dies über **`OUTPUT_TEXT`** erfolgen.
+### Zusätzliche Konsolenausgaben
 
-* Für diesen gillt das gleiche wie für den **`SayTask`**.
+* Falls eine zusätzliche textbasierte Ausgabe auf der Konsole gewünscht ist, kann dies über **`OUTPUT_TEXT`** erfolgen.
+
+* Die Logik von **`OUTPUT_TEXT`** entspricht der von **`SayTasks`**, d. h., muss die Platzierung wieder im Transitions teil erfolgen.
 
 ```cpp
 SystemCall::say("Calibration card completed");
@@ -213,6 +233,12 @@ OUTPUT_TEXT("Calibration card completed");
 
 ## Erweiterbarkeit
 
-Es ist möglich, neue oder alternative Zustände **`States`** zu implementieren. Der Zustandsautomat speichert den aktuellen Zustand, sodass durch eine einfache Berührung der Sensortaste in den nächsten Zustand gewechselt werden kann.
+Durch die Verwendung der [PointingCalibrationCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCalibrationCard.cpp) können neue oder alternative Zustände **`states`** einfach implementiert werden. Der Zustandsautomat speichert den aktuellen Zustand, sodass durch eine einfache Berührung der Sensortaste ein Wechsel in einen anderen Zustand erfolgen kann. Dies gewährleistet eine intuitive und erweiterbare Steuerung.
 
-Die Variable **`isActive`** ist essenziell, damit der Nao dauerhaft in der Karte bleibt. Sobald **`isActive == true`** gesetzt ist, wird die Karte solange ausgeführt, bis nach der Beendigung aller Zustände **`isActive`** auf **`false`** gesetzt wird. Dadurch kann die Karte nach jedem Ablauf erneut getriggert werden.
+Eine wichtige Rolle spielt dabei die Variable **`isActive`**. Diese wird durch die Precondition auf **`true`** gesetzt. Erst nach Abschluss aller Zustände wird **`isActive`** auf **`false`** gesetzt, wodurch die Ausführung der Karte endet. Dadurch kann die Karte nach jedem vollständigen Ablauf erneut getriggert werden.
+
+Durch diese Erweiterungsmöglichkeiten lässt sich die bestehende Struktur gezielt an spezifische Anforderungen anpassen.
+Die aktuelle Implementierung soll einen guten Überblick über alle Möglichkeiten geben und kann nach Belieben angepasst werde
+
+
+---
