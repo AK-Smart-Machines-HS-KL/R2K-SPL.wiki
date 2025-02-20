@@ -37,6 +37,35 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
  #. Eine kontrollierte Umgebung, um Störungen und Interferenzen zu minimieren.
  #. Ein Computer, um die von den NAO-Robotern erfassten Daten aufzuzeichnen und zu analysieren.
 
+<table border="1">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/7d570064-41d1-4980-9a01-58d596d0c3be" alt="Graph 1" width="300">
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/680063c2-422c-46eb-8cd3-24107375a02a" alt="Graph 2" width="300">
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/6cc4b10e-41d2-40ce-b062-4c9e972b46d8" alt="Graph 3" width="300">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/63f3a0e5-d969-44d2-81c9-c0bbfdc694f8" alt="Graph 4" width="300">
+    </td>
+    <td colspan="2">
+      <img src="https://github.com/user-attachments/assets/60b58511-31fb-4462-ac7c-e103933d3fcd" alt="Graph 5" width="600">
+    </td>
+  </tr>
+</table>
+
+
+
+
+
+
+
+
 2.2 Experimentelles Protokoll:
   1.Platzierung des NAO-Roboters in verschiedenen vordefinierten Entfernungen zum Lautsprecher (z. B.z. B. 50Cm,100Cm 150CM 2 m, 3 m usw.).
   2.Erzeugung des Schiedsrichterpfiffs durch den Lautsprecher.
@@ -47,7 +76,7 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
 
 
 
-![ROBOTER auf den fussball feld](https://github.com/user-attachments/assets/7d570064-41d1-4980-9a01-58d596d0c3be)
+
 
 
 4. Werkzeuge und Methoden zur Datenanalyse
