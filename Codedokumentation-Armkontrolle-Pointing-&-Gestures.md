@@ -238,7 +238,7 @@ Durch die Verwendung der [PointingCalibrationCard](https://github.com/AK-Smart-M
 Eine wichtige Rolle spielt dabei die Variable **`isActive`**. Diese wird durch die Precondition auf **`true`** gesetzt. Erst nach Abschluss aller Zustände wird **`isActive`** auf **`false`** gesetzt, wodurch die Ausführung der Karte endet. Dadurch kann die Karte nach jedem vollständigen Ablauf erneut getriggert werden.
 
 Durch diese Erweiterungsmöglichkeiten lässt sich die bestehende Struktur gezielt an spezifische Anforderungen anpassen.
-Die aktuelle Implementierung soll einen guten Überblick über alle Möglichkeiten geben und kann nach Belieben angepasst werde
+Die aktuelle Implementierung soll einen guten Überblick über alle Möglichkeiten bieten und kann nach Belieben angepasst werden.
 
 
 ---
