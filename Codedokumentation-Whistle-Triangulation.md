@@ -191,6 +191,9 @@ Dabei wird die Differenz der Ankunftszeiten (Time Difference of Arrival – TDOA
        </td>
     <td>
 <img src="https://github.com/user-attachments/assets/33951e9d-3b5b-442a-8fcd-9ed37f29d5c4"  alt="Graph 9">
+
+ </tr>
+    <td>
 </table>
 
 
