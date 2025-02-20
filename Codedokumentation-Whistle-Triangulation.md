@@ -95,6 +95,37 @@ Das Ziel dieses ersten Teils ist es, zu untersuchen, wie sich die Amplitude und 
 
 2. Beobachtungen aus den Grafiken
 
+<table border="1">
+  <tr>
+    <td>
+<img src="https://github.com/user-attachments/assets/e63442cc-2b92-4932-bf06-dedf5aac1b06" alt="Graph 1">
+    </td>
+    <td>
+<img src="https://github.com/user-attachments/assets/c6b452c8-d694-4356-aefe-63af1f73a937" alt="Graph 2">
+    </td>
+  </tr>
+  <tr>
+    <td>
+<img src="https://github.com/user-attachments/assets/519adc34-33e4-4a61-8e3a-0aebb04a8808" alt="Graph 3">
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/50afe615-f8dc-41c2-bfa4-a19bf01078b3" alt="Graph 4">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/8c064e1b-c47e-4af6-ab0e-c3722d853a9b" alt="Graph 5">
+    </td>
+  </tr>
+</table>
+
+![Figure_1 nana](https://github.com/user-attachments/assets/e63442cc-2b92-4932-bf06-dedf5aac1b06)
+![Figure_3](https://github.com/user-attachments/assets/c6b452c8-d694-4356-aefe-63af1f73a937)
+![figure2](https://github.com/user-attachments/assets/519adc34-33e4-4a61-8e3a-0aebb04a8808)
+![F
+![f4](https://github.com/user-attachments/assets/50afe615-f8dc-41c2-bfa4-a19bf01078b3)
+igure5](https://github.com/user-attachments/assets/8c064e1b-c47e-4af6-ab0e-c3722d853a9b)
+
 2.1. Abnahme der Amplitude mit der Entfernung
 In den zuvor gezeigten Grafiken ist deutlich zu erkennen, dass die Signalintensität mit zunehmender Entfernung zwischen der Quelle und dem Roboter abnimmt.
 Diese Dämpfung folgt näherungsweise dem quadratischen Abstandsgesetz:
@@ -151,56 +182,48 @@ Das Ziel dieses zweiten Teils ist es, die Triangulationsmethode zu verwenden, um
 Dabei wird die Differenz der Ankunftszeiten (Time Difference of Arrival – TDOA) analysiert, um die Richtung des Signals und damit die Position der Quelle zu berechnen.
 
 2. Beobachtungen aus den Grafiken
-
-<table>
+<table border="1">
   <tr>
     <td>
-<img src="https://github.com/user-attachments/assets/58082b50-ffc8-4120-95e5-bc12911709d4" alt="Graph 1">
+      <img src="https://github.com/user-attachments/assets/58082b50-ffc8-4120-95e5-bc12911709d4" alt="Graph 1">
     </td>
-     <td>
-<img src="https://github.com/user-attachments/assets/ed3e83b0-afa7-4304-b4d8-efa9f5af445f" alt="Graph 2">
+    <td>
+      <img src="https://github.com/user-attachments/assets/ed3e83b0-afa7-4304-b4d8-efa9f5af445f" alt="Graph 2">
     </td>
   </tr>
   <tr>
     <td>
-<img src="https://github.com/user-attachments/assets/7594141e-ec7b-479f-bc2a-07a52d923f20" alt="Graph 3">
+      <img src="https://github.com/user-attachments/assets/7594141e-ec7b-479f-bc2a-07a52d923f20" alt="Graph 3">
     </td>
     <td>
-<img src="https://github.com/user-attachments/assets/b0db5211-fad5-4ad4-8d1c-cd1b15eea68c" alt="Graph 4">
+      <img src="https://github.com/user-attachments/assets/b0db5211-fad5-4ad4-8d1c-cd1b15eea68c" alt="Graph 4">
     </td>
   </tr>
-</tr>
-  </td>
-<img src="https://github.com/user-attachments/assets/2f72a6ee-58eb-4efa-960d-4f5e5f031ca7" alt="Graph 5">
-       </td>
+  <tr>
     <td>
-<img src="https://github.com/user-attachments/assets/b34969fa-8e81-4ca3-9c18-eaa836aa5440" alt="Graph 6">
-     </td>
-  </tr>
-</tr>
-  </td>
-<img src="https://github.com/user-attachments/assets/4ac211a7-4b97-499f-a251-e5706a999a7e" alt="Graph 7">
-      </td>
-    <td>
-<img src="https://github.com/user-attachments/assets/d911dac7-125a-4564-9b26-e2d7523c49bd" alt="Graph 8">
-      </td>
-   </tr>
- </tr>
+      <img src="https://github.com/user-attachments/assets/2f72a6ee-58eb-4efa-960d-4f5e5f031ca7" alt="Graph 5">
     </td>
-<img src="https://github.com/user-attachments/assets/7ac452b1-ddc0-4591-a4a3-e8643d1995e2" alt="Graph 9">
-       </td>
     <td>
-<img src="https://github.com/user-attachments/assets/33951e9d-3b5b-442a-8fcd-9ed37f29d5c4"  alt="Graph 9">
-
- </tr>
+      <img src="https://github.com/user-attachments/assets/b34969fa-8e81-4ca3-9c18-eaa836aa5440" alt="Graph 6">
+    </td>
+  </tr>
+  <tr>
     <td>
+      <img src="https://github.com/user-attachments/assets/4ac211a7-4b97-499f-a251-e5706a999a7e" alt="Graph 7">
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/d911dac7-125a-4564-9b26-e2d7523c49bd" alt="Graph 8">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/7ac452b1-ddc0-4591-a4a3-e8643d1995e2" alt="Graph 9">
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/33951e9d-3b5b-442a-8fcd-9ed37f29d5c4" alt="Graph 10">
+    </td>
+  </tr>
 </table>
-
-
-
-
-
-
 
 
 2.1. Zeitliche Verschiebung der Signale zwischen BIGMAMA und DIKDIK
