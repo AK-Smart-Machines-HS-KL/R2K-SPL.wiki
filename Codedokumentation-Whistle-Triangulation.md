@@ -1,3 +1,24 @@
+<table>
+  <tr>
+    <td>
+<img src="https://github.com/user-attachments/assets/7f695cb0-4f09-4ccf-a181-1706a2a6c96b" alt="Graph 1">
+    </td>
+    <td>
+<img src="https://github.com/user-attachments/assets/18dc3d89-1966-4f19-949a-c2c86dc21180" alt="Graph 2">
+    </td>
+  </tr>
+  <tr>
+    <td>
+<img src="https://github.com/user-attachments/assets/573f6012-5f3d-4134-a5da-64f3e64d0a76" alt="Graph 3">
+    </td>
+    <td>
+<img src="https://github.com/user-attachments/assets/5758e41c-3654-4481-adb5-a4a791382a45" alt="Graph 4">
+    </td>
+  </tr>
+</table>
+
+_Beispiel mehrere Graphen_
+
 
 1. Einleitung
  Das Ziel dieses Teils des Projekts ist es, die Entfernung einer Schallquelle zu bestimmen, indem die 
