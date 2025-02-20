@@ -2,7 +2,7 @@
 
 **Datum:** 20.02.25  
 **Autor:** jobr1005@stud.hs-kl.de  
-**Version:** V13 
+**Version:** V14 
 
 ---
 <table>
@@ -138,13 +138,13 @@ Außerdem kann die Karte erst nach Ablauf eines definierten Cooldowns erneut akt
 
 ## In-Field-Kalibrierungsstruktur
 
-Zur Implementierung einer grundlegenden Kalibrierungsstruktur wurde die [PointingCalibrationCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCalibrationCard.cpp) entwickelt. Diese Karte eignet sich insbesondere zum Untersuchen und Optimieren verschiedener [Skills](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) und erleichtert deren Verständnis. Zusätzlich kann die Karte zur Validierung der Kameraerkennung sowie des Weltmodells eingesetzt werden. Der integrierte Zustandsautomat macht die Karte zudem für eine Vielzahl weiterer Anwendungen nutzbar. Zudem ermöglicht die Karte ein besseres verändniss zur Nutzung der **`SayTasks`**.
-Also wer eine erweiterbare Ablaufsteuerung für einen Nao sucht ist hier genau richtig.
+Zur Implementierung einer grundlegenden Kalibrierungsstruktur wurde die [PointingCalibrationCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCalibrationCard.cpp) entwickelt. Diese Karte eignet sich insbesondere zum Untersuchen und Optimieren verschiedener [Skills](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/wiki/Skills-and-Cards#611-skills) und erleichtert deren Verständnis. Zusätzlich kann die Karte zur Validierung der Kameraerkennung sowie des Weltmodells eingesetzt werden. Der integrierte Zustandsautomat macht die Karte zudem für eine Vielzahl weiterer Anwendungen nutzbar. Zudem ermöglicht die Karte ein besseres Verändnis zur Nutzung der **`SayTasks`**.
+Also wer eine erweiterbare Ablaufsteuerung für einen Nao sucht, ist hier genau richtig.
 
 ## Technische Umsetzung
 
 In der aktuellen Implementierung wird die hintere Sensortaste **`headRear`** zur Steuerung verwendet. 
-Alternativ wäre es einfach möglich, andere Sensortasten zu nutzen. Aber auch dem Roboter über zwei verschiedene Tasten Rückmeldungen zum Erfolg bzw. Misserfolg einer Aktion zu geben.
+Alternativ wäre es einfach möglich, andere Sensortasten zu nutzen. Den Naos könnte aber auch über zwei verschiedene Tasten Rückmeldung über den Erfolg bzw. Misserfolg einer Aktion gegeben werden.
 
 Die Kalibrierungskarte basiert auf der Annahme, dass der Nao die vorgegebenen Aufgaben korrekt ausführt. Ein zukünftiges Ziel könnte die Implementierung von Mechanismen zur Fehlererkennung und -behebung sein. Dadurch könnten unter anderem folgende Dinge kalibriert und optimiert werden:
 
@@ -196,24 +196,24 @@ Die Karte wird durch eine Berührung der hinteren Sensortaste **`headRear`** ges
 
     - Der Nao bewegt sich zum Mittelpunkt und zeigt auf den Ball. Der Ball muss sich im Sichtfeld des Roboters befinden, da er ihn sonst nicht sehen kann.
 
-    - Da der Ball innerhalb des Sicht- und somit auch innerhalb Zeigebereichs liegen muss, wurde auf eine zusätzliche Implementierung, wie sie in der [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) existiert, verzichtet (Drehung zum Ball falls er auserhalb des Zeigebereiches liegt).
+    - Da der Ball innerhalb des Sicht- und somit auch innerhalb Zeigebereichs liegen muss, wurde auf eine zusätzliche Implementierung, wie sie in der [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) existiert, verzichtet (Drehung zum Ball falls er außerhalb des Zeigebereiches liegt).
 
-    - Falls der Ball auch außerhalb des Sichtfeldes erkannt werden soll, müsste eine aktive Ballsuche implementiert werden (z. B. durch Drehung um die eigene Achse oder das ablaufen von Kreisförmigen bewegungen auf dem Spielfeld).
+    - Falls der Ball auch außerhalb des Sichtfeldes erkannt werden soll, müsste eine aktive Ballsuche implementiert werden (z. B. durch Drehung um die eigene Achse oder das Ablaufen von kreisförmigen Bewegungen auf dem Spielfeld).
 
 3. **State 3:**
 
     - Der Nao bewegt sich zum Ball und zeigt auf den rechten Torpfosten.
 
-    - Dabei darf er sich nicht auf die exakte Ballkoordinate bewegen, da er den Ball sonst wegkicken würde und ihm hinterherlaufen müsste, wodurch er nie am Ziel ankommen würde.
+    - Dabei darf er sich nicht auf die exakte Ballkoordinate bewegen, da er den Ball sonst wegkicken und ihm hinterherlaufen müsste, wodurch er nie am Ziel ankommen würde.
 
     - Um dies zu vermeiden, wurde eine Schleife implementiert, die den **`thePointAtSkill`** erst aufruft, wenn der Nao sich in ausreichender Nähe zum Ball befindet.
 
-# Video hier einfügen (kommt noch)
-![Video](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Schwankhalle%20Test%20bearbeitet.mp4)
+# Video hier einfügen (soll noch eingebettet eingefügt werden)
+https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Schwankhalle%20Test%20bearbeitet.mp4
 
 ## SayTasks und Konsolenausgaben
 
-Die Verwendung von **`SayTask`** ermöglicht es gezielte Sprachausgaben zu tätigen. Dabei ist die Platzierung innerhalb des Codes entscheidend für die Art und weiße der Ausgabe.
+Die Verwendung von **`SayTask`** ermöglicht es gezielte Sprachausgaben zu tätigen. Dabei ist die Platzierung innerhalb des Codes entscheidend für die Art und Weise der Ausgabe.
 
 * Wird ein **`SayTask`** in einer Transition gesetzt, erfolgt die Sprachausgabe nur einmal beim Zustandsübergang.
 
@@ -223,7 +223,7 @@ Die Verwendung von **`SayTask`** ermöglicht es gezielte Sprachausgaben zu täti
 
 * Falls eine zusätzliche textbasierte Ausgabe auf der Konsole gewünscht ist, kann dies über **`OUTPUT_TEXT`** erfolgen.
 
-* Die Logik von **`OUTPUT_TEXT`** entspricht der von **`SayTasks`**, d. h., muss die Platzierung wieder im Transitions teil erfolgen.
+* Die Logik von **`OUTPUT_TEXT`** entspricht der von **`SayTasks`**, d. h., die Platzierung muss wieder im Transitionsteil erfolgen.
 
 ```cpp
 SystemCall::say("Calibration card completed");
