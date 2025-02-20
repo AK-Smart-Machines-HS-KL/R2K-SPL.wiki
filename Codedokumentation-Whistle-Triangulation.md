@@ -157,32 +157,46 @@ Dabei wird die Differenz der Ankunftszeiten (Time Difference of Arrival – TDOA
     <td>
 <img src="https://github.com/user-attachments/assets/58082b50-ffc8-4120-95e5-bc12911709d4" alt="Graph 1">
     </td>
-    <td>
-<img src="https://github.com/user-attachments/assets/18dc3d89-1966-4f19-949a-c2c86dc21180" alt="Graph 2">
+     <td>
+<img src="https://github.com/user-attachments/assets/ed3e83b0-afa7-4304-b4d8-efa9f5af445f" alt="Graph 2">
     </td>
   </tr>
   <tr>
     <td>
-<img src="https://github.com/user-attachments/assets/573f6012-5f3d-4134-a5da-64f3e64d0a76" alt="Graph 3">
+<img src="https://github.com/user-attachments/assets/7594141e-ec7b-479f-bc2a-07a52d923f20" alt="Graph 3">
     </td>
     <td>
-<img src="https://github.com/user-attachments/assets/5758e41c-3654-4481-adb5-a4a791382a45" alt="Graph 4">
+<img src="https://github.com/user-attachments/assets/b0db5211-fad5-4ad4-8d1c-cd1b15eea68c" alt="Graph 4">
     </td>
   </tr>
+</tr>
+  </td>
+<img src="https://github.com/user-attachments/assets/2f72a6ee-58eb-4efa-960d-4f5e5f031ca7" alt="Graph 5">
+       </td>
+    <td>
+<img src="https://github.com/user-attachments/assets/b34969fa-8e81-4ca3-9c18-eaa836aa5440" alt="Graph 6">
+     </td>
+  </tr>
+</tr>
+  </td>
+<img src="https://github.com/user-attachments/assets/4ac211a7-4b97-499f-a251-e5706a999a7e" alt="Graph 7">
+      </td>
+    <td>
+<img src="https://github.com/user-attachments/assets/d911dac7-125a-4564-9b26-e2d7523c49bd" alt="Graph 8">
+      </td>
+   </tr>
+ </tr>
+    </td>
+<img src="https://github.com/user-attachments/assets/7ac452b1-ddc0-4591-a4a3-e8643d1995e2" alt="Graph 9">
+       </td>
+    <td>
+<img src="https://github.com/user-attachments/assets/33951e9d-3b5b-442a-8fcd-9ed37f29d5c4"  alt="Graph 9">
 </table>
-![Fig1](https://github.com/user-attachments/assets/58082b50-ffc8-4120-95e5-bc12911709d4)
-![fig2](https://github.com/user-attachments/assets/ed3e83b0-afa7-4304-b4d8-efa9f5af445f)
-![Fig3](https://github.com/user-attachments/assets/7594141e-ec7b-479f-bc2a-07a52d923f20)
-![Fig4](https://github.com/user-attachments/assets/b0db5211-fad5-4ad4-8d1c-cd1b15eea68c)
-![Fig5](https://github.com/user-attachments/assets/2f72a6ee-58eb-4efa-960d-4f5e5f031ca7)
-![Fig6](https://github.com/user-attachments/assets/b34969fa-8e81-4ca3-9c18-eaa836aa5440)
-![Fig7](https://github.com/user-attachments/assets/4ac211a7-4b97-499f-a251-e5706a999a7e)
-![Fig8](https://github.com/user-attachments/assets/d911dac7-125a-4564-9b26-e2d7523c49bd)
-![Fig9](https://github.com/user-attachments/assets/7ac452b1-ddc0-4591-a4a3-e8643d1995e2)
-![Fig10](https://github.com/user-attachments/assets/33951e9d-3b5b-442a-8fcd-9ed37f29d5c4)
 
 
-_Beispiel mehrere Graphen_
+
+
+
 
 
 
