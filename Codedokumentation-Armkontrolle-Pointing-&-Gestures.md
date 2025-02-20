@@ -146,12 +146,12 @@ Zur Implementierung einer grundlegenden Kalibrierungsstruktur wurde die [Pointin
 
 ## Kopf-Sensortasten
 
-Die Nao-Roboter verfügen über drei Sensortasten auf dem Kopf:
+Die Naos verfügen über drei Sensortasten auf dem Kopf:
 * **`theEnhancedKeyStates.hitStreak[KeyStates::headRear]`**
 * **`theEnhancedKeyStates.hitStreak[KeyStates::headMiddle]`**
 * **`theEnhancedKeyStates.hitStreak[KeyStates::headFront]`**
 
-Diese Sensortasten ermöglichen eine einfache Interaktion mit den Robotern und können beispielsweise zum Triggern der [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) verwendet werden. Die Tasten sind in **`HeadFront`**, **`HeadMiddle`** und **`HeadRear`** unterteilt.
+Diese Sensortasten ermöglichen eine einfache Interaktion mit den Robotern und könnten beispielsweise auch zum Triggern der [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) verwendet werden. Die Tasten sind in **`HeadFront`**, **`HeadMiddle`** und **`HeadRear`** unterteilt.
 
 Wenn eine Berührung erkannt wird, leuchtet der weiße Ring auf und signalisiert diese. Zudem ist es möglich, Mehrfachberührungen auszulesen, beispielsweise:
 
@@ -174,38 +174,32 @@ Die Karte basiert auf der Annahme, dass der Nao die geforderten Aktionen korrekt
 
 Die Karte wird durch eine Berührung der hinteren Sensortaste **`headRear`** gestartet. Sie umfasst insgesamt drei Zustände **`States`**, welche auch direkt durch mehrmaliges Drücken der Taste erreicht werden können. Der Nao gibt über **`SayTasks`** und **`OUTPUT_TEXT`** an, in welchem Zustand er sich befindet. Der Wechsel zum nächsten Zustand ist jederzeit möglich.
 
-1. State 1:
+1. **State 1:**
 
-* Der Nao begibt sich in seine Ausgangsposition **`DefaultPose`** und zeigt auf den Mittelpunkt.
+    - Der Nao begibt sich in seine **`DefaultPose`** und zeigt auf den Mittelpunkt.
 
-2. State 2:
+2. **State 2:**
 
-* Der Nao bewegt sich zum Mittelpunkt und zeigt auf den Ball. Der Ball muss sich im Sichtfeld des Roboters befinden, da er ihn sonst nicht sehen kann.
+    - Der Nao bewegt sich zum Mittelpunkt und zeigt auf den Ball. Der Ball muss sich im Sichtfeld des Roboters befinden, da er ihn sonst nicht sehen kann.
 
-* Da der Ball nur innerhalb des Sicht- und somit auch innerhalb Zeigebereichs liegen kann, wurde auf eine zusätzliche Implementierung, wie sie in der [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) existiert, verzichtet.
+    - Da der Ball innerhalb des Sicht- und somit auch innerhalb Zeigebereichs liegen muss, wurde auf eine zusätzliche Implementierung, wie sie in der [PointingCard](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Src/Modules/BehaviorControl/BehaviorControl/Cards/Experimental/PointingCard.cpp) existiert, verzichtet (Drehung zum Ball falls er auserhalb des Zeigebereiches liegt).
 
-* Falls der Ball auch außerhalb des Sichtfeldes erkannt werden soll, müsste eine aktive Ballsuche implementiert werden (z. B. durch Drehung um die eigene Achse oder durchlaufen eines Kreises auf dem Spielfeld).
+    - Falls der Ball auch außerhalb des Sichtfeldes erkannt werden soll, müsste eine aktive Ballsuche implementiert werden (z. B. durch Drehung um die eigene Achse oder das ablaufen von Kreisförmigen bewegungen auf dem Spielfeld).
 
-3. State 3:
+3. **State 3:**
 
-* Der Nao bewegt sich zum Ball und zeigt auf den rechten Torpfosten.
+    - Der Nao bewegt sich zum Ball und zeigt auf den rechten Torpfosten.
 
-* Dabei darf er sich nicht auf die exakte Ballkoordinate bewegen, da er den Ball sonst wegkicken würde und ihm hinterherlaufen müsste, wodurch er nie am Ziel ankommen würde.
+    - Dabei darf er sich nicht auf die exakte Ballkoordinate bewegen, da er den Ball sonst wegkicken würde und ihm hinterherlaufen müsste, wodurch er nie am Ziel ankommen würde.
 
-* Um dies zu vermeiden, wurde eine Schleife implementiert, die den **`thePointAtSkill`** erst aufruft, wenn der Nao sich in ausreichender Nähe zum Ball befindet.
-
-## Erweiterbarkeit
-
-Es ist möglich, neue oder alternative Zustände **`States`** zu implementieren. Der Zustandsautomat speichert den aktuellen Zustand, sodass durch eine einfache Berührung der Sensortaste in den nächsten Zustand gewechselt werden kann.
-
-Die Variable **`isActive`** ist essenziell, damit der Nao dauerhaft in der Karte bleibt. Sobald **`isActive == true`** gesetzt ist, wird die Karte solange ausgeführt, bis nach der Beendigung aller Zustände **`isActive`** auf **`false`** gesetzt wird. Dadurch kann die Karte nach jedem Ablauf erneut getriggert werden.
+    - Um dies zu vermeiden, wurde eine Schleife implementiert, die den **`thePointAtSkill`** erst aufruft, wenn der Nao sich in ausreichender Nähe zum Ball befindet.
 
 
 ## SayTasks und Konsolenausgaben
 
 * Wird ein **`SayTask`** in einer Transition gesetzt, erfolgt die Sprachausgabe nur einmal beim Zustandsübergang.
 
-* Wird ein **`SayTask`** im Action-Teil platziert, wird dieser kontinuierlich in einer Schleife aufgerufen, da die **`SayTasks`** in einer LiFo-Datenstruktur gespeichert werden und pro Frame einmal aufgerufen werden. Dies kann nicht das Ziel sein.
+* Wird ein **`SayTask`** im Action-Teil platziert, wird dieser kontinuierlich in einer Schleife aufgerufen, da die **`SayTasks`** in einer LiFo-Datenstruktur gespeichert werden und pro Frame einmal aufgerufen werden. Dies kann nicht das Ziel sein, so schnell kann der Nao nicht sprechen. Somit erfolgt die Ausgabe sehr oft bzw. stark verzögert.
 
 * Falls eine zusätzliche Konsolenausgabe gewünscht ist, kann dies über **`OUTPUT_TEXT`** erfolgen.
 
@@ -215,3 +209,10 @@ Die Variable **`isActive`** ist essenziell, damit der Nao dauerhaft in der Karte
 SystemCall::say("Calibration card completed");
 OUTPUT_TEXT("Calibration card completed");
 ```
+
+
+## Erweiterbarkeit
+
+Es ist möglich, neue oder alternative Zustände **`States`** zu implementieren. Der Zustandsautomat speichert den aktuellen Zustand, sodass durch eine einfache Berührung der Sensortaste in den nächsten Zustand gewechselt werden kann.
+
+Die Variable **`isActive`** ist essenziell, damit der Nao dauerhaft in der Karte bleibt. Sobald **`isActive == true`** gesetzt ist, wird die Karte solange ausgeführt, bis nach der Beendigung aller Zustände **`isActive`** auf **`false`** gesetzt wird. Dadurch kann die Karte nach jedem Ablauf erneut getriggert werden.
