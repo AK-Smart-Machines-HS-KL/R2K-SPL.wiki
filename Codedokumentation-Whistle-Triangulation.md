@@ -473,3 +473,10 @@ Unsichere Pfeifenerkennung          Machine Learning zur Klassifikation der Tön
 Schlechte Signalaufnahme            Strategische Platzierung der Roboter |                Dynamische Positionierung
 je nach Position  | 
 
+| Problem                          | Vorgeschlagene Lösung                                     | Verwendete Technologie                      |
+|----------------------------------|----------------------------------------------------------|---------------------------------------------|
+| Dämpfung des Signals mit zunehmender Entfernung | Einsatz von Richtmikrofonen und Mikrofonarrays | Beamforming, hochempfindliche Sensoren |
+| Störgeräusche und Interferenzen | Adaptives Filtern, Rauschunterdrückung | Digitale Filterung, KI |
+| Verzögerte Erkennung | Fusion der Signale mehrerer Roboter | Optimierte Triangulation |
+| Unsichere Pfeifenerkennung | Machine Learning zur Klassifikation der Töne | Neuronale Netze, SVM |
+| Schlechte Signalaufnahme | Strategische Platzierung der Roboter | Dynamische Positionierung je nach Situation |
