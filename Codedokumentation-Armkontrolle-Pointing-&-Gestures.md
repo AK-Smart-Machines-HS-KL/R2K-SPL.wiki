@@ -210,6 +210,7 @@ Die Karte wird durch eine Berührung der hinteren Sensortaste **`headRear`** ges
 
 # Video hier einfügen (soll noch eingebettet eingefügt werden)
 https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Schwankhalle%20Test%20bearbeitet.mp4
+[![YouTube](http://i.ytimg.com/vi/D5d5V9rT32s/hqdefault.jpg)](https://www.youtube.com/watch?v=D5d5V9rT32s)
 
 ## SayTasks und Konsolenausgaben
 
