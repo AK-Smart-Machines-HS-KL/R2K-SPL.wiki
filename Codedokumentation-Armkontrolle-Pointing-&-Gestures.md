@@ -1,12 +1,3 @@
-<object width="425" height="350">
-  <param name="movie" value="https://www.youtube.com/watch?v=D5d5V9rT32s" />
-  <param name="wmode" value="transparent" />
-  <embed src="https://www.youtube.com/watch?v=D5d5V9rT32s"
-         type="application/x-shockwave-flash"
-         wmode="transparent" width="425" height="350" />
-</object>
-
-
 # Codedokumentation: Armkontrolle Pointing & Gestures
 
 **Datum:** 20.02.25  
