@@ -215,7 +215,7 @@ Dies entspricht der Gleichung für die Schallausbreitung:
     <td>1.503906</td>
     <td>50</td>
     <td>0.14577</td>
-  </tr>
+  <tr>
 </table>
 
 
@@ -313,6 +313,48 @@ Je nach Position der Schallquelle tritt das Signal zuerst bei einem Roboter und 
 
 Die Zeitdifferenz Δt zwischen den Spitzenwerten wird aus den Graphen extrahiert.
 Diese Differenz entspricht der Gleichung:
+</table>
+ <tr>
+    <td>50 cm - 100 cm</td>
+    <td>13700</td>
+    <td>9700</td>
+    <td>1.891276</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>150 cm - 200 cm</td>
+    <td>11500</td>
+    <td>9000</td>
+    <td>1.891276</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>250 cm - 300 cm</td>
+    <td>15000</td>
+    <td>10100</td>
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>350 cm - 400 cm</td>
+    <td>6500</td>
+    <td>80100</td>
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>450 cm - 500 cm</td>
+    <td>9500</td>
+    <td>7200</td>
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  </table>
 Δ𝑡=𝑑/𝑣
 
 wobei 
