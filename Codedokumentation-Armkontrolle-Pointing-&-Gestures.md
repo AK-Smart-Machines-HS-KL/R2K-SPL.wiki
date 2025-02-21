@@ -1,7 +1,13 @@
-<iframe width="560" height="315" src="https://www.youtube.com/watch?v=D5d5V9rT32s" frameborder="0" allowfullscreen></iframe>
+<object width="425" height="350">
+  <param name="movie" value="https://www.youtube.com/watch?v=D5d5V9rT32s" />
+  <param name="wmode" value="transparent" />
+  <embed src="https://www.youtube.com/watch?v=D5d5V9rT32s"
+         type="application/x-shockwave-flash"
+         wmode="transparent" width="425" height="350" />
+</object>
 
 
-# (WIP) Codedokumentation: Armkontrolle Pointing & Gestures
+# Codedokumentation: Armkontrolle Pointing & Gestures
 
 **Datum:** 20.02.25  
 **Autor:** jobr1005@stud.hs-kl.de  
