@@ -148,12 +148,7 @@ Das Ziel dieses ersten Teils ist es, zu untersuchen, wie sich die Amplitude und 
   </tr>
 </table>
 
-![Figure_1 nana](https://github.com/user-attachments/assets/e63442cc-2b92-4932-bf06-dedf5aac1b06)
-![Figure_3](https://github.com/user-attachments/assets/c6b452c8-d694-4356-aefe-63af1f73a937)
-![figure2](https://github.com/user-attachments/assets/519adc34-33e4-4a61-8e3a-0aebb04a8808)
-![F
-![f4](https://github.com/user-attachments/assets/50afe615-f8dc-41c2-bfa4-a19bf01078b3)
-igure5](https://github.com/user-attachments/assets/8c064e1b-c47e-4af6-ab0e-c3722d853a9b)
+
 
 2.1. Abnahme der Amplitude mit der Entfernung
 In den zuvor gezeigten Grafiken ist deutlich zu erkennen, dass die Signalintensität mit zunehmender Entfernung zwischen der Quelle und dem Roboter abnimmt.
