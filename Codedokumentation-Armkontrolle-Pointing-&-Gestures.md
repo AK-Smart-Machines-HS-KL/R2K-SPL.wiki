@@ -210,7 +210,7 @@ Die Karte wird durch eine Berührung der hinteren Sensortaste **`headRear`** ges
 
 ## PointingCalibrationCard in Aktion
  
-[![YouTube](https://img.youtube.com/vi/tljOq_YOdvU/0.jpg)](https://www.youtube-nocookie.com/watch?v=tljOq_YOdvU)
+[![YouTube](https://img.youtube.com/vi/tljOq_YOdvU/0.jpg)](https://www.youtube.com/watch?v=tljOq_YOdvU)
 
 **↑ klicken zum abspielen**
 
