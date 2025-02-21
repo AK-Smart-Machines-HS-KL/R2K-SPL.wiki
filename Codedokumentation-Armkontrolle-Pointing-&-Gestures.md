@@ -1,8 +1,8 @@
 # Codedokumentation: Armkontrolle Pointing & Gestures
 
-**Datum:** 20.02.25  
+**Datum:** 21.02.25  
 **Autor:** jobr1005@stud.hs-kl.de  
-**Version:** V14 
+**Version:** V15 
 
 ---
 <table>
