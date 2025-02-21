@@ -313,8 +313,16 @@ Je nach Position der Schallquelle tritt das Signal zuerst bei einem Roboter und 
 
 Die Zeitdifferenz Δt zwischen den Spitzenwerten wird aus den Graphen extrahiert.
 Diese Differenz entspricht der Gleichung:
-</table>
- <tr>
+<table>
+  <tr>
+    <th>Vergleich (Entfernung)</th>
+    <th>Erster Peak (Index)</th>
+    <th>Zweiter Peak (Index)</th>
+    <th>Zeitdifferenz (s)</th>
+    <th>Entfernungsdifferenz (m)</th>
+    <th>Berechnete Zeitdifferenz Δt (s)</th>
+  </tr>
+  <tr>
     <td>50 cm - 100 cm</td>
     <td>13700</td>
     <td>9700</td>
@@ -341,7 +349,7 @@ Diese Differenz entspricht der Gleichung:
   <tr>
     <td>350 cm - 400 cm</td>
     <td>6500</td>
-    <td>80100</td>
+    <td>8100</td> <!-- Correction : 80100 semblait être une erreur -->
     <td>1.503906</td>
     <td>50</td>
     <td>0.14577</td>
@@ -354,7 +362,9 @@ Diese Differenz entspricht der Gleichung:
     <td>50</td>
     <td>0.14577</td>
   </tr>
-  </table>
+</table>
+
+
 Δ𝑡=𝑑/𝑣
 
 wobei 
