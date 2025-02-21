@@ -1,5 +1,3 @@
-<iframe width = "560" height = "315" src = "https://www.youtube.com/embed/z7pexj_v-zu" title = "youtube Video Player" Framborder = "0" Degly = "Accelerometer; Autoplay; Klemmschreiber; zulässtscreen> </iframe> 
-
 # Codedokumentation: Armkontrolle Pointing & Gestures
 
 **Datum:** 20.02.25  
