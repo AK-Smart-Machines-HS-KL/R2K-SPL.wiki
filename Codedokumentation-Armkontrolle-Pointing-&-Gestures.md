@@ -208,9 +208,8 @@ Die Karte wird durch eine Berührung der hinteren Sensortaste **`headRear`** ges
 
     - Um dies zu vermeiden, wurde eine Schleife implementiert, die den **`thePointAtSkill`** erst aufruft, wenn der Nao sich in ausreichender Nähe zum Ball befindet.
 
-# Video hier einfügen (soll noch eingebettet eingefügt werden)
-https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/blob/16-Armkontrolle-Pointing/Schwankhalle%20Test%20bearbeitet.mp4
-# [![YouTube](http://i.ytimg.com/vi//hqdefault.jpg)](https://www.youtube.com/watch?v=)
+## PointingCalibrationCard in Aktion
+ [![YouTube](https://img.youtube.com/vi/tljOq_YOdvU/0.jpg)](https://www.youtube.com/watch?v=tljOq_YOdvU)
 
 ## SayTasks und Konsolenausgaben
 
