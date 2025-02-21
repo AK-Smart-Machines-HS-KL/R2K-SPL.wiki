@@ -167,6 +167,51 @@ Bei größeren Entfernungen nimmt das Grundrauschen zu, was die Signalverarbeitu
 In den Grafiken der Audiohüllkurven erscheinen die charakteristischen Spitzen zu unterschiedlichen Zeitpunkten, abhängig von der Entfernung.
 Je weiter der Roboter von der Quelle entfernt ist, desto länger braucht das Signal, um ihn zu erreichen.
 Dies entspricht der Gleichung für die Schallausbreitung:
+<table>
+  <tr>
+    <th>Vergleich (Entfernung)</th>
+    <th>Erster Peak (Index)</th>
+    <th>Zweiter Peak (Index)</th>
+    <th>Zeitdifferenz (s)</th>
+    <th>Entfernungsdifferenz (m)</th>
+    <th>Berechnete Zeitdifferenz Δt (s)</th>
+  </tr>
+  <tr>
+    <td>50 cm - 100 cm</td>
+    <td>90</td>
+    <td>671</td>
+    <td>1.891276</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>250 cm - 300 cm</td>
+    <td>72</td>
+    <td>534</td>
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>350 cm - 400 cm</td>
+    <td>72</td>
+    <td>534</td>
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>450 cm - 500 cm</td>
+    <td>72</td>
+    <td>534</td>
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+</table>
+
+
+
 Δ𝑡=𝑑/𝑣
 wobei 
 v=343m/s die Schallgeschwindigkeit ist.
