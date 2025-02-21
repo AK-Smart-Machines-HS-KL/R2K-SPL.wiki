@@ -315,15 +315,15 @@ Die Zeitdifferenz Δt zwischen den Spitzenwerten wird aus den Graphen extrahiert
 Diese Differenz entspricht der Gleichung:
 <table>
   <tr>
-    <th>Vergleich (Entfernung)</th>
+    <th>grafiken</th>
     <th>Erster Peak (Index)</th>
     <th>Zweiter Peak (Index)</th>
-    <th>Zeitdifferenz (s)</th>
-    <th>Entfernungsdifferenz (m)</th>
+    <th>Zeit1(s)</th>
+    <th>Zeit2(s)</th>
     <th>Berechnete Zeitdifferenz Δt (s)</th>
   </tr>
   <tr>
-    <td>50 cm - 100 cm</td>
+    <td>Grafik1</td>
     <td>13700</td>
     <td>9700</td>
     <td>1.891276</td>
@@ -331,7 +331,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>150 cm - 200 cm</td>
+    <td>>Grafik2</td>
     <td>11500</td>
     <td>9000</td>
     <td>1.891276</td>
@@ -339,7 +339,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>250 cm - 300 cm</td>
+    <td>>Grafik3</td>
     <td>15000</td>
     <td>10100</td>
     <td>1.503906</td>
@@ -347,7 +347,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>350 cm - 400 cm</td>
+    <td>>Grafik4</td>
     <td>6500</td>
     <td>8100</td> <!-- Correction : 80100 semblait être une erreur -->
     <td>1.503906</td>
@@ -355,7 +355,47 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>450 cm - 500 cm</td>
+    <td>>Grafik5</td>
+    <td>9500</td>
+    <td>7200</td>
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>Grafik6</td>
+    <td>13700</td>
+    <td>9700</td>
+    <td>1.891276</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>>Grafik7</td>
+    <td>11500</td>
+    <td>9000</td>
+    <td>1.891276</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>>Grafik8/td>
+    <td>15000</td>
+    <td>10100</td>
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>>Grafik9</td>
+    <td>6500</td>
+    <td>8100</td> <!-- Correction : 80100 semblait être une erreur -->
+    <td>1.503906</td>
+    <td>50</td>
+    <td>0.14577</td>
+  </tr>
+  <tr>
+    <td>>Grafik10</td>
     <td>9500</td>
     <td>7200</td>
     <td>1.503906</td>
