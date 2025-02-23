@@ -1,18 +1,16 @@
 
-
-1. Einleitung
+>* *  Einleitung
 Das Ziel dieses Teils des Projekts ist es, die Entfernung einer Schallquelle zu bestimmen, indem die 
 Amplitude und die Frequenz des vom Nao-Roboter erfassten Signals analysiert werden. Wenn sich 
 der Schall in der Luft ausbreitet, wird er gedämpft, was sowohl von der zurückgelegten Entfernung 
 als auch von der Frequenz des Schalls abhängt. Durch die Messung dieser Dämpfung bei 
 verschiedenen Frequenzen ist es möglich, die Entfernung der Schallquelle zu schätzen.
 
- 2. Grundlagen
+ 1.Grundlagen
 
 Im Rahmen der Studie zur Erkennung von Schallsignalen durch NAO-Roboter während der RoboCup German Open 2024 ist es entscheidend zu analysieren, wie der Pfiff des Schiedsrichters in Abhängigkeit von der Entfernung wahrgenommen wird. Der Schall breitet sich in der Luft aus und unterliegt dabei einer Dämpfung sowie einer zeitlichen Verzögerung, die von der Entfernung abhängen.
 
 Das Ziel dieser Analyse ist es:
-
 
 Die Dämpfung des Audiosignals in Abhängigkeit von der Entfernung zu untersuchen.
 Die Verzögerung der Schallausbreitung zu beobachten.
@@ -28,10 +26,10 @@ Allerdings reicht die reine Entfernungsmessung nicht aus, um die Schallquelle ge
 
 Durch die Kombination dieser beiden Ansätze entsteht ein leistungsfähiges Modul zur akustischen Lokalisierung, das den Robotern ermöglicht, präzise auf akustische Signale in ihrer Spielumgebung zu reagieren.
 
-3. Durchführung der Experimente
+2. Durchführung der Experimente
 Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige Daten zu sammeln.
 
- 3.1 Erforderliches Material:
+2.1 Erforderliches Material:
  #. Ein Lautsprecher, der einen konstanten Ton erzeugt (z. B. einen Schiedsrichterpfiff bei 1000 Hz).
  #. Ein NAO-Roboter mit integrierten Mikrofonen.
  #. Eine kontrollierte Umgebung, um Störungen und Interferenzen zu minimieren.
@@ -59,28 +57,15 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
   </tr>
 </table>
 
-
-
-
-
-
-
-
 2.2 Experimentelles Protokoll:
   1.Platzierung des NAO-Roboters in verschiedenen vordefinierten Entfernungen zum Lautsprecher (z. B.z. B. 50Cm,100Cm 150CM 2 m, 3 m usw.).
   2.Erzeugung des Schiedsrichterpfiffs durch den Lautsprecher.
   3.Aufzeichnung der Audiodaten durch den NAO-Roboter:
     ### Messung der Amplitude des empfangenen Tons.
     ### Analyse der Frequenz des Signals, um mögliche Verzerrungen durch die Entfernung zu erkennen.
-  4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern.
-
-
-
-
-
-
-4. Werkzeuge und Methoden zur Datenanalyse
-4.1. Verwendete Softwaretools
+  4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern
+3. Werkzeuge und Methoden zur Datenanalyse
+3.1. Verwendete Softwaretools
 Zur Verarbeitung und Analyse der Audiosignale wurden verschiedene Tools eingesetzt:
 
 Python mit folgenden Bibliotheken:
@@ -95,7 +80,7 @@ Zusätzliche Software:
 Audacity: Zur Visualisierung und Überprüfung der aufgezeichneten Audiosignale.
 MATLAB (optional): Zur Modellierung von Filtern und Berechnung der TDOA (Time Difference of Arrival).
 
-4.2. Methoden zur Analyse der Audiosignale
+3.2. Methoden zur Analyse der Audiosignale
 
 a) Extraktion der Signalhüllkurve
 
@@ -431,7 +416,7 @@ Reflexionen an Wänden oder Objekten können falsche Ankunftszeiten erzeugen.
 
 4. Verbesserungsmöglichkeiten für genauere Triangulation
 
-4.1. Erweiterung des Mikrofonnetzwerks
+4.1. Erweiterung des Mikrofonnetzwerks(Chatgpt)
 
 Zusätzliche Roboter oder mehrere Mikrofone pro Roboter können helfen, die Positionsbestimmung zu verbessern.
 Eine Mikrofon-Array-Technik (Beamforming) könnte den Signalempfang gezielter auf die Schallquelle richten.
@@ -441,7 +426,7 @@ Eine Mikrofon-Array-Technik (Beamforming) könnte den Signalempfang gezielter au
 Durch adaptive Algorithmen zur Spitzenfindung kann die Genauigkeit der Zeitdifferenzmessung verbessert werden.
 Ein Machine-Learning-Ansatz könnte helfen, das Siffletsignal aus Störgeräuschen zu extrahieren.
 
-4.3. Kombination mit anderen Sensoren
+4.3. Kombination mit anderen Sensoren(Chatgpt)
 
 Falls möglich, könnte die Schallortung mit einer optischen Erkennung des Schiedsrichters kombiniert werden (z. B. Kameraerkennung).
 
@@ -459,7 +444,7 @@ Die vorherige Analyse hat mehrere problem bei der Erfassung des Schiedsrichterpf
 
 Das Ziel besteht darin, zu finden, damit die Roboter das Pfeifen unabhängig von ihrer Position auf dem Spielfeld schnell und präzise erkennen können. 
 
-4.4.1. Lösungen auf Basis der Hardware-Verbesserung
+4.4.1. Lösungen auf Basis der Hardware-Verbesserung(Chatgpt)
 
 4.4.1.1. Einsatz von Richtmikrofonen oder Mikrofonarrays
 
