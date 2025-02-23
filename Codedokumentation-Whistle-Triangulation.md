@@ -1,5 +1,6 @@
 
->* *  Einleitung
+Einleitung
+
 Das Ziel dieses Teils des Projekts ist es, die Entfernung einer Schallquelle zu bestimmen, indem die 
 Amplitude und die Frequenz des vom Nao-Roboter erfassten Signals analysiert werden. Wenn sich 
 der Schall in der Luft ausbreitet, wird er gedämpft, was sowohl von der zurückgelegten Entfernung 
@@ -316,7 +317,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>>Grafik2</td>
+    <td>Grafik2</td>
     <td>11500</td>
     <td>9000</td>
     <td>1.891276</td>
@@ -324,7 +325,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>>Grafik3</td>
+    <td>Grafik3</td>
     <td>15000</td>
     <td>10100</td>
     <td>1.503906</td>
@@ -332,7 +333,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>>Grafik4</td>
+    <td>Grafik4</td>
     <td>6500</td>
     <td>8100</td> <!-- Correction : 80100 semblait être une erreur -->
     <td>1.503906</td>
@@ -340,7 +341,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>>Grafik5</td>
+    <td>Grafik5</td>
     <td>9500</td>
     <td>7200</td>
     <td>1.503906</td>
@@ -356,7 +357,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>>Grafik7</td>
+    <td>Grafik7</td>
     <td>11500</td>
     <td>9000</td>
     <td>1.891276</td>
@@ -364,7 +365,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>>Grafik8/td>
+    <td>Grafik8/td>
     <td>15000</td>
     <td>10100</td>
     <td>1.503906</td>
@@ -372,7 +373,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>>Grafik9</td>
+    <td>Grafik9</td>
     <td>6500</td>
     <td>8100</td> <!-- Correction : 80100 semblait être une erreur -->
     <td>1.503906</td>
@@ -380,7 +381,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>>Grafik10</td>
+    <td>Grafik10</td>
     <td>9500</td>
     <td>7200</td>
     <td>1.503906</td>
