@@ -498,18 +498,8 @@ Welche Lösung ist besser für die Roboter NAO?
   </tr>
 </table>
 
-
-Eigenschaft                          | Richtmikrofon                          | Mikrofonarray
-Rauschunterdrückung                  | Gut, aber nur aus einer Richtung       | Sehr gut, da mehrere Richtungen verarbeitet werden
-Flexibilität der Richtungserkennung  | Gering (muss genau ausgerichtet sein)  | Hoch (kann Schallquelle lokalisieren)
-Einsatz bei Hintergrundgeräuschen    | Gut                                    | Sehr gut
-Eignung für Triangulation            | Nicht optimal                          | Optimal
-Komplexität der Verarbeitung         | Gering                                 | Hoch
-Kosten/Aufwand                       | Niedrig                                | Höher
-
 ➡ Wenn der Schiedsrichter immer in einer bestimmten Richtung ist (z. B. in einer festen Position), dann reicht ein Richtmikrofon.
 ➡ Wenn sich der Schiedsrichter bewegt und die Roboter aus mehreren Winkeln den Schall aufnehmen müssen, dann ist ein Mikrofonarray die bessere Lösung.
-
 
 4.4.1.2. Verbesserung der Aufnahmetechnik
 
