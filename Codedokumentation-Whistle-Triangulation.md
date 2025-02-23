@@ -365,7 +365,7 @@ Diese Differenz entspricht der Gleichung:
     <td>0.14577</td>
   </tr>
   <tr>
-    <td>Grafik8/td>
+    <td>Grafik8</td>
     <td>15000</td>
     <td>10100</td>
     <td>1.503906</td>
@@ -459,6 +459,46 @@ Lösung:
    .Beamforming-Technologie kann eingesetzt werden, um das Nutzsignal zu verstärken und Störgeräusche zu reduzieren.
 
 Welche Lösung ist besser für die Roboter NAO?
+
+<table>
+  <tr>
+    <th>Eigenschaft</th>
+    <th>Richtmikrofon</th>
+    <th>Mikrofonarray</th>
+  </tr>
+  <tr>
+    <td>Rauschunterdrückung</td>
+    <td>Gut, aber nur aus einer Richtung</td>
+    <td>Sehr gut, da mehrere Richtungen verarbeitet werden</td>
+  </tr>
+  <tr>
+    <td>Flexibilität der Richtungserkennung</td>
+    <td>Gering (muss genau ausgerichtet sein)</td>
+    <td>Hoch (kann Schallquelle lokalisieren)</td>
+  </tr>
+  <tr>
+    <td>Einsatz bei Hintergrundgeräuschen</td>
+    <td>Gut</td>
+    <td>Sehr gut</td>
+  </tr>
+  <tr>
+    <td>Eignung für Triangulation</td>
+    <td>Nicht optimal</td>
+    <td>Optimal</td>
+  </tr>
+  <tr>
+    <td>Komplexität der Verarbeitung</td>
+    <td>Gering</td>
+    <td>Hoch</td>
+  </tr>
+  <tr>
+    <td>Kosten/Aufwand</td>
+    <td>Niedrig</td>
+    <td>Höher</td>
+  </tr>
+</table>
+
+
 Eigenschaft                          | Richtmikrofon                          | Mikrofonarray
 Rauschunterdrückung                  | Gut, aber nur aus einer Richtung       | Sehr gut, da mehrere Richtungen verarbeitet werden
 Flexibilität der Richtungserkennung  | Gering (muss genau ausgerichtet sein)  | Hoch (kann Schallquelle lokalisieren)
