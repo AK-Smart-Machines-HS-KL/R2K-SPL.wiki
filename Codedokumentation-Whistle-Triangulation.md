@@ -59,14 +59,23 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
 </table>
 
 2.2 Experimentelles Protokoll:
+
   1.Platzierung des NAO-Roboters in verschiedenen vordefinierten Entfernungen zum Lautsprecher (z. B.z. B. 50Cm,100Cm 150CM 2 m, 3 m usw.).
+
   2.Erzeugung des Schiedsrichterpfiffs durch den Lautsprecher.
-  3.Aufzeichnung der Audiodaten durch den NAO-Roboter:
-    ### Messung der Amplitude des empfangenen Tons.
-    ### Analyse der Frequenz des Signals, um mögliche Verzerrungen durch die Entfernung zu erkennen.
+
+  3.Aufzeichnung der Audiodaten durch den NAO-Roboter: 
+
+     ### Messung der Amplitude des empfangenen Tons.
+
+     ### Analyse der Frequenz des Signals, um mögliche Verzerrungen durch die Entfernung zu erkennen.
+
   4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern
+
 3. Werkzeuge und Methoden zur Datenanalyse
+
 3.1. Verwendete Softwaretools
+
 Zur Verarbeitung und Analyse der Audiosignale wurden verschiedene Tools eingesetzt:
 
 Python mit folgenden Bibliotheken:
@@ -498,8 +507,9 @@ Welche Lösung ist besser für die Roboter NAO?
   </tr>
 </table>
 
-➡ Wenn der Schiedsrichter immer in einer bestimmten Richtung ist (z. B. in einer festen Position), dann reicht ein Richtmikrofon.
-➡ Wenn sich der Schiedsrichter bewegt und die Roboter aus mehreren Winkeln den Schall aufnehmen müssen, dann ist ein Mikrofonarray die bessere Lösung.
+#### Wenn der Schiedsrichter immer in einer bestimmten Richtung ist (z. B. in einer festen Position), dann reicht ein Richtmikrofon.
+
+#### Wenn sich der Schiedsrichter bewegt und die Roboter aus mehreren Winkeln den Schall aufnehmen müssen, dann ist ein Mikrofonarray die bessere Lösung.
 
 4.4.1.2. Verbesserung der Aufnahmetechnik
 
@@ -608,7 +618,7 @@ Trainiere ein CNN-Modell mit TensorFlow/Keras, um Pfeifenmuster zu erkennen.
 Trainieren eines neuronalen Netzwerks oder eines Klassifikators (SVM, Random Forest) mit Aufnahmen von Pfeifen, um die Erkennungsleistung zu verbessern.
 Ein vortrainiertes Modell kann lernen, das Pfeifensignal auch unter schwierigen Bedingungen (Stadiongeräusche, Hall-Effekte) zu erkennen.
 
-4.4.4. Lösungen auf Basis der Positionsoptimierung der Roboter
+4.4.4. Lösungen auf Basis der Positionsoptimierung der Roboter(ChatGpt)
 
 4.4.4.1. Optimale Platzierung der Roboter auf dem Spielfeld
 
