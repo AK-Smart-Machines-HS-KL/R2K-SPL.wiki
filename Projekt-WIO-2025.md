@@ -46,7 +46,7 @@ Bedingt durch den Testablauf und der Zeit die der NAO an ist ergeben sich unters
    - Die minimale 'mindiff' Zeit ist sehr klein.
 
 #### Ergebnisse
-Die beiden Tests zeigen, dass die Pfeifen erkannt werden und die Pfeife mit der minimalsten Zeit zwischen Spielfreigabe des Gamecontrollers -15 Sekunden gewählt wird. Hier wurde beim Testen mit dem zweiten [Video 1](https://www.youtube.com/watch?v=Q3EYBVUgcXo&ab_channel=fox40world) festgestellt, das bei der Fox Black auch andere Pfeifen die Fox Blue oder Fox Silver erkannt werden, was auf sehr ähnliches Spektrum oder einen schlechtes Sample hinweisen könnte.
+Die beiden Tests zeigen, dass die Pfeifen erkannt werden und die Pfeife mit der minimalsten Zeit zwischen Spielfreigabe des Gamecontrollers -15 Sekunden gewählt wird. Hier wurde beim Testen mit [Video 1](https://www.youtube.com/watch?v=Q3EYBVUgcXo&ab_channel=fox40world) festgestellt, dass bei der Fox Black auch andere Pfeifen die Fox Blue oder Fox Silver erkannt werden, was auf sehr ähnliches Spektrum oder einen schlechtes Sample hinweisen könnte.
 
 ### Teilschritt 2
 Das Ziel in diesem Teilschritt ist, dass nur noch die Pfeifen mit demselben Namen wie die in Teilschritt 1 gefundene `closestWhistle` vom NAO erkannt werden. Alle anderen sollen für die gesamte Zeit, in der der NAO nicht rebootet wird, erhalten bleiben.
