@@ -1,5 +1,5 @@
 
-Einleitung
+# Einleitung
 
 Das Ziel dieses Teils des Projekts ist es, die Entfernung einer Schallquelle zu bestimmen, indem die 
 Amplitude und die Frequenz des vom Nao-Roboter erfassten Signals analysiert werden. Wenn sich 
@@ -7,7 +7,7 @@ der Schall in der Luft ausbreitet, wird er gedämpft, was sowohl von der zurück
 als auch von der Frequenz des Schalls abhängt. Durch die Messung dieser Dämpfung bei 
 verschiedenen Frequenzen ist es möglich, die Entfernung der Schallquelle zu schätzen.
 
- 1.Grundlagen
+ #  Grundlagen
 
 Im Rahmen der Studie zur Erkennung von Schallsignalen durch NAO-Roboter während der RoboCup German Open 2024 ist es entscheidend zu analysieren, wie der Pfiff des Schiedsrichters in Abhängigkeit von der Entfernung wahrgenommen wird. Der Schall breitet sich in der Luft aus und unterliegt dabei einer Dämpfung sowie einer zeitlichen Verzögerung, die von der Entfernung abhängen.
 
@@ -27,10 +27,10 @@ Allerdings reicht die reine Entfernungsmessung nicht aus, um die Schallquelle ge
 
 Durch die Kombination dieser beiden Ansätze entsteht ein leistungsfähiges Modul zur akustischen Lokalisierung, das den Robotern ermöglicht, präzise auf akustische Signale in ihrer Spielumgebung zu reagieren.
 
-2. Durchführung der Experimente
+# . Durchführung der Experimente
 Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige Daten zu sammeln.
 
-2.1 Erforderliches Material:
+##  Erforderliches Material:
  #. Ein Lautsprecher, der einen konstanten Ton erzeugt (z. B. einen Schiedsrichterpfiff bei 1000 Hz).
  #. Ein NAO-Roboter mit integrierten Mikrofonen.
  #. Eine kontrollierte Umgebung, um Störungen und Interferenzen zu minimieren.
@@ -168,7 +168,7 @@ Dies entspricht der Gleichung für die Schallausbreitung:
     <th>Erster Peak (Index)</th>
     <th>Zweiter Peak (Index)</th>
     <th>Zeitdifferenz (s)</th>
-    <th>Entfernungsdifferenz (m)</th>
+    <th>Entfernungsdifferenz (cm)</th>
     <th>Berechnete Zeitdifferenz Δt (s)</th>
   </tr>
   <tr>
