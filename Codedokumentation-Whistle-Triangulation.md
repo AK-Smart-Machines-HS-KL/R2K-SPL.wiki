@@ -7,7 +7,7 @@ der Schall in der Luft ausbreitet, wird er gedämpft, was sowohl von der zurück
 als auch von der Frequenz des Schalls abhängt. Durch die Messung dieser Dämpfung bei 
 verschiedenen Frequenzen ist es möglich, die Entfernung der Schallquelle zu schätzen.
 
- #  Grundlagen
+ 1. Grundlagen
 
 Im Rahmen der Studie zur Erkennung von Schallsignalen durch NAO-Roboter während der RoboCup German Open 2024 ist es entscheidend zu analysieren, wie der Pfiff des Schiedsrichters in Abhängigkeit von der Entfernung wahrgenommen wird. Der Schall breitet sich in der Luft aus und unterliegt dabei einer Dämpfung sowie einer zeitlichen Verzögerung, die von der Entfernung abhängen.
 
