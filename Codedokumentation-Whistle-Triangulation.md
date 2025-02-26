@@ -39,16 +39,8 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
 <table border="1">
   <tr>
     <td>
-      <img src="https://github.com/user-attachments/assets/7d570064-41d1-4980-9a01-58d596d0c3be" alt="Graph 1" width="300">
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/680063c2-422c-46eb-8cd3-24107375a02a" alt="Graph 2" width="300">
-    </td>
-    <td>
       <img src="https://github.com/user-attachments/assets/6cc4b10e-41d2-40ce-b062-4c9e972b46d8" alt="Graph 3" width="300">
     </td>
-  </tr>
-  <tr>
     <td>
       <img src="https://github.com/user-attachments/assets/63f3a0e5-d969-44d2-81c9-c0bbfdc694f8" alt="Graph 4" width="300">
     </td>
@@ -72,9 +64,9 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
 
   4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern
 
-3. Werkzeuge und Methoden zur Datenanalyse
+# Werkzeuge und Methoden zur Datenanalyse
 
-3.1. Verwendete Softwaretools
+1. Verwendete Softwaretools
 
 Zur Verarbeitung und Analyse der Audiosignale wurden verschiedene Tools eingesetzt:
 
@@ -90,7 +82,7 @@ Zusätzliche Software:
 Audacity: Zur Visualisierung und Überprüfung der aufgezeichneten Audiosignale.
 MATLAB (optional): Zur Modellierung von Filtern und Berechnung der TDOA (Time Difference of Arrival).
 
-3.2. Methoden zur Analyse der Audiosignale
+2. Methoden zur Analyse der Audiosignale
 
 a) Extraktion der Signalhüllkurve
 
@@ -109,7 +101,7 @@ d) Visualisierung und Vergleich der Signale
 Die Signale wurden überlagert und in Zeit-Amplituden-Diagrammen analysiert, um die Kurven von BIGMAMA und DIKDIK zu vergleichen.
 Die Entwicklung der Amplitude wurde in Abhängigkeit von der Entfernung betrachtet, um die Schalldämpfung gemäß dem quadratischen Abstandsgesetz zu validieren.
 
-Konkrete Analyse der Ergebnisse –
+# Konkrete Analyse der Ergebnisse –
 
  Erster Teil: Untersuchung der Schalldämpfung in Abhängigkeit von der Entfernung
 
@@ -233,7 +225,7 @@ Die Dämpfung der hohen Frequenzen ist deutlich sichtbar und kann die Erkennung 
 Die Ergebnisse stimmen mit der Theorie der Schallausbreitung in der Luft überein, 
 sodass die Messungen die theoretischen Modelle experimentell bestätigen.
 
-4. Grenzen und Verbesserungsmöglichkeiten
+2.4. Grenzen und Verbesserungsmöglichkeiten
 Sehr große Entfernungen (450 cm – 500 cm):
 Das Signal wird sehr schwach und ist schwer zu analysieren.
 Reflexionen an den Wänden:
@@ -244,7 +236,7 @@ Eine Fourier-Transformation (FFT) könnte helfen, die Frequenzabhängigkeit der 
 ##  Zwischenfazit
 Die Analyse der Grafiken zeigt, dass die Amplitudendämpfung mit der Entfernung dem quadratischen Abstandsgesetz folgt und dass hohe Frequenzen durch die Luft stärker absorbiert werden. Diese Ergebnisse entsprechen den theoretischen Erwartungen und helfen, die Herausforderungen bei der Pfeifenerkennung über große Distanzen besser zu verstehen.
 
-Konkrete Analyse der Ergebnisse
+# Konkrete Analyse der Ergebnisse
 
  – Zweiter Teil: Anwendung der Triangulationsmethode mit DIKDIK und BIGMAMA
 
@@ -414,7 +406,7 @@ Mithilfe der bekannten Positionen von BIGMAMA und DIKDIK und der gemessenen Zeit
 Die Schallquelle liegt auf einer Hyperbel, die durch die beiden Roboter bestimmt wird.
 Die tatsächliche Position kann durch die Kreuzung mehrerer solcher Hyperbeln (falls mehr als zwei Roboter beteiligt sind) genauer berechnet werden.
 
-3. Interpretation der Ergebnisse
+# . Interpretation der Ergebnisse
 
 Die gemessene Zeitverschiebung stimmt mit der Schallgeschwindigkeit überein, was zeigt, dass die Methode zur Positionsbestimmung funktioniert.
 Die Genauigkeit hängt von der Distanz zwischen den Robotern ab:
@@ -424,27 +416,25 @@ Fehlermöglichkeiten:
 Hintergrundgeräusche können die Signaldetektion beeinflussen.
 Reflexionen an Wänden oder Objekten können falsche Ankunftszeiten erzeugen.
 
-4. Verbesserungsmöglichkeiten für genauere Triangulation
+# . Verbesserungsmöglichkeiten für genauere Triangulation
 
-4.1. Erweiterung des Mikrofonnetzwerks(Chatgpt)
+## . Erweiterung des Mikrofonnetzwerks(Chatgpt)
 
 Zusätzliche Roboter oder mehrere Mikrofone pro Roboter können helfen, die Positionsbestimmung zu verbessern.
 Eine Mikrofon-Array-Technik (Beamforming) könnte den Signalempfang gezielter auf die Schallquelle richten.
 
-4.2. Präzisere Detektion der Signalspitzen
+2. Präzisere Detektion der Signalspitzen
 
 Durch adaptive Algorithmen zur Spitzenfindung kann die Genauigkeit der Zeitdifferenzmessung verbessert werden.
 Ein Machine-Learning-Ansatz könnte helfen, das Siffletsignal aus Störgeräuschen zu extrahieren.
 
-4.3. Kombination mit anderen Sensoren(Chatgpt)
-
-Falls möglich, könnte die Schallortung mit einer optischen Erkennung des Schiedsrichters kombiniert werden (z. B. Kameraerkennung).
+3.Falls möglich, könnte die Schallortung mit einer optischen Erkennung des Schiedsrichters kombiniert werden (z. B. Kameraerkennung).
 
 Zwischenfazit
 Die Triangulationsmethode mit BIGMAMA und DIKDIK hat gezeigt, dass die Schallquelle anhand der Zeitdifferenz der Ankunftszeiten bestimmt werden kann.
 Die Ergebnisse stimmen mit der Theorie überein, jedoch gibt es einige Herausforderungen wie Messfehler, Reflexionen und Störgeräusche.
 
-4.4.Konkrete Lösungen zur Verbesserung des Hörvermögens der Roboter und zur Optimierung der Pfeifenerkennung.
+4.Konkrete Lösungen zur Verbesserung des Hörvermögens der Roboter und zur Optimierung der Pfeifenerkennung.
 Die vorherige Analyse hat mehrere problem bei der Erfassung des Schiedsrichterpfeifens in Abhängigkeit von der Entfernung aufgezeigt:
 
  .Abnahme der Signalamplitude mit zunehmender Entfernung.
@@ -454,9 +444,9 @@ Die vorherige Analyse hat mehrere problem bei der Erfassung des Schiedsrichterpf
 
 Das Ziel besteht darin, zu finden, damit die Roboter das Pfeifen unabhängig von ihrer Position auf dem Spielfeld schnell und präzise erkennen können. 
 
-4.4.1. Lösungen auf Basis der Hardware-Verbesserung(Chatgpt)
+# . Lösungen auf Basis der Hardware-Verbesserung(Chatgpt)
 
-4.4.1.1. Einsatz von Richtmikrofonen oder Mikrofonarrays
+1. Einsatz von Richtmikrofonen oder Mikrofonarrays
 
 Problem: Die aktuellen Mikrofone erfassen Umgebungsgeräusche, was zu störenden Nebengeräuschen führt.
 Lösung:
@@ -511,14 +501,14 @@ Welche Lösung ist besser für die Roboter NAO?
 
 #### Wenn sich der Schiedsrichter bewegt und die Roboter aus mehreren Winkeln den Schall aufnehmen müssen, dann ist ein Mikrofonarray die bessere Lösung.
 
-4.4.1.2. Verbesserung der Aufnahmetechnik
+.2. Verbesserung der Aufnahmetechnik
 
  -Hochsensiblere Audiokapseln verwenden, um auch schwache Signale zuverlässig zu erfassen.
  -Vorschaltverstärker einsetzen, um das Signal-Rausch-Verhältnis zu verbessern.
 
-4.4.2. Lösungen auf Basis der Signalverarbeitung
+#  Lösungen auf Basis der Signalverarbeitung
 
-4.4.2.1. Adaptives Filtern und Rauschunterdrückung
+1. Adaptives Filtern und Rauschunterdrückung
 
 Problem: Das Pfeifensignal wird von Umgebungsgeräuschen überdeckt.
 Lösung:
@@ -526,7 +516,7 @@ Lösung:
 Dynamische Bandpassfilter einsetzen, um den relevanten Frequenzbereich des Pfeifens (~4 kHz – 6 kHz) zu isolieren.
 Adaptives Filtern mit Referenzgeräusch zur Unterdrückung von Hintergrundgeräuschen verwenden.
 
-4.4.2.2. Intelligente Signalverstärkung
+2. Intelligente Signalverstärkung
 
 Problem: Auf große Distanz ist das Signal zu schwach, um zuverlässig erkannt zu werden.
 Lösung:
@@ -534,7 +524,7 @@ Lösung:
 Dynamische Normalisierung und Verstärkung des Signals basierend auf der geschätzten Entfernung.
 Automatische Mikrofonverstärkungsregelung zur Optimierung der Erfassung.
 
-4.4.2.3. Verbesserung der Spitzenwerterkennung (Peak Detection)
+3. Verbesserung der Spitzenwerterkennung (Peak Detection)
 
 Problem: Die aktuelle Erkennung basiert auf einem statischen Schwellenwert, was bei großen Entfernungen problematisch ist.
 Lösung:
@@ -542,9 +532,9 @@ Lösung:
 -Dynamische Spitzenwerterkennung, die sich an Signalveränderungen anpasst.
 -Mustererkennungsalgorithmen (z. B. Korrelation mit einem Pfeifenmuster), um Fehlalarme zu vermeiden.
 
-4.4.3. Lösungen auf Basis der algorithmischen Optimierung
+#  Lösungen auf Basis der algorithmischen Optimierung
 
-4.4.3.1. Datenfusion mehrerer Roboter (Optimierte Triangulation)
+1. Datenfusion mehrerer Roboter (Optimierte Triangulation)
 
 Problem: Ein einzelner Roboter erkennt das Signal möglicherweise ungenau.
 Lösung:
@@ -552,7 +542,7 @@ Lösung:
 Triangulation durch mehrere Roboter verbessern und ihre Signale fusionieren, um die Position der Pfeife schneller zu bestimmen.
 Dies erhöht die Genauigkeit und Zuverlässigkeit der Erkennung.
 
-4.4.3.2. Einsatz von Künstlicher Intelligenz (Machine Learning)
+2. Einsatz von Künstlicher Intelligenz (Machine Learning)
 
 Problem: Variationen im Pfeifenton und Umgebungsgeräusche erschweren die Erkennung.
 Lösung:
@@ -603,7 +593,7 @@ Effizientere Algorithmen für FFT und Korrelation verwenden (scipy.fft statt num
 Füge @jit(nopython=True) von numba zu rechenintensiven Funktionen hinzu.
 Nutze multiprocessing, um mehrere Audiodateien parallel zu verarbeiten.
 
-5. Verbesserung der Pfeifenerkennung mit Machine Learning
+# . Verbesserung der Pfeifenerkennung mit Machine Learning
 
 Problem: Dein Algorithmus könnte das Pfeifen besser von anderen Geräuschen unterscheiden.
 Lösung:
@@ -618,9 +608,9 @@ Trainiere ein CNN-Modell mit TensorFlow/Keras, um Pfeifenmuster zu erkennen.
 Trainieren eines neuronalen Netzwerks oder eines Klassifikators (SVM, Random Forest) mit Aufnahmen von Pfeifen, um die Erkennungsleistung zu verbessern.
 Ein vortrainiertes Modell kann lernen, das Pfeifensignal auch unter schwierigen Bedingungen (Stadiongeräusche, Hall-Effekte) zu erkennen.
 
-4.4.4. Lösungen auf Basis der Positionsoptimierung der Roboter(ChatGpt)
+#  Lösungen auf Basis der Positionsoptimierung der Roboter(ChatGpt)
 
-4.4.4.1. Optimale Platzierung der Roboter auf dem Spielfeld
+1. Optimale Platzierung der Roboter auf dem Spielfeld
 
 Problem: Einige Roboter sind zu weit entfernt und erfassen das Pfeifensignal schlecht.
 Lösung:
