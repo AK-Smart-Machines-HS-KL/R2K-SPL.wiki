@@ -159,7 +159,6 @@ Dies entspricht der Gleichung für die Schallausbreitung:
     <th>Vergleich (Entfernung)</th>
     <th>Erster Peak (Index)</th>
     <th>Zweiter Peak (Index)</th>
-    <th>Zeitdifferenz (s)</th>
     <th>Entfernungsdifferenz (cm)</th>
     <th>Berechnete Zeitdifferenz Δt (s)</th>
   </tr>
@@ -167,41 +166,36 @@ Dies entspricht der Gleichung für die Schallausbreitung:
     <td>50 cm - 100 cm</td>
     <td>13700</td>
     <td>9700</td>
-    <td>1.891276</td>
     <td>50</td>
-    <td>0.14577</td>
+    <td>0.28</td>
   </tr>
   <tr>
     <td>150 cm - 200 cm</td>
     <td>11500</td>
     <td>9000</td>
-    <td>1.891276</td>
     <td>50</td>
-    <td>0.14577</td>
+    <td>0.82</td>
   </tr>
   <tr>
     <td>250 cm - 300 cm</td>
     <td>15000</td>
     <td>10100</td>
-    <td>1.503906</td>
     <td>50</td>
-    <td>0.14577</td>
+    <td>0,4</td>
   </tr>
   <tr>
     <td>350 cm - 400 cm</td>
     <td>6500</td>
     <td>80100</td>
-    <td>1.503906</td>
     <td>50</td>
-    <td>0.14577</td>
+    <td>0.01</td>
   </tr>
   <tr>
     <td>450 cm - 500 cm</td>
     <td>9500</td>
     <td>7200</td>
-    <td>1.503906</td>
     <td>50</td>
-    <td>0.14577</td>
+    <td>0.012</td>
   <tr>
 </table>
 
@@ -311,83 +305,83 @@ Diese Differenz entspricht der Gleichung:
   </tr>
   <tr>
     <td>Grafik1</td>
-    <td>13700</td>
-    <td>9700</td>
-    <td>1.891276</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>1150</td>
+    <td>1950</td>
+    <td>1.99</td>
+    <td>2,4</td>
+    <td>0.41</td>
   </tr>
   <tr>
     <td>Grafik2</td>
-    <td>11500</td>
-    <td>9000</td>
-    <td>1.891276</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>1450</td>
+    <td>1500</td>
+    <td>1.2</td>
+    <td>1,9</td>
+    <td>0.7</td>
   </tr>
   <tr>
     <td>Grafik3</td>
-    <td>15000</td>
-    <td>10100</td>
-    <td>1.503906</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>1250</td>
+    <td>1700</td>
+    <td>1.99</td>
+    <td>2,4</td>
+    <td>0.41</td>
   </tr>
   <tr>
     <td>Grafik4</td>
-    <td>6500</td>
-    <td>8100</td> <!-- Correction : 80100 semblait être une erreur -->
-    <td>1.503906</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>1250</td>
+    <td>1650</td> <!-- Correction : 80100 semblait être une erreur -->
+    <td>1.99</td>
+    <td>2,4</td>
+    <td>0.41</td>
   </tr>
   <tr>
     <td>Grafik5</td>
-    <td>9500</td>
-    <td>7200</td>
-    <td>1.503906</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>1000</td>
+    <td>1000</td>
+    <td>1.09</td>
+    <td>1,8</td>
+    <td>0.71</td>
   </tr>
   <tr>
     <td>Grafik6</td>
-    <td>13700</td>
-    <td>9700</td>
-    <td>1.891276</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>1250</td>
+    <td>1450</td>
+    <td>1</td>
+    <td>1,6</td>
+    <td>0.6</td>
   </tr>
   <tr>
     <td>Grafik7</td>
-    <td>11500</td>
-    <td>9000</td>
-    <td>1.891276</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>1530</td>
+    <td>1050</td>
+    <td>4,39</td>
+    <td>4,99</td>
+    <td>0.6</td>
   </tr>
   <tr>
     <td>Grafik8</td>
-    <td>15000</td>
-    <td>10100</td>
-    <td>1.503906</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>3500</td>
+    <td>2000</td>
+    <td>0,95</td>
+    <td>1,2</td>
+    <td>0.25</td>
   </tr>
   <tr>
     <td>Grafik9</td>
-    <td>6500</td>
-    <td>8100</td> <!-- Correction : 80100 semblait être une erreur -->
-    <td>1.503906</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>950</td>
+    <td>950</td> <!-- Correction : 80100 semblait être une erreur -->
+    <td>0,98</td>
+    <td>1,2</td>
+    <td>0.22</td>
   </tr>
   <tr>
     <td>Grafik10</td>
-    <td>9500</td>
-    <td>7200</td>
-    <td>1.503906</td>
-    <td>50</td>
-    <td>0.14577</td>
+    <td>1950</td>
+    <td>1490</td>
+    <td>0,9</td>
+    <td>1,19</td>
+    <td>0.29</td>
   </tr>
 </table>
 
