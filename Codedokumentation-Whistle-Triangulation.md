@@ -7,15 +7,16 @@ der Schall in der Luft ausbreitet, wird er gedämpft, was sowohl von der zurück
 als auch von der Frequenz des Schalls abhängt. Durch die Messung dieser Dämpfung bei 
 verschiedenen Frequenzen ist es möglich, die Entfernung der Schallquelle zu schätzen.
 
- 1. Grundlagen
+# 1. Grundlagen
 
 Im Rahmen der Studie zur Erkennung von Schallsignalen durch NAO-Roboter während der RoboCup German Open 2024 ist es entscheidend zu analysieren, wie der Pfiff des Schiedsrichters in Abhängigkeit von der Entfernung wahrgenommen wird. Der Schall breitet sich in der Luft aus und unterliegt dabei einer Dämpfung sowie einer zeitlichen Verzögerung, die von der Entfernung abhängen.
 
 Das Ziel dieser Analyse ist es:
 
-Die Dämpfung des Audiosignals in Abhängigkeit von der Entfernung zu untersuchen.
-Die Verzögerung der Schallausbreitung zu beobachten.
-Die Ergebnisse mit den Theorien der akustischen Schallausbreitung zu vergleichen.
+- Die Dämpfung des Audiosignals in Abhängigkeit von der Entfernung zu untersuchen.
+- Die Verzögerung der Schallausbreitung zu beobachten.
+- Die Ergebnisse mit den Theorien der akustischen Schallausbreitung zu vergleichen.
+
 Audiosignale wurden von Robotern aufgezeichnet, die in Entfernungen zwischen 50 cm und 500 cm zur Schallquelle platziert wurden. Anschließend wurde deren Signalhüllkurve ermittelt, um die Entwicklung des Signals zu visualisieren.
 
 
@@ -27,14 +28,14 @@ Allerdings reicht die reine Entfernungsmessung nicht aus, um die Schallquelle ge
 
 Durch die Kombination dieser beiden Ansätze entsteht ein leistungsfähiges Modul zur akustischen Lokalisierung, das den Robotern ermöglicht, präzise auf akustische Signale in ihrer Spielumgebung zu reagieren.
 
-# . Durchführung der Experimente
+# 2. Durchführung der Experimente
 Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige Daten zu sammeln.
 
-##  Erforderliches Material:
- #. Ein Lautsprecher, der einen konstanten Ton erzeugt (z. B. einen Schiedsrichterpfiff bei 1000 Hz).
- #. Ein NAO-Roboter mit integrierten Mikrofonen.
- #. Eine kontrollierte Umgebung, um Störungen und Interferenzen zu minimieren.
- #. Ein Computer, um die von den NAO-Robotern erfassten Daten aufzuzeichnen und zu analysieren.
+## 2.1 Erforderliches Material:
+- Ein Lautsprecher, der einen konstanten Ton erzeugt (z. B. einen Schiedsrichterpfiff bei 1000 Hz).
+- Ein NAO-Roboter mit integrierten Mikrofonen.
+- Eine kontrollierte Umgebung, um Störungen und Interferenzen zu minimieren.
+- Ein Computer, um die von den NAO-Robotern erfassten Daten aufzuzeichnen und zu analysieren.
 
 <table border="1">
   <tr>
@@ -50,19 +51,18 @@ Dieser Abschnitt beschreibt, wie die Tests organisiert werden, um zuverlässige 
   </tr>
 </table>
 
-2.2 Experimentelles Protokoll:
+## 2.2 Experimentelles Protokoll:
 
-  1.Platzierung des NAO-Roboters in verschiedenen vordefinierten Entfernungen zum Lautsprecher (z. B.z. B. 50Cm,100Cm 150CM 2 m, 3 m usw.).
+1.Platzierung des NAO-Roboters in verschiedenen vordefinierten Entfernungen zum Lautsprecher (z. B.z. B. 50Cm,100Cm 150CM 2 m, 3 m usw.).
 
-  2.Erzeugung des Schiedsrichterpfiffs durch den Lautsprecher.
+2.Erzeugung des Schiedsrichterpfiffs durch den Lautsprecher.
 
-  3.Aufzeichnung der Audiodaten durch den NAO-Roboter: 
+3.Aufzeichnung der Audiodaten durch den NAO-Roboter: 
 
-     ### Messung der Amplitude des empfangenen Tons.
+- Messung der Amplitude des empfangenen Tons.
+- Analyse der Frequenz des Signals, um mögliche Verzerrungen durch die Entfernung zu erkennen.
 
-     ### Analyse der Frequenz des Signals, um mögliche Verzerrungen durch die Entfernung zu erkennen.
-
-  4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern
+4.Mehrfache Wiederholung des Experiments, um die Genauigkeit der Ergebnisse zu verbessern
 
 # Werkzeuge und Methoden zur Datenanalyse
 
@@ -141,7 +141,7 @@ Das Ziel dieses ersten Teils ist es, zu untersuchen, wie sich die Amplitude und 
 In den zuvor gezeigten Grafiken ist deutlich zu erkennen, dass die Signalintensität mit zunehmender Entfernung zwischen der Quelle und dem Roboter abnimmt.
 Diese Dämpfung folgt näherungsweise dem quadratischen Abstandsgesetz:
 
-A=1/d*2 
+$A =1/d \cdot 2$ 
 wobei 
 
 A die Amplitude und 
@@ -528,7 +528,7 @@ Lösung:
 
 #  Lösungen auf Basis der algorithmischen Optimierung
 
-1. Datenfusion mehrerer Roboter (Optimierte Triangulation)
+## 1. Datenfusion mehrerer Roboter (Optimierte Triangulation)
 
 Problem: Ein einzelner Roboter erkennt das Signal möglicherweise ungenau.
 Lösung:
@@ -536,7 +536,7 @@ Lösung:
 Triangulation durch mehrere Roboter verbessern und ihre Signale fusionieren, um die Position der Pfeife schneller zu bestimmen.
 Dies erhöht die Genauigkeit und Zuverlässigkeit der Erkennung.
 
-2. Einsatz von Künstlicher Intelligenz (Machine Learning)
+## 2. Einsatz von Künstlicher Intelligenz (Machine Learning)
 
 Problem: Variationen im Pfeifenton und Umgebungsgeräusche erschweren die Erkennung.
 Lösung:
@@ -552,7 +552,7 @@ Signal-Rausch-Verhältnis (SNR) berechnen, um die Qualität des gefilterten Sign
 
 Passe die Koeffizienten des Bandpassfilters (scipy.signal.butter() oder firwin) an.
 Implementiere einen Wiener-Filter mit scipy.signal.wiener().
-2. Verbesserung der Spitzenwert-Erkennung (Peak Detection)
+### 2. Verbesserung der Spitzenwert-Erkennung (Peak Detection)
 Problem: Der Algorithmus erkennt möglicherweise zu viele falsche Signale oder hat einen zu starren Schwellenwert.
 Lösung:
 Normierung des Signals vor der Erkennung, um das Signal unabhängig von der Lautstärke konsistent zu analysieren.
@@ -563,7 +563,7 @@ Adaptive Spitzenwerterkennung mit einem dynamischen Schwellenwert basierend auf 
 Füge eine Normierung des Signals hinzu (sklearn.preprocessing.normalize).
 Verwende eine Korrelation zur Mustererkennung (scipy.signal.correlate()).
 Passe find_peaks() so an, dass der Schwellenwert dynamisch berechnet wird.
-3. Optimierung der Triangulation mit mehreren Robotern
+### 3. Optimierung der Triangulation mit mehreren Robotern
 Problem: Die Position des Pfeifensignals könnte präziser berechnet werden.
 Lösung:
 Verwendung eines Regressionsalgorithmus, um die Lokalisierung zu optimieren.
@@ -575,7 +575,7 @@ Implementiere einen Kalman-Filter (filterpy.KalmanFilter).
 Nutze lineare Regression für TDOA-Daten (numpy.linalg.lstsq()).
 Überprüfe, ob die Berechnung in Echtzeit optimiert ist.
 
-4. Optimierung der Rechengeschwindigkeit
+### 4. Optimierung der Rechengeschwindigkeit
 
 Problem: Die Signalverarbeitung kann auf einigen Robotern langsam sein.
 Lösung:
