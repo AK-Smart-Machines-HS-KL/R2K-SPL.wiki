@@ -94,13 +94,6 @@ a) Extraktion der Signalhüllkurve
 
 Die Amplitude des Signals wurde durch eine Signalhüllkurve analysiert, die durch Tiefpassfilterung gewonnen wurde.
 Dadurch konnte die Dämpfung der Amplitude mit zunehmender Entfernung besser sichtbar gemacht werden.
- ## code:
- def butter_lowpass_filter(data, cutoff, fs, order=5):
-    """Wende einen Tiefpassfilter an, um das Signal zu glätten."""
-    nyq = 0.5 * fs
-    normal_cutoff = cutoff / nyq
-    b, a = butter(order, normal_cutoff, btype='low', analog=False)
-    return filtfilt(b, a, data)
 
 b) Spitzenwertdetektion
 Die Hauptspitzen der Signale wurden mit scipy.signal.find_peaks() identifiziert.
@@ -113,6 +106,89 @@ Diese Werte wurden genutzt, um die Position der Schallquelle zu bestimmen.
 d) Visualisierung und Vergleich der Signale
 Die Signale wurden überlagert und in Zeit-Amplituden-Diagrammen analysiert, um die Kurven von BIGMAMA und DIKDIK zu vergleichen.
 Die Entwicklung der Amplitude wurde in Abhängigkeit von der Entfernung betrachtet, um die Schalldämpfung gemäß dem quadratischen Abstandsgesetz zu validieren.
+# Code1
+
+# code2:
+//import numpy as np
+import matplotlib.pyplot as plt
+import scipy.io.wavfile as wav
+from scipy.signal import hilbert, butter, filtfilt, find_peaks
+
+def butter_lowpass_filter(data, cutoff, fs, order=5):
+    """Wendet einen Tiefpassfilter an, um das Signal zu glätten."""
+    nyq = 0.5 * fs
+    normal_cutoff = cutoff / nyq
+    b, a = butter(order, normal_cutoff, btype='low', analog=False)
+    return filtfilt(b, a, data)
+
+def plot_shifted_audio_signals():
+    """
+    Liest die Audiodateien 'experiment004cBIGMAMA.wav' und 'experiment004cDIKDIK.wav',
+    wendet eine manuelle Verschiebung zwischen den Signalen an, erkennt Peaks und zeigt die Zeitdifferenz an.
+    """
+
+    # Definition der Audiodateien
+    file1 = "experiment004cBIGMAMA.wav"
+    file2 = "experiment004cDIKDIK.wav"
+    label1 = "BIGMAMA"
+    label2 = "DIKDIK"
+
+    # Audiodateien lesen
+    sample_rate1, data1 = wav.read(file1)
+    sample_rate2, data2 = wav.read(file2)
+
+    # Falls die Dateien Stereo sind, nur einen Kanal verwenden
+    if len(data1.shape) > 1:
+        data1 = data1[:, 0]
+    if len(data2.shape) > 1:
+        data2 = data2[:, 0]
+
+    # Zeitachsen erstellen
+    duration = min(len(data1) / sample_rate1, len(data2) / sample_rate2)
+    time = np.linspace(0, duration, num=len(data1))
+
+    # Extrahieren der Signalhüllkurve mit der Hilbert-Transformation
+    envelope1 = np.abs(hilbert(data1))
+    envelope2 = np.abs(hilbert(data2))
+
+    # Tiefpassfilter anwenden, um die Hüllkurve zu glätten
+    cutoff_freq = 10
+    envelope1_smooth = butter_lowpass_filter(envelope1, cutoff_freq, sample_rate1)
+    envelope2_smooth = butter_lowpass_filter(envelope2, cutoff_freq, sample_rate2)
+
+    # **Manuelle Verschiebung hinzufügen**
+    shift_time = 0.5  # Definiere die Verschiebung in Sekunden
+    shift_samples = int(shift_time * sample_rate1)
+    envelope2_smooth = np.pad(envelope2_smooth, (shift_samples, 0), mode='constant')[:len(envelope1_smooth)]
+
+    # **Erkennung der Hauptpeaks**
+    peaks1, _ = find_peaks(envelope1_smooth, height=0.5 * max(envelope1_smooth))
+    peaks2, _ = find_peaks(envelope2_smooth, height=0.5 * max(envelope2_smooth))
+
+    # **Berechnung der Zeitdifferenz zwischen den Peaks**
+    if len(peaks1) > 0 and len(peaks2) > 0:
+        time_diff = (time[peaks2[0]] - time[peaks1[0]])  # Differenz zwischen den ersten erkannten Peaks
+        print(f"Zeitdifferenz zwischen den Hauptpeaks: {time_diff:.3f} Sekunden")
+
+    # **Plottet die Kurven mit sichtbarer Verschiebung**
+    plt.figure(figsize=(12, 6))
+    plt.plot(time, envelope1_smooth, label=label1, linewidth=2, color="blue")
+    plt.plot(time, envelope2_smooth, label=label2, linewidth=2, color="red")
+
+    # **Markiert die erkannten Peaks**
+    plt.scatter(time[peaks1], envelope1_smooth[peaks1], color="blue", marker="o", label=f"Peaks {label1}")
+    plt.scatter(time[peaks2], envelope2_smooth[peaks2], color="red", marker="x", label=f"Peaks {label2}")
+
+    # Diagrammanpassung
+    plt.xlabel("Zeit (s)")
+    plt.ylabel("Amplitude")
+    plt.title("Grafische Analyse der Audiosignale 004cBIGMAMA & 004cDIKDIK mit Verschiebung")
+    plt.legend()
+    plt.grid()
+    plt.show()
+
+# **Automatische Ausführung**
+plot_shifted_audio_signals()//
 
 # Konkrete Analyse der Ergebnisse –
 
