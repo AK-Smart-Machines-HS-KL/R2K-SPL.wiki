@@ -1,7 +1,9 @@
 # 
 Datum: 28.02.25
+
 Autor: emnz1001@std.hs-kl.de
-Version: V15
+
+
 
 # Einleitung
 
