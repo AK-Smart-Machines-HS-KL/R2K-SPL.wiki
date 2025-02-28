@@ -1,3 +1,6 @@
+# Datum: 28.02.25
+Autor: emnz1001
+Version: V15
 
 # Einleitung
 
