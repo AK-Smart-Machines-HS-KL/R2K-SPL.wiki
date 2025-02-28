@@ -78,9 +78,9 @@ scipy.signal: Zur Signalanalyse (Filterung, Spitzenwertdetektion, Fourier-Transf
 librosa: Zur Verarbeitung von Audiodateien und Extraktion von Merkmalen.
 pandas: Zur Organisation der Daten und Durchführung statistischer Analysen.
 Zusätzliche Software:
-
 Audacity: Zur Visualisierung und Überprüfung der aufgezeichneten Audiosignale.
 MATLAB (optional): Zur Modellierung von Filtern und Berechnung der TDOA (Time Difference of Arrival).
+
 
 2. Methoden zur Analyse der Audiosignale
 
@@ -88,6 +88,13 @@ a) Extraktion der Signalhüllkurve
 
 Die Amplitude des Signals wurde durch eine Signalhüllkurve analysiert, die durch Tiefpassfilterung gewonnen wurde.
 Dadurch konnte die Dämpfung der Amplitude mit zunehmender Entfernung besser sichtbar gemacht werden.
+ ## code:
+ def butter_lowpass_filter(data, cutoff, fs, order=5):
+    """Wende einen Tiefpassfilter an, um das Signal zu glätten."""
+    nyq = 0.5 * fs
+    normal_cutoff = cutoff / nyq
+    b, a = butter(order, normal_cutoff, btype='low', analog=False)
+    return filtfilt(b, a, data)
 
 b) Spitzenwertdetektion
 Die Hauptspitzen der Signale wurden mit scipy.signal.find_peaks() identifiziert.
@@ -597,6 +604,7 @@ Verwendung eines CNN oder LSTM, um Pfeifen auf Spektrogrammen zu analysieren.
 ##  Mögliche Änderungen in deinem Code:
 
 Implementiere einen SVM-Klassifikator mit sklearn.SVM.
+
 Trainiere ein CNN-Modell mit TensorFlow/Keras, um Pfeifenmuster zu erkennen.
 
 Trainieren eines neuronalen Netzwerks oder eines Klassifikators (SVM, Random Forest) mit Aufnahmen von Pfeifen, um die Erkennungsleistung zu verbessern.
