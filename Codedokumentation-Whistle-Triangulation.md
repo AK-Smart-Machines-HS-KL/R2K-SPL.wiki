@@ -106,7 +106,65 @@ Diese Werte wurden genutzt, um die Position der Schallquelle zu bestimmen.
 d) Visualisierung und Vergleich der Signale
 Die Signale wurden überlagert und in Zeit-Amplituden-Diagrammen analysiert, um die Kurven von BIGMAMA und DIKDIK zu vergleichen.
 Die Entwicklung der Amplitude wurde in Abhängigkeit von der Entfernung betrachtet, um die Schalldämpfung gemäß dem quadratischen Abstandsgesetz zu validieren.
-# Code1
+# Code1:
+import numpy as np
+import matplotlib.pyplot as plt
+import scipy.io.wavfile as wav
+from scipy.signal import hilbert
+
+def plot_smoothed_audio_signals():
+    """
+    Liest die Audiodateien '150cm.wav' und '200cm.wav', wendet eine Filterung und Interpolation an,
+    um eine glatte Kurve zu zeichnen und Peaks hervorzuheben.
+    """
+
+    # Definition der Audiodateien
+    file1 = "150cm.wav"
+    file2 = "200cm.wav"
+    label1 = "150 cm"
+    label2 = "200 cm"
+
+    # Audiodateien lesen
+    sample_rate1, data1 = wav.read(file1)
+    sample_rate2, data2 = wav.read(file2)
+
+    # Falls die Dateien Stereo sind, nur einen Kanal verwenden
+    if len(data1.shape) > 1:
+        data1 = data1[:, 0]
+    if len(data2.shape) > 1:
+        data2 = data2[:, 0]
+
+    # Zeitachsen erstellen
+    time1 = np.linspace(0, len(data1) / sample_rate1, num=len(data1))
+    time2 = np.linspace(0, len(data2) / sample_rate2, num=len(data2))
+
+    # Hüllkurve des Signals mit der Hilbert-Transformation berechnen
+    envelope1 = np.abs(hilbert(data1))
+    envelope2 = np.abs(hilbert(data2))
+
+    # Reduzierung der Anzahl der Punkte für eine glattere Darstellung
+    step = 500  # Diesen Wert anpassen, um die Glättung zu verändern
+    time1_smooth = time1[::step]
+    time2_smooth = time2[::step]
+    envelope1_smooth = envelope1[::step]
+    envelope2_smooth = envelope2[::step]
+
+    # Gezeichnete geglättete Kurven
+    plt.figure(figsize=(12, 6))
+    plt.plot(time1_smooth, envelope1_smooth, label=label1, linewidth=2)  # Dickere Linie
+    plt.plot(time2_smooth, envelope2_smooth, label=label2, linewidth=2)  # Dickere Linie
+
+    # Diagrammanpassung
+    plt.xlabel("Zeit (s)")
+    plt.ylabel("Amplitude")
+    plt.title("Hüllkurve der Audiosignale (Glättung und sichtbare Peaks)")
+    plt.legend()
+    plt.grid()
+    plt.show()
+
+ **Automatische Ausführung**
+plot_smoothed_audio_signals()
+
 
 # code2:
 //import numpy as np
@@ -187,8 +245,8 @@ def plot_shifted_audio_signals():
     plt.grid()
     plt.show()
 
-# **Automatische Ausführung**
-plot_shifted_audio_signals()//
+ **Automatische Ausführung**
+plot_shifted_audio_signals()
 
 # Konkrete Analyse der Ergebnisse –
 
