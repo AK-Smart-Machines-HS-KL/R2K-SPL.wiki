@@ -133,7 +133,7 @@ Jonas Lambing(BBS KL): Cards, Deployment
 Wie ihr mitmachen könnt:  Den Discord Server joinen und am besten Wilhelm oder Thomas anschreiben.
 [Unser Discord Server](https://discord.gg/pSPruthy6T). Unsere wöchentliche Treffen sind immer 
 
-###        Dienstags, 17.oo Uhr, online (Discord)
+###        Mittwochs, 17.oo Uhr, online (Discord)
 
 Wir suchen immer Studierende für Entwicklung, Social Media oder Organisation.
 Es wird keinerlei Erfahrung vorausgesetzt. Bei uns gilt das Motto "Learning by Doing".
