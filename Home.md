@@ -59,6 +59,8 @@ Wilhelm Simus (AI): Team Captain, Teach-In
 
 Samuel Njike (AI): Teach-In und Hybride KI
 
+Dennis Fuhrmann(AI): Kicks, Taktik, Wartungen
+
 
 **2023**
 
