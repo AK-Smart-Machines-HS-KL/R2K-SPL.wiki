@@ -54,16 +54,13 @@
 ## Unterstützte Betriebssysteme
 - Ubuntu 20.04
 - Ubuntu 22.04 (wenn man den Code über die Konsole mit `NO_CLION=true` baut)
-- Windows 10 (bis End of Life im Oktober 2025)
 - Windows 11
-- ~~MacOS~~ (zwar theoretisch unterstützt, wird es derzeit von keinem Team-Mitglied aktiv genutzt)
+- MacOS (aber Support schwierig, da von kaum einem Team-Mitglied aktiv genutzt)
 
 ## Unterstützte IDE
 - Visual Studio Community Edition 2022
 - Visual Studio Community Edition 2019
 - Visual Studio Code
-- ~~CodeLite~~
-- ~~XCode~~
 
 # Installation unter Windows
 
@@ -223,7 +220,7 @@ Man kann die benötigten Pakete und Software in Ubuntu einfach in einem Rutsch �
 
 `sudo apt update && sudo apt upgrade`
 
-`sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd`
+`sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl5-dev libqt5svg5-dev lld llvm net-tools ninja-build pigz qtbase5-dev rsync wish xterm xxd build-essential`
 
 ### Git konfigurieren
 
