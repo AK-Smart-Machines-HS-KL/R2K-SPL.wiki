@@ -66,12 +66,12 @@ git config --global user.name "Vorname Nachname"
 ```
 
 ```bash
-git config --global user.email "deine.mail@provider.endung"
+git config --global user.email "deine_email@beispiel.com"
 ```
 
 ## Die Codebase
 
-Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Wechsle hierzu mit dem `cd`-Befehl in ein Workspace-Verzeichnis deiner Wahl. Wenn du noch kein Workspace hast, kannst du dir erst ein Workspace-Verzeichnis einrichten. Wenn das alles schon feststeht kannst du den Teil überspringen und direkt [das Repository klonen](#repository-klonen)
+Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Wechsle hierzu mit dem `cd`-Befehl in ein Workspace-Verzeichnis deiner Wahl. Wenn du noch kein Workspace hast, kannst du dir erst ein Workspace-Verzeichnis einrichten. Wenn das alles schon feststeht kannst du direkt [zum nächsten Schritt springen](#ssh-einrichten)
 
 ### Workspace einrichten
 
@@ -80,22 +80,107 @@ Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun di
 Die R-ZWEI KICKERS richten in der Regel im Home-Verzeichnis ein Workspace namens `Develop` ein und klonen relevante Repositories da hinein. Im folgenden Abschnitt arbeiten wir also mit einem Workspace namens `Develop`, auch wenn er bei euch anders heißen kann.
 
 Im Terminal ist das Erstellen ein einfacher Drei-Schritte-Prozess:
-+ Navigiere zum Home-Verzeichnis
 
-```bash
-cd ~
-```
-+ Erstelle ein Verzeichnis für deinen Workspace. Wenn du schon ein gleichnamiges Verzeichnis hast, wird das System einen Fehler werfen: `mkdir: cannot create directory ‘Develop’: File exists`. Das ist in Ordnung, du kannst dann einfach mit dem nächsten Schritt weitermachen.
+1. Navigiere zum Home-Verzeichnis
 
-```bash
-mkdir Develop
-```
-+ Öffne deinen Workspace (hier den Ordner `Develop`)
+   ```bash
+   cd ~
+   ```
 
-```bash
-cd Develop
-```
+2. Erstelle ein Verzeichnis für deinen Workspace.
+   Wenn du schon ein gleichnamiges Verzeichnis hast, wird das System einen Fehler werfen:
+   `mkdir: cannot create directory ‘Develop’: File exists`.
+   Das ist in Ordnung, du kannst dann einfach mit dem nächsten Schritt weitermachen.
+
+   ```bash
+   mkdir Develop
+   ```
+
+3. Öffne deinen Workspace (hier den Ordner `Develop`)
+
+   ```bash
+   cd Develop
+   ```
+
 Alternativ kann man sich natürlich auch im File-Explorer das Verzeichnis erstellen und mit Rechtsklick ein Terminal-Fenster darin öffnen (s. Abbildung).
+
+### SSH einrichten
+
+Um effektiv mit GitHub-Repositories zu arbeiten verwenden wir SSH (=Secure Shell), ein Netzwerkprotokoll, welches deinem Computer erlaubt mit dem Remote Repository über das Internet zu kommunizieren.
+
+#### Einen neuen SSH-Key anlegen
+
+1. Öffne ein Terminal (oder verwende das noch offene Terminal, falls du es noch nicht geschlossen hast)
+
+2.  Generiere den benötgten Key lokal auf deiner Maschine
+
+   ```shell
+   ssh-keygen -t ed25519 -C "deine_email@beispiel.com"
+   ```
+
+   > \[!Anmerkung]
+   > Wenn du auf einem Legacy-System arbeitest, das den Ed25519-Algorithm nicht unterstützt, verwende:
+   >
+   > ```shell
+   > ssh-keygen -t rsa -b 4096 -C "deine_email@beispiel.com"
+   > ```
+
+   Hiermit wird ein neuer SSH-Key angelegt, mit der angegebenen E-Mail-Adresse als Label.
+
+   ```shell
+   > Generating public/private ALGORITHMUS key pair.
+   ```
+
+   Es kommt evtl ein Prompt `Enter a file in which to save the key`. Drücke **Enter** um den default Speicherort zu akzeptieren.
+   Bitte beachte, dass für zuvor generierte SSH-Keys `ssh-keygen` evtl danach fragt, diese zu überschreiben.
+   In diesem Fall wird empfohlen einen selbst benannten SSH-Key zu erstellen.
+   Um das zu bewerkstelligen, gib den default Speicherort an und ersetze `id\_ALGORITHMUS` mit deinem selbst erstellten Key-Namen.
+
+   ```shell
+   > Enter a file in which to save the key (/Users/DU/.ssh/id_ALGORITHMUS): [Press enter]
+   ```
+3. Wenn der Prompt kommt, gib zweimal ein sicheres Passwort an. Wenn du hier einfach **Enter** drückst, wird das Passwort übersprungen.
+   Bei Arbeits-Computern und generell Rechnern, die nicht privat von dir genutzt werden, wird das Setzen eines Passworts aber dringend empfohlen.
+
+   ```shell
+   > Enter passphrase (empty for no passphrase): [Type a passphrase]
+   > Enter same passphrase again: [Type passphrase again]
+   ```
+
+#### Den SSH-Key dem `ssh-agent` hinzufügen
+
+Bevor du dem `ssh-agent` einen neuen SSH-Key zur Verwaltung deiner Keys hinzufügst, solltest du nach existierenden Keys geschaut und einen neuen SSH-Key generiert haben.
+
+1. Starte den `ssh-agent` im Hintergrund.
+
+   ```shell
+   $ eval "$(ssh-agent -s)"
+   > Agent pid 59566
+   ```
+
+   Abhängig von deiner Umgebung könnte es sein, dass du einen anderen Befehl brauchst.
+   Zum Beispiel könnte es sein, dass du root-Zugriff brauchst und `sudo -s -H` vorm Starten des `ssh-agent` ausführen musst.
+   Oder es könnte sein, dass du `exec ssh-agent bash` oder `exec ssh-agent zsh` zum Ausführen des `ssh-agent` eingeben musst.
+
+2. Füge deinen privaten Schlüssel dem `ssh-agent` hinzu.
+
+   Wenn du einen Schlüssel mit einem anderen Namen generiert hast oder wenn du einen Schlüssel mit einem anderen Namen hinzufügst,
+   ersetze *id\_ed25519* im folgenden Befehl mit dem Namen deiner privaten Key-Datei.
+
+   ```shell
+   ssh-add ~/.ssh/id_ed25519
+   ```
+
+3. Füge den öffentlichen SSH-Key deinem Account auf GitHub hinzu:
+   + Öffne das GitHub-Web-Interface und logge dich mit deinen Zugangsdaten ein
+   + Navigiere hierzu in die Einstellungen (oben rechts auf das Profilbild klicken, dann `Settings`)
+   + Im Menü links findest du einen Punkt `SSH and GPG Keys`. Klicke drauf.
+   + Wechsel zurück zu deinem Terminal und lasse dir deinen Public-Key anzeigen.
+     Beachte dabei, dass du *id\_ed25519* im folgenden Befehl mit dem Namen deiner Key-Datei ersetzen solltest, wenn du einen eigenen Namen gesetzt hattest.
+
+   ```shell
+   more ./ssh/id_ed25519.pub
+   ```
 
 ### Repository klonen
 
@@ -105,7 +190,7 @@ Wir haben erfolgreich zum Workspace-Verzeichnis (hier `Develop`) navigiert und h
 git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git
 ```
 
-❗ ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ ❗ 
+ ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ 
 
 📓 Ein gutes Indiz dafür, dass man es falsch gemacht hat ist, wenn das Repository quasi sofort geklont ist, selbst auch schwächeren Rechnern. Wegen der Rekursion sollte es eigentlich einen Moment dauern, da hintereinander Submodule mit geklont werden.
 
@@ -128,24 +213,25 @@ Alternativ kannst du über das grafische Interface VSCode öffnen und dann mit `
 
 ### Den Simulator bauen
 
-In VSCode öffne nun eine integrierte Konsole (im Menü `Ansicht>Konsole` oder über das Kürzel `Strg + Shift + ~`) und führe dort die folgenden Kommandos aus:
-+ Navigiere ins Verzeichnis `Make/VSCode`
+In VSCode öffne nun eine integrierte Konsole (im Menü `Ansicht>Konsole` oder über das Kürzel ```Strg + Shift + ` ```) und führe dort die folgenden Kommandos aus:
 
-```bash
-cd Make/VSCode
-```
+1. Navigiere ins Verzeichnis `Make/VSCode`
 
-+ Führe das `generate`-Skript aus
+   ```bash
+   cd Make/VSCode
+   ```
 
-```bash
-./generate
-```
+2. Führe das `generate`-Skript aus
 
-+ Navigiere zurück zum Projektverzeichnis
+   ```bash
+   ./generate
+   ```
 
-```bash
-cd ../..
-```
+3. Navigiere zurück zum Projektverzeichnis
+
+   ```bash
+   cd ../..
+   ```
 
 Diese Sequenz kopiert unsere Voreinstellungen von `Make/VSCode/default_settings` in den `_.vscode_`-Ordner. Diese Voreinstellungen sind nur ein Anfang. Konfiguriere dein VSCode gerne so, wie du es magst!
 
@@ -153,7 +239,7 @@ Diese Sequenz kopiert unsere Voreinstellungen von `Make/VSCode/default_settings`
 
 Um empfehlenswerte Extentions zu installieren, navigiere zum Extentions Tab, gebe in die Suchleiste `@recommended` ein und drücke auf das Cloud Icon.
 
-📓 Notiz: Es ist möglich, dass die Workspace Settings nicht direkt von VSCode gesehen werden. Im diesem Fall muss VSCode neu gestartet werden.
+📓 Notiz: Es ist möglich, dass die Workspace Settings nicht direkt von VSCode gesehen werden. In diesem Fall muss VSCode neu gestartet werden.
 
 Mit diesen Extensions sollte das Arbeiten an diesem Projekt erleichtert werden:
 
@@ -166,4 +252,4 @@ Mit diesen Extensions sollte das Arbeiten an diesem Projekt erleichtert werden:
 
 Der Code kann nun mit diesen Buttons gebaut werden ohne dass man jedes Mal die Konsolenbefehle ausführen muss. Die Konfiguration (ob `Debug`, `Develop` oder `Release`) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
 
-Der Simulator wird einige Zeit brauchen, um gebaut zu werden.
+Der Simulator und die Roboter-Build-Targets werden einige Zeit brauchen, um gebaut zu werden.
