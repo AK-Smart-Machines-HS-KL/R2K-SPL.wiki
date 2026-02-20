@@ -154,7 +154,11 @@ Bevor du dem `ssh-agent` einen neuen SSH-Key zur Verwaltung deiner Keys hinzufü
 1. Starte den `ssh-agent` im Hintergrund.
 
    ```shell
-   $ eval "$(ssh-agent -s)"
+   eval "$(ssh-agent -s)"   
+   ```
+   
+   Die Ausgabe sollte eine Prozess-ID sein
+   ```shell
    > Agent pid 59566
    ```
 
