@@ -265,4 +265,6 @@ Mit diesen Extensions sollte das Arbeiten an diesem Projekt erleichtert werden:
 
 Der Code kann nun mit diesen Buttons gebaut werden ohne dass man jedes Mal die Konsolenbefehle ausführen muss. Die Konfiguration (ob `Debug`, `Develop` oder `Release`) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
 
-Der Simulator und die Roboter-Build-Targets werden einige Zeit brauchen, um gebaut zu werden.
+Der Simulator und die Roboter-Build-Targets werden einige Zeit brauchen, um gebaut zu werden. Klicke zum Verifizieren auf `Sim Dev`, was den Simulator im `Develop`-Modus bauen und ausführen sollte. Wenn der Build erfolgreich war sollte der Simulator mit folgendem Fenster starten.
+
+<img width="606" height="433" alt="image" src="https://github.com/user-attachments/assets/ef559d37-3c29-4c4b-b928-d85fc62b8072" />
