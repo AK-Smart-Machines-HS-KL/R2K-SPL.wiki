@@ -248,7 +248,7 @@ In VSCode öffne nun ein Terminal (im Menü `Ansicht>Konsole` oder über das Kü
 
 Diese Sequenz kopiert unsere Voreinstellungen von `Make/VSCode/default_settings` in den `_.vscode_`-Ordner. Diese Voreinstellungen sind nur ein Anfang. Konfiguriere dein VSCode gerne so, wie du es magst!
 
-![recommended_extensions](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/2eb295f2-8e57-445c-9034-58c4da4dea01)
+<img width=50% align="right" alt="recommended extensions" src="https://github.com/user-attachments/assets/d28b2ed0-9bb5-411d-b64f-daa007d6dd66" />
 
 Um empfehlenswerte Extentions zu installieren, navigiere zum Extentions Tab, gebe in die Suchleiste `@recommended` ein und drücke auf das Cloud Icon.
 
@@ -261,8 +261,8 @@ Mit diesen Extensions sollte das Arbeiten an diesem Projekt erleichtert werden:
 + mit /\*\* ENTER können Doxygen Comment Blocks generiert werden
 + Auf der unteren Taskleiste werden dank des vorhin ausgeführten `generate`-Skripts `Build`- und `Run`-Buttons für den Simulator gerendert
 
-![Buttons](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/13a96ccd-a3eb-49f3-bc2b-904901087c15)
+<img width=50% align="right" alt="Buttons" src="https://github.com/user-attachments/assets/87349ab2-0316-49cc-bb84-9d99d0cecb1f" />
 
- Der Code kann nun mit diesen Buttons gebaut werden ohne dass man jedes Mal die Konsolenbefehle ausführen muss. Die Konfiguration (ob `Debug`, `Develop` oder `Release`) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
+Der Code kann nun mit diesen Buttons gebaut werden ohne dass man jedes Mal die Konsolenbefehle ausführen muss. Die Konfiguration (ob `Debug`, `Develop` oder `Release`) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
 
 Der Simulator und die Roboter-Build-Targets werden einige Zeit brauchen, um gebaut zu werden.
