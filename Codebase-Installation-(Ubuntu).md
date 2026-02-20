@@ -195,7 +195,7 @@ Du solltest nun in der Lage sein das Repository zu klonen.
 Wir haben erfolgreich zum Workspace-Verzeichnis (hier `Develop`) navigiert und hier hinein klonen wir jetzt unser Repository. Führe dazu den folgenden Befehl aus:
 
 ```bash
-git clone --recursive https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL.git
+git clone --recursive git@github.com:AK-Smart-Machines-HS-KL/R2K-SPL.git
 ```
 
  ❗ ACHTUNG: Vergiss das `--recursive` in dem Befehl nicht. Ohne rekursives Klonen bekommst du nicht das vollständige Repository und es wird an deinem Ende nicht bauen. ❗ 
