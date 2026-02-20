@@ -221,7 +221,8 @@ Alternativ kannst du über das grafische Interface VSCode öffnen und dann mit `
 
 ### Den Simulator bauen
 
-In VSCode öffne nun eine integrierte Konsole (im Menü `Ansicht>Konsole` oder über das Kürzel ```Strg + Shift + ` ```) und führe dort die folgenden Kommandos aus:
+Wir nutzen keine manuellen Makefiles im Terminal, sondern generieren die Konfiguration für VS Code.
+In VSCode öffne nun ein Terminal (im Menü `Ansicht>Konsole` oder über das Kürzel ```Strg + Shift + ` ```) und führe dort die folgenden Kommandos aus:
 
 1. Navigiere ins Verzeichnis `Make/VSCode`
 
@@ -258,6 +259,6 @@ Mit diesen Extensions sollte das Arbeiten an diesem Projekt erleichtert werden:
 
 ![Buttons](https://github.com/AK-Smart-Machines-HS-KL/R2K-SPL/assets/25372247/13a96ccd-a3eb-49f3-bc2b-904901087c15)
 
-Der Code kann nun mit diesen Buttons gebaut werden ohne dass man jedes Mal die Konsolenbefehle ausführen muss. Die Konfiguration (ob `Debug`, `Develop` oder `Release`) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
+ Der Code kann nun mit diesen Buttons gebaut werden ohne dass man jedes Mal die Konsolenbefehle ausführen muss. Die Konfiguration (ob `Debug`, `Develop` oder `Release`) ist dabei in der jeweiligen Beschriftung der Buttons gegeben.
 
 Der Simulator und die Roboter-Build-Targets werden einige Zeit brauchen, um gebaut zu werden.
