@@ -181,6 +181,14 @@ Bevor du dem `ssh-agent` einen neuen SSH-Key zur Verwaltung deiner Keys hinzufü
    ```shell
    more ./ssh/id_ed25519.pub
    ```
+   + Auf der Konsole sollte dir dein Public-Key als Text angezeigt werden. Diesen möchtest du nun kopieren (`Strg + Shift + C` oder `Rechtsklick + Kopieren`
+   + Wechsel zurück zum Browserfenster und klicke im SSH-Keys Menü auf den Button `New SSH Key` (ein grüner Button oben rechts)
+   + Füge den vorhin kopierten Schlüssel unten in das Textfeld ein
+   + Gib dem Key einen Titel (das Einfügen setzt in der Regel erst mal deine E-Mail als Titel, du möchtest dies ersetzen).
+     Ich empfehle dir mit dem Titel den Rechner zu identifizieren, dessen Key du hinzufügst, so weißt du wenn der Key abläuft,
+     an welchem Rechner du einen neuen generieren musst.
+
+Du solltest nun in der Lage sein das Repository zu klonen.
 
 ### Repository klonen
 
