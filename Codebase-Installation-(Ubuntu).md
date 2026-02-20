@@ -183,7 +183,7 @@ Bevor du dem `ssh-agent` einen neuen SSH-Key zur Verwaltung deiner Keys hinzufü
      Beachte dabei, dass du *id\_ed25519* im folgenden Befehl mit dem Namen deiner Key-Datei ersetzen solltest, wenn du einen eigenen Namen gesetzt hattest.
 
    ```shell
-   more ./ssh/id_ed25519.pub
+   more ~/.ssh/id_ed25519.pub
    ```
    + Auf der Konsole sollte dir dein Public-Key als Text angezeigt werden. Diesen möchtest du nun kopieren (`Strg + Shift + C` oder `Rechtsklick + Kopieren`
    + Wechsel zurück zum Browserfenster und klicke im SSH-Keys Menü auf den Button `New SSH Key` (ein grüner Button oben rechts)
