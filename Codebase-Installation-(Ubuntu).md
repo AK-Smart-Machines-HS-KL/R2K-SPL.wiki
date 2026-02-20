@@ -2,31 +2,40 @@
 
 ## Voraussetzungen / Ressourcen
 
-- Rechner mit Ubuntu 22.04LTS oder neuer
+- Rechner mit Ubuntu 22.04 LTS oder neuer
 
-Zunächst möchten wir dafür sorgen, dass euer Ubuntu-System allgemein bereits auf dem neuesten Stand ist. Daher wird empfohlen `sudo apt update` gefolgt von `sudo apt upgrade` auszuführen.
+Zunächst möchten wir dafür sorgen, dass euer Ubuntu-System allgemein bereits auf dem aktuellsten Stand ist. Daher empfehlen wir zunächst die die folgenden Update-Befehle auszuführen
+
+```bash
+sudo apt update && sudo apt upgrade
+```
 
 ### Visual Studio Code
-Visual Studio Code ist ein umfangreicher Editor und im Rahmen dieses Projekts die Entwicklungsumgebung, die wir verwenden. Man kann es einfach über das den Ubuntu-eigenen App-Store installieren. Möchte man die Installation über das Terminal ausführen, so ist der Befehl
+<img width=70% alt="VSCode Interface" src="https://github.com/user-attachments/assets/a0b70698-a33d-41ab-a069-24343dd29265" align="left" />
+Visual Studio Code ist ein umfangreicher Editor und im Rahmen dieses Projekts die Entwicklungsumgebung, die wir verwenden. Man kann es einfach über den Ubuntu-eigenen App-Store installieren. Möchte man die Installation über das Terminal ausführen, so ist der Befehl
+
 ```bash
 sudo snap install code
 ```
-bereits ausreichend.
 
-Sollte die VSCode-Version aus dem Snap-Store im Laufe der Installation Probleme machen, empfehlen wir die `.deb`-Datei auf der Download-Seite von VSCode herunterzuladen (https://code.visualstudio.com/download) und VSCode damit zu installieren.
+Sollte die VSCode-Version aus dem Snap-Store aus irgendeinem Grund Probleme machen, empfehlen wir die `.deb`-Datei auf der Download-Seite von VSCode herunterzuladen (https://code.visualstudio.com/download) und VSCode damit zu installieren.
 
 Die heruntergeladene Datei sollte in etwa `code_1.109.4-1771257466_amd64.deb` heißen. (die Zahlen haben was mit Versionierung zu tun und könnten bei euch anders ausfallen).
 
 Die `.deb`-Datei könnt ihr im Terminal mit folgenden Befehlen installieren:
 + mit `apt` (empfohlen)
+
 ```bash
 sudo apt install ./dateiname.deb
 ```
 + mit `dpkg`
+
 ```bash
 sudo dpkg -i filename.deb
 ```
 ### Benötigte Packages und Software installieren
+
+<img width=35% alt="Terminal during update" align="left" src="https://github.com/user-attachments/assets/9a9531e8-8d65-4a0c-a810-8bb6c58df036" />
 
 Zur Ausführung der Software werden mehrere verschiedene Packages benötigt, die man in Ubuntu einfach in einem Rutsch über die Konsole installieren kann. Gib die folgenden Kommandos ein, um die notwendigen Packages und Module zu installieren:
 
@@ -41,22 +50,49 @@ sudo apt install clang cmake git graphviz libasound-dev libglew-dev libqt5opengl
 
 ### Git
 
+<img src="https://github.com/user-attachments/assets/955ab867-7d6b-4e82-95fe-549d796d21ac" align="left" width=10% alt="Git Logo">
 Die Versionskontrollsoftware Git wurde eben mit den vielen anderen Software-Paketen zusammen installiert. Da wir Entwickler mit verschiedenen Betriebssystemen haben und dein System noch nicht weiß wer du online bist, müssen wir kurz einige Kleinigkeiten konfigurieren.
 
-+ Um Probleme mit der Zeichensetzung zwischen Betriebssystemen zu vermeiden, gib folgende Befehle in die Konsole ein:
++ Um Probleme mit der Zeichensetzung (im Speziellen Zeilenumbrüche) zwischen Betriebssystemen zu vermeiden, gib folgende Befehle in die Konsole ein:
 ```bash
 git config --global core.autocrlf input
 git config --global core.eol lf
 ```
-+ Um deine Identität auf dem System einzurichten (achte hier darauf, dass du deine persönlichen Daten für die Platzhalter einsetzt). Wenn du `git` bereits für andere Projekte verwendest, führe diesen Schritt erst nach dem Klonen des Repository im selbigen aus und lasse dabei den Teil `--global` weg (global könnte sonst die Infos in deinen bereits eingerichteten Repositories überschreiben).
++ Um deine Identität auf dem System einzurichten (achte hier darauf, dass du deine persönlichen Daten für die Platzhalter einsetzt). Wenn du `git` bereits für andere Projekte verwendest, führe diesen Schritt erst nach dem Klonen des Repository im selbigen aus und lasse dabei den Teil `--global` weg (`global` ist eine Einstellung für das ganze System und könnte die Daten in bereits eingerichteten Repositories überschreiben).
 ```bash
 git config --global user.name "Vorname Nachname"
+```
+```bash
 git config --global user.email "deine.mail@provider.endung"
 ```
 
 ## Die Codebase
 
-Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Wechsle hierzu mit dem `cd`-Befehl in das Verzeichnis deiner Wahl, in welches du das Repository klonen willst oder alternativ: Navigiere mit dem installierten File-Explorer zu diesem Ordner und öffne darin eine Konsole.
+Nachdem alle Voraussetzungen installiert und eingerichtet sind, kannst du nun die Codebase klonen. Wechsle hierzu mit dem `cd`-Befehl in ein Workspace-Verzeichnis deiner Wahl. Wenn du noch kein Workspace hast, kannst du dir erst ein Workspace-Verzeichnis einrichten. Wenn das alles schon feststeht kannst du den Teil überspringen und direkt [das Repository klonen](#repository-klonen)
+
+### Workspace einrichten
+
+<img width=30% alt="Opening a Terminal window from file-system" src="https://github.com/user-attachments/assets/f99244f3-b5ce-402a-b335-a120e55dccb8" align="left"/>
+
+Die R-ZWEI KICKERS richten in der Regel im Home-Verzeichnis ein Workspace namens `Develop` ein und klonen relevante Repositories da hinein. Im folgenden Abschnitt arbeiten wir also mit einem Workspace namens `Develop`, auch wenn er bei euch anders heißen kann.
+
+Im Terminal ist das Erstellen ein einfacher Drei-Schritte-Prozess:
++ Navigiere zum Home-Verzeichnis
+```bash
+cd ~
+```
++ Erstelle ein Verzeichnis für deinen Workspace. Wenn du schon ein gleichnamiges Verzeichnis hast, wird das System einen Fehler werfen: `mkdir: cannot create directory ‘Develop’: File exists`. Das ist in Ordnung, du kannst dann einfach mit dem nächsten Schritt weitermachen.
+```bash
+mkdir Develop
+```
++ Öffne deinen Workspace (hier den Ordner `Develop`)
+```bash
+cd Develop
+```
+
+Alternativ kann man sich natürlich auch im File-Explorer das Verzeichnis erstellen und mit Rechtsklick ein Terminal-Fenster darin öffnen (s. Abbildung).
+
+### Repository klonen
 
 Richte mit `mkdir R2K` einen Ordner für die Arbeiten am Projekt ein, dieser darf wenn Du möchtest auch gerne anders als `R2K` heißen. Ich empfehle diesen Namen aber, weil dieses Setup auch in anderen Teilen dieses Wikis referenziert wird und Du damit im Zweifelsfall das gleiche Setup hast, wie im Wiki.
 
